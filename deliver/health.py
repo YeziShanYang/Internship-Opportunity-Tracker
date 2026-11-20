@@ -277,6 +277,13 @@ def source_lines(
             f"{not_us} were outside the US."
         )
     for result in results:
+        # Said once, on the morning it happens: after SHRINK_ACCEPT_AFTER mornings of a
+        # page coming back smaller, the smaller page became its baseline. A block page
+        # accepted this way would read as quiet from then on, so it is never silent.
+        accepted = result.extra.get("accepted_shrink")
+        if accepted:
+            lines.append(f"· {result.source_id}: {accepted}.")
+    for result in results:
         # Not a failure -- the fetch worked -- but the row is watching a page it was
         # not configured for, which is a coverage hole rather than an outage. Said out
         # loud every morning until the url is corrected, because the failure mode it

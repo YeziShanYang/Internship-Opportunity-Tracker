@@ -322,6 +322,7 @@ class AcceptanceTests(_IsolatedState, unittest.TestCase):
         daily.update_source_state(sources, [result])
         self.assertEqual(sources[0]["consecutive_failures"], "1")
         self.assertEqual(sources[0]["last_success"], "", "last_success must not advance")
+        self.assertEqual(sources[0]["last_error_kind"], "gone", "the cause is recorded")
 
         _, body = digest.render([], _metrics(result), {"nuft-2027": sources[0]})
         self.assertIn("HEALTH", body)
@@ -1594,6 +1595,29 @@ class Phase2PageWatchTests(_IsolatedState, unittest.TestCase):
         second = _check_page(self._src(source_id="shrink"), FakeHTMLClient(small))
         self.assertFalse(second.ok)
         self.assertIn("shrank", second.error)
+
+    def test_14_9m1_a_page_that_stays_smaller_becomes_its_new_baseline(self):
+        """lahacks failed 16 of 31 mornings to 2026-11-19 for shrinking. After
+        SHRINK_ACCEPT_AFTER mornings in a row the smaller page is accepted, once, aloud."""
+        from process import parse_page
+        r = _check_page(self._src(source_id="held"), FakeHTMLClient(self.PAGE))
+        store.write_snapshot("held", r.snapshot_text, ext="txt")
+        small = "<html><body>" + "<p>Registration for the 2027 contest is open.</p>" * 12 + "</body></html>"
+        held = parse_page.SHRINK_ACCEPT_AFTER - 1
+        for failures, kind in ((str(held - 1), "shrank"), (str(held), "js-shell")):
+            with self.subTest(failures=failures, kind=kind):
+                early = _check_page(self._src(source_id="held", consecutive_failures=failures,
+                                              last_error_kind=kind), FakeHTMLClient(small))
+                self.assertFalse(early.ok, "too soon, or the earlier mornings failed differently")
+        accepted = _check_page(self._src(source_id="held", consecutive_failures=str(held),
+                                         last_error_kind="shrank"), FakeHTMLClient(small))
+        self.assertTrue(accepted.ok, accepted.error)
+        self.assertIn("now its baseline", accepted.extra["accepted_shrink"])
+        self.assertIn("Registration for the 2027 contest is open.", accepted.snapshot_text)
+        self.assertEqual(accepted.changes, [], "losing text is not news")
+        lines, _ = health.source_lines([models.SourceMetrics.of(accepted)], {})
+        self.assertTrue(any("now its baseline" in line for line in lines),
+                        "accepted once, and said so")
 
     def test_14_9m2_a_json_feed_that_loses_postings_is_not_a_failure(self):
         def feed(n):

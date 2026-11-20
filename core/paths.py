@@ -189,6 +189,11 @@ SOURCE_COLUMNS = [
     # still fetched every run and is reported in HEALTH rather than escalated; see
     # process.parse_page.gone_reason.
     "gone_since",
+    # What kind of failure the last attempt was (process.source_types.KINDS: bot-check,
+    # refused, gone, js-shell, shrank, ...), empty after a success. Committed every run,
+    # so the history answers "why did this kind of source fail" -- see `run.py sources`.
+    # A quarantined run leaves it alone, like the other counters.
+    "last_error_kind",
     # high | low. Low-signal sources are only classified when a row matches the
     # underclassman or rolling-firm filters; see classify.triage.
     "signal",
