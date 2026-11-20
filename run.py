@@ -8,6 +8,7 @@
     run.py render                 rebuild the digest from .run/. No network, no model
     run.py classify               the model calls, and only the model calls
     run.py deliver                post the rendered digest, subject to the daily cap
+    run.py sources [--days N]     reliability of each kind of source, from git history
 
 The point of the verbs is not that anyone runs them one at a time every morning --
 `run.py all` does the whole thing in one process, so the Actions workflow keeps its
@@ -34,7 +35,7 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
         description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
     )
-    parser.add_argument("verb", choices=(*STAGES, "all"))
+    parser.add_argument("verb", choices=(*STAGES, "all", "sources"))
     parser.add_argument(
         "--dry-run",
         action="store_true",
@@ -60,7 +61,15 @@ def main(argv: list[str] | None = None) -> int:
              "checking the daily cap -- to test the email settings, or to re-send a "
              "morning whose email failed",
     )
+    parser.add_argument(
+        "--days", type=int, default=30,
+        help="with `sources`: how many days of committed history to read (default 30)",
+    )
     args = parser.parse_args(argv)
+
+    if args.verb == "sources":
+        from jobs import source_report
+        return source_report.run(args.days)
 
     # Imported here rather than at module scope so `run.py --help` does not pay for
     # httpx, openpyxl and the provider SDKs.

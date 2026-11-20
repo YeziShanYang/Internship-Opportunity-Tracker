@@ -46,6 +46,12 @@ MIN_TEXT_HTML_RATIO = 0.0015
 # Losing this much of a page is a redesign, a block, or a partial render. Self
 # calibrating against the last good fetch, so there is no per-source constant to rot.
 SHRINK_RATIO = 0.4
+# A page that comes back smaller on this many mornings in a row has a new normal size,
+# and the smaller text becomes its baseline, said once in HEALTH. A failed fetch never
+# replaces its baseline, so without this a page that legitimately lost content failed
+# every morning: lahacks for 16 of 31 mornings to 2026-11-19, SIEPR's fellows page for 9.
+# The content floors still apply, so a shell or a near-empty block page never qualifies.
+SHRINK_ACCEPT_AFTER = 3
 
 # A nav change can move dozens of lines; the digest only needs enough to judge.
 MAX_DIFF_LINES = 12
@@ -515,6 +521,17 @@ def _return_change(
     )
 
 
+def _shrink_has_held(source: dict[str, str]) -> bool:
+    """True when the mornings before this one were all failed for shrinking, enough of
+    them that this is the SHRINK_ACCEPT_AFTER-th in a row."""
+    try:
+        failures = int(source.get("consecutive_failures") or 0)
+    except ValueError:
+        return False
+    return (failures >= SHRINK_ACCEPT_AFTER - 1
+            and (source.get("last_error_kind") or "").strip() == "shrank")
+
+
 def assess(
     source: dict[str, str], fetched: page.PageFetch, previous: str | None
 ) -> models.SourceResult:
@@ -573,6 +590,7 @@ def assess(
                 "JavaScript shell, not a page with little on it"
             ),
         )
+    accepted_shrink = ""
     if (
         previous is not None
         and len(text) < SHRINK_RATIO * len(previous)
@@ -583,17 +601,25 @@ def assess(
         and not _same_feed(previous, text)
         and not _states_empty_listing(previous, lines)
     ):
-        return models.SourceResult(
-            source_id=source_id,
-            ok=False,
-            content_length=len(text),
-            error=(
-                f"page shrank from {len(previous)} to {len(text)} characters - "
-                "likely a redesign, a block, or a partial render"
-            ),
-        )
+        if _shrink_has_held(source):
+            accepted_shrink = (
+                f"page shrank from {len(previous)} to {len(text)} characters and has come "
+                f"back smaller on {SHRINK_ACCEPT_AFTER} mornings in a row, so the smaller "
+                "page is now its baseline")
+        else:
+            return models.SourceResult(
+                source_id=source_id,
+                ok=False,
+                content_length=len(text),
+                error=(
+                    f"page shrank from {len(previous)} to {len(text)} characters - "
+                    "likely a redesign, a block, or a partial render"
+                ),
+            )
 
     extra = {"rows": len(lines), "chars": len(text), "ratio": round(ratio, 4)}
+    if accepted_shrink:
+        extra["accepted_shrink"] = accepted_shrink
     # A "warn" redirect is not a failed fetch -- the page loads and the text is real --
     # but the row is no longer watching what it was configured for, so it rides along
     # in extra and HEALTH says so every morning until the url is corrected.

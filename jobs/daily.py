@@ -29,6 +29,7 @@ from enrich import bodies as enrich_bodies
 from gather import clients, collect
 from persist import artifacts, store
 from process import backers as backing, build, parse_ats, reuse, snapshot as snap, suppress
+from process import source_types
 import screen
 
 
@@ -68,9 +69,12 @@ def update_source_state(
             source["last_success"] = now
             source["consecutive_failures"] = "0"
             source["gone_since"] = ""
+            source["last_error_kind"] = ""
         else:
             previous = int(source.get("consecutive_failures") or 0)
             source["consecutive_failures"] = str(previous + 1)
+            source["last_error_kind"] = source_types.error_kind(
+                result.error, bool(result.extra.get("gone")))
             # Set on the first morning a programme page answers as gone and kept while
             # it stays gone; any other failure clears it, so a 403 or a shell is
             # escalated and backed off like every other blind source.

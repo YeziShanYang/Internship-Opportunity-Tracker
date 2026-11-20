@@ -254,6 +254,17 @@ over the last 30 of those days, so more coverage has meant a longer digest. On t
 boards about 92% of postings are dropped as non-student roles before anything is diffed
 (30,295 of 33,082 on 2026-11-13).
 
+### Source reliability
+
+Over the 31 mornings to 2026-11-19, the vendor job-board APIs (Greenhouse, Ashby, Lever,
+Phenom, Eightfold, the bulk boards and the NSF feed) had no failed mornings. Workday failed
+on 14% of mornings, all to a Cloudflare check that started around 2026-11-14 and was
+worked around on 2026-11-19. The GitHub lists failed on 9%, when their authors changed the
+format. Watched pages failed on 1-5% depending on the kind, mostly because pages were
+taken down between seasons, redesigned, or served as JavaScript shells. `run.py sources`
+prints the same tables from the committed history, and every failure's cause has been
+recorded in `data/sources.csv` since 2026-11-20.
+
 ### Delivery speed
 
 Measured on Greenhouse postings on 2026-10-01, Simplify lists a new posting a median of
@@ -588,6 +599,12 @@ opens no issue, sends no email and writes no state, and the email it would have 
 saved to `.run/digest.html`. Six tests skip without `ANTHROPIC_API_KEY` or
 `AZURE_OPENAI_API_KEY`, which is expected. Neither key is needed to run the job. Without
 one, every change reaches the digest unclassified rather than being dropped.
+
+To see how reliable each kind of source has been, from the committed history (no network):
+
+```bash
+.venv/bin/python run.py sources --days 30
+```
 
 To score the classifier against the labelled postings (about 110 model calls):
 
