@@ -3219,9 +3219,9 @@ class BodyLimitTests(_IsolatedState, unittest.TestCase):
         self.assertIn("■ HEALTH", body, "the health block is the blind-source alarm")
 
     def test_a_digest_too_long_without_its_table_still_fits(self):
-        """2026-11-23: 301 changes, and the body was still too long with every table row
-        gone. `_fit` returned it whole, the issue 422'd, and the email and the state
-        commit never ran. The rule-outs are trimmed once the table cannot make room."""
+        """The old guard trimmed only the table and returned a body still too long
+        without it whole, so the issue would 422 and take the email and the state
+        commit with it. The rule-outs are trimmed once the table cannot make room."""
         judgments = self._judgments(5, "D" * 50) + self._ruled_out(500, "E" * 200)
         _, body = digest.render(judgments, [], {})
         self._assert_delivers(body)
@@ -3238,7 +3238,8 @@ class BodyLimitTests(_IsolatedState, unittest.TestCase):
 
     def test_the_weekly_notes_count_toward_the_limit(self):
         """They used to be appended after the fit, so they could push a body that fitted
-        back over the limit."""
+        back over the limit. That is what lost 2026-11-23: a body trimmed to fit, plus
+        13 discovery notes."""
         judgments = self._judgments(200, "G" * 200)
         notes = [f"discovery: note {i} " + "H" * 200 for i in range(40)]
         _, body = digest.render(judgments, [], {}, notes=notes)

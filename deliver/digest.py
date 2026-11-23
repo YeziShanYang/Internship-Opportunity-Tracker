@@ -654,10 +654,12 @@ def _fit(
     byte-identical re-render property is untouched on every normal day.
 
     Until 2026-11-23 only the table could be trimmed, and a body still too long without
-    it was returned whole so that delivery would fail loudly. On that day's 301 changes
-    it did, and the email and the state commit were lost with the issue. The final
-    fallback is now a cut at a line boundary, followed by a line saying the issue was
-    cut. The email still carries everything.
+    it was returned whole so that delivery would fail loudly. That morning showed what
+    a failed delivery costs. The weekly discovery notes were appended after the fit and
+    took a trimmed body back over the limit (by about 1,800 characters, reproduced),
+    and the email and the state commit were lost with the issue. The notes now go
+    through `render`, and the final fallback is a cut at a line boundary, followed by a
+    line saying the issue was cut. The email still carries everything.
     """
     rendered = "\n".join(body)
     if len(rendered) <= limit:
