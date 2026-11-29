@@ -16,46 +16,26 @@ Sign In
 Discover
 Featured Previous slide
 Next slide
-Nov 30
-re:Invent 2026 Watch Parties
-Mon, Nov 30 · 5:30 PM PST
-AWS Builder Loft
-The AWS Builder Loft will host a livestream of the re:Invent 2026 Developer Keynote, featuring the latest announcements and tools for builders. Attendees will get a front-row look at what’s next for the developer community.
-Dec 1
-How to train LLMs to beat frontier models
-Tue, Dec 1 · 6:00 PM PST
-AWS Builder Loft
-AWS experts will lead a hands-on workshop showing how to train a specialized model to outperform a frontier model on a narrow task. The session will unpack Phonely’s approach, then guide attendees through fine-tuning their own model.
+Dec 4
+Shack15 Holiday Party
+Fri, Dec 4 · 7:45 PM PST
+San Francisco, CA
+On Friday, December 4, a winter-gala-meets-Ibiza night will bring holiday cocktails, a complimentary first drink, and house and techno sets from Berlin melodic-house DJ Julius, Avatar State, Beans on Toast, ChrisDN, and MONĪ. Gala attire will lean red and silver or white and beige, with dancing continuing at an afterparty.
 Dec 5
 Hackallax: Presented by Parallax &amp; Anthropic
 Sat, Dec 5 · 9:00 AM PST
 San Francisco, CA
 Parallax and Anthropic will host a hands-on hardware-building weekend featuring industrial fabrication tools, an air-powered motor challenge, and open-ended prototyping. The event will wrap with live demos, a fireside chat, and awards, with prizes including 3D printers and Claude API credits.
-Nov 28
-Padel x AI Founders #2
-Sat, Nov 28 · 8:30 AM PST
-San Francisco, CA
-AI founders actively building products will compete in an Americano Padel format, switching partners each round and playing for one individual winner, no pitching, just spirited games and good company. Host Nick Havryliak is a repeat founder and angel investor; all skill levels are welcome, and courts, equipment, and drinks will be provided.
-Nov 28
-Physical AI Hack
-Sat, Nov 28 · 9:30 AM PST
-San Francisco, CA
-On November 28, robotics and AI engineers, researchers, and builders will team up with Google DeepMind to prototype Physical AI across perception, spatial reasoning, dexterity, autonomy, and human-machine interaction. The day will feature hands-on building with robotics and simulation tools, finalist demos, and judging by NVIDIA Gen AI Solutions Architect Vineeth Kalluru.
-Nov 28
-Weekly New Founders Meetup: Welcome to SF
-Sat, Nov 28 · 11:00 AM PST
-San Francisco, CA
-This Saturday meetup will bring together founders who are new to the city for relaxed conversation, practical tips, and new connections, without pitches or promotion. Host Dylan Zhang, founder and CEO of Pond AI, is a solo founder who raised a $7.5M seed round from 30+ angel investors and will keep the gathering small and nonprofit.
-Nov 28
-FBC Private Mixer | AI Researcher, Founder &amp; Investor
-Sat, Nov 28 · 1:00 PM PST
-San Francisco, CA
-Founder Builder Club will host an intimate afternoon of conversation on frontier AI, emerging research, startups, and venture opportunities, bringing together researchers, founders, investors, and engineers. The gathering will also celebrate a housewarming, with informal networking, drinks, and light bites.
-Nov 28
-Breaking Models AI Security
-Sat, Nov 28 · 2:30 PM PST
-San Jose, CA
-This AI security meetup will unpack OWASP LLM06 Unbounded Consumption through live demos of LLMjacking, CPU-freezing regex, and prompts that drive excessive model usage. Attendees will see why simple size limits fall short and explore practical lessons for securing AI applications.
+Dec 1
+How to train LLMs to beat frontier models
+Tue, Dec 1 · 6:00 PM PST
+AWS Builder Loft
+AWS experts will lead a hands-on workshop showing how to train a specialized model to outperform a frontier model on a narrow task. The session will unpack Phonely’s approach, then guide attendees through fine-tuning their own model.
+Nov 30
+re:Invent 2026 Watch Parties
+Mon, Nov 30 · 5:30 PM PST
+AWS Builder Loft
+The AWS Builder Loft will host a livestream of the re:Invent 2026 Developer Keynote, featuring the latest announcements and tools for builders. Attendees will get a front-row look at what’s next for the developer community.
 Nov 29
 GTM &amp; AI Builders Brunch
 Sun, Nov 29 · 10:00 AM PST
@@ -87,11 +67,6 @@ Mon, Nov 30 · 5:00 PM PST
 San Francisco, CA
 Akkar, OMNI Ventures and OPTIM will host a relaxed, small-group drinks gathering ahead of Humanoids Summit, bringing together founders, engineers, operators and investors working in humanoids, physical AI and robotics, without talks or pitches. Hosts bring deep experience in engineering talent, early-stage manufacturing investment, factory access and real-world AI communities.
 Nov 30
-Year-End AI Automation Sprint &amp; Founder Lounge
-Mon, Nov 30 · 5:30 PM PST
-Alloy Collective
-Attendees will build and test a practical AI-assisted workflow for 2027 using safe sample data, then wrap up the year with relaxed conversation among founders.
-Nov 30
 Deep Tech Founders&#x27; Social | MFV Partners x Rho
 Mon, Nov 30 · 5:30 PM PST
 San Francisco, CA
@@ -102,15 +77,20 @@ Mon, Nov 30 · 5:30 PM PST
 AWS Builder Loft
 The AWS Builder Loft will host a livestream of the re:Invent 2026 Developer Keynote, featuring the latest announcements and tools for builders. Attendees will get a front-row look at what’s next for the developer community.
 Nov 30
-The Future of You: Rethinking Your Value in the Age of AI
-Mon, Nov 30 · 6:00 PM PST
-San Francisco, CA
-Light Dao’s salon will bring conscious entrepreneurs and investors into conversation about how AI will reshape work, human value, and new opportunities for contribution. Managing Partner of Daymaker Ventures Tonya Long, whose 25-year career spans corporate leadership, enterprise technology, and entrepreneurship, including 400+ products brought to market and 20+ M&amp;A transactions, will discuss the future of work with Light Dao co-founder Ruby Yeh.
+Year-End AI Automation Sprint &amp; Founder Lounge
+Mon, Nov 30 · 5:30 PM PST
+Alloy Collective
+Attendees will build and test a practical AI-assisted workflow for 2027 using safe sample data, then wrap up the year with relaxed conversation among founders.
 Nov 30
 CapCut x ElevenLabs - Chroma Awards - San Francisco Creator Meetup
 Mon, Nov 30 · 6:00 PM PST
 San Francisco, CA
 The Chroma Awards Season 2 gathering will bring together filmmakers, animators, musicians, game creators, entrants, finalists, judges, and AI creative technologists for a CapCut demo and screening, Q&amp;A, and networking. Attendees will connect with the creative teams behind the season and explore generative video, audio, and 3D tools.
+Nov 30
+The Future of You: Rethinking Your Value in the Age of AI
+Mon, Nov 30 · 6:00 PM PST
+San Francisco, CA
+Light Dao’s salon will bring conscious entrepreneurs and investors into conversation about how AI will reshape work, human value, and new opportunities for contribution. Managing Partner of Daymaker Ventures Tonya Long, whose 25-year career spans corporate leadership, enterprise technology, and entrepreneurship, including 400+ products brought to market and 20+ M&amp;A transactions, will discuss the future of work with Light Dao co-founder Ruby Yeh.
 Nov 30
 art x robotics salon
 Mon, Nov 30 · 6:30 PM PST
@@ -131,3 +111,28 @@ Hard Things
 Tue, Dec 1 · 5:00 PM PST
 1400 Industrial Way
 Hard Things Holiday will feature an intimate, unfiltered conversation with Adeo Ressi, CEO of Decile Group, Chairman of the Founder Institute, serial founder, investor, and inventor of the SAFE note. The discussion will explore the frontier of Physical AI, drawing on Ressi’s experience founding 11 startups and launching 14 venture funds.
+Dec 1
+Local AI Drinks with Ivan Fioravanti
+Tue, Dec 1 · 5:00 PM PST
+Southern Pacific Brewing
+AI specialist Ivan will share insights from his extensive work testing and optimizing Apple Silicon inference engines and benchmarking their performance.
+Dec 1
+Agentics Foundation San Francisco
+Tue, Dec 1 · 5:30 PM PST
+199 Museum Way
+The Agentics Foundation will bring developers, founders, researchers, and AI enthusiasts together to explore agentic AI, open source, and real-world projects. Hosted by Reuven “Ruv” Cohen, whose open-source work has reached 110 million downloads and 200,000 GitHub stars, the evening will spark ideas and connections among builders.
+Dec 1
+Nobody Reads Your Tweets (Yet): X for Founders
+Tue, Dec 1 · 5:30 PM PST
+WorkOS
+VibeFlow (YC S25) and WorkOS will kick off a founder distribution series with a practical session on building an audience on X, featuring a fireside chat, live profile teardowns, and Q&amp;A. Speakers include Wayne Sutton, Head of Community at Convex, and YC W25 co-founders Gregor Zunic of Browser Use and Zach Dive of Adam.
+Dec 1
+Agentics Foundation Meetup
+Tue, Dec 1 · 5:30 PM PST
+199 Museum Way
+The Agentics Foundation will spotlight the momentum behind its ecosystem, backed by 110 million downloads and 200,000 GitHub stars, at a December 1 evening event.
+Dec 4
+Shack15 Holiday Party
+Fri, Dec 4 · 7:45 PM PST
+San Francisco, CA
+On Friday, December 4, a winter-gala-meets-Ibiza night will bring holiday cocktails, a complimentary first drink, and house and techno sets from Berlin melodic-house DJ Julius, Avatar State, Beans on Toast, ChrisDN, and MONĪ. Gala attire will lean red and silver or white and beige, with dancing continuing at an afterparty.
