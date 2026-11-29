@@ -8,12 +8,6 @@ https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl
 <timestamp>
 ID:2063
 Title:2027 Equities Analyst (Early Start) - Principal Investing Team, New York
-https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/2024-Class-of-2029-U-S-Women-in-Research-Mentorship-Program/en-GB
-Class of 2029: U.S. Women in Research Mentorship Program
-<timestamp>
-<timestamp>
-ID:2024
-Title:Class of 2029: U.S. Women in Research Mentorship Program
 https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/1858-2027-Investment-Banking-Analyst-Houston-Energy-Group-February-Start/en-GB
 2027 Investment Banking Analyst - Houston, Energy Group (February Start)
 <timestamp>
