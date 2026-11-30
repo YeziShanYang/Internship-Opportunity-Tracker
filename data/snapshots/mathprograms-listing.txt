@@ -24,6 +24,11 @@ American Mathematical Society, AMS Prizes and Awards
 [ JPBM28 ] JPBM Communications Award &nbsp; Nominate
 [ LIE27 ] George Lusztig Thesis Prize in Lie Theory &nbsp; (deadline 2026/07/31 11:59PM * )
 [ THESISALGEBRA27 ] George Lusztig Thesis Prize in Algebra &nbsp; (deadline 2026/07/31 11:59PM * )
+American Mathematical Society, Meetings and Conferences
+[ MCHILDS27C ] Child Care Grants for the AMS Spring Central Sectional Meeting at the University of Iowa, Iowa City &nbsp; Apply
+[ MCHILDS27E ] Child Care Grants for the AMS Spring Eastern Sectional Meeting at Syracuse University &nbsp; Apply
+[ MCHILDS27SE ] Child Care Grants for the AMS Spring Southeastern Sectional Meeting at University of Alabama at Birmingham &nbsp; Apply
+[ MCHILDS27W ] Child Care Grants for the AMS Virtual Spring Western Sectional Meeting &nbsp; Apply
 American Mathematical Society, Programs and Travel Grants
 [ AYSP27 ] AMS Young Scholars Program &nbsp; Apply
 [ CHINA27 ] AMS China Exchange Program: Ky and Yu-Fen Fan Fund Travel Grants &nbsp; Apply
@@ -75,7 +80,5 @@ Williams College, Mathematics and Statistics
 [ ERGODIC ] Williams College SMALL REU 2027: Ergodic Theory &nbsp; Apply
 [ ISOMETRICSURFACES ] Williams College SMALL REU 2027: Isometric Surfaces &nbsp; Apply
 [ NTPROBABILITY ] Williams College SMALL REU 2027: Number Theory and Probability &nbsp; Apply
-[ POLYMATHREU2027 ] Polymath Jr-REU2027 &nbsp; Apply
-[ TROPICAL ] Williams College SMALL REU 2027: Tropical Geometry &nbsp; Apply
-(38 programs listed)
+next... all...
 &copy; 2026 MathPrograms.Org, American Mathematical Society. All Rights Reserved.

@@ -6,7 +6,7 @@ a16z
 Software Is Eating the World
 X LinkedIn Substack
 © 2026 Andreessen Horowitz . All Portfolio Jobs Companies Disclosures
-708 companies. 18,841 jobs. It’s time to build.
+709 companies. 18,795 jobs. It’s time to build.
 All Portfolio Jobs Jobs by Company a16z Jobs
 Filter jobs by role and more
 Roles
@@ -21,7 +21,12 @@ Internships only Remote options All jobs
 Salary Any
 Posted <age>
 Country:us Seed Venture Clear filters
-45 jobs
+46 jobs
+Heron Power
+Intern, Supply Chain Management (Co-op)
+Scotts Valley, California, United States · Posted <age>
+American Dynamism · Series B · 51–200 employees
+Apply Interested
 Senra Systems
 Emerging Talent - Industrial Engineering Intern Summer 2027
 USD 30 (Pay range) · Cypress, California, United States · Posted <age>
@@ -141,10 +146,5 @@ Neighbor
 Data Science Internship (Current PhD) - Summer 2027
 Lehi, UT · Posted <age>
 Consumer · Series B · 51–200 employees
-Apply Interested
-Genesis Molecular AI
-Software Engineer Intern - 2027
-San Mateo, CA, New York, NY · Posted <age>
-Bio + Health, CLF · Series B · 51–200 employees
 Apply Interested
 Show more jobs

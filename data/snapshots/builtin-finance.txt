@@ -93,8 +93,8 @@ Summer finance internship supporting FP&A, budgeting, forecasting, variance anal
 Top Skills:
 Microsoft Copilot Excel Microsoft Power Platform
 New
-Track Smarter, Apply Better.
-Ditch the spreadsheets. Organize your job search with our free Application Tracker.
+Cut your apply time in half.
+Use our AI Assistant to automatically fill your job applications.
 Use For Free
 Optum
 Optum Bank of Healthcare, Accounting Intern - Draper, UT
@@ -166,7 +166,7 @@ Ai Tools Financial Modeling Financial Statements Excel Valuation
 5
 ...
 ...
-162
+160
 Let Your Resume Do The Work
 Upload your resume to be matched with jobs you're a great fit for.
 All Filters
