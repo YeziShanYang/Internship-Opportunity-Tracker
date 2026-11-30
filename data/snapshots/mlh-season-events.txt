@@ -7,19 +7,9 @@ Filter events This Month Next Month Diversity Focused Region Sort: Date
 Sponsored
 Upcoming Events
 2026
-Lleida , Lleida, Spain
-HackEPS
-NOV 28 - 29
-Lleida, Lleida, Spain, ES
-In-Person
-Sheffield , South Yorkshire
-HackSheffield11
-NOV 28 - 29
-Sheffield, South Yorkshire, GB
-In-Person
 Pleasanton , CA
 Workday Internal Hackathon
-NOV 30 - DEC 02
+NOV 29 - DEC 02
 Pleasanton, CA, US
 In-Person
 Manhattan , Kansas
@@ -127,6 +117,16 @@ Toronto , Ontario
 MakeUofT
 FEB 13 - 14
 Toronto, Ontario, CA
+In-Person
+San Francisco , CA
+SF Hacks
+FEB 19 - 21
+San Francisco, CA, US
+In-Person
+Clemson , SC
+CUhackit
+FEB 20 - 21
+Clemson, SC, US
 In-Person
 24 upcoming and 24 past events shown
 Location data © OpenStreetMap contributors
