@@ -51,6 +51,7 @@ def _rebuild(method: str, attempt: models.FetchAttempt, body: bytes):
         attempt=attempt,
         pages=payload.get("pages") or [],
         details=payload.get("details") or {},
+        detail_errors=payload.get("detail_errors") or [],
         listed=int(attempt.meta.get("listed") or 0),
         planned=int(attempt.meta.get("planned") or 0),
     )

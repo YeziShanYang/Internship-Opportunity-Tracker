@@ -174,6 +174,11 @@ class AtsFetch:
     `planned` is how many Workday descriptions were worth a second request. It is here
     for the raw index rather than for the filter report, which `process` derives from
     `listed` minus the postings it produced -- one number covering both screens.
+
+    `detail_errors` holds one cause ("HTTP 429", "ReadTimeout", "not JSON") per planned
+    description that did not arrive. A board whose descriptions failed still reads as a
+    healthy board, because its list is complete. On 2026-12-02, 135 of 165 Workday
+    descriptions failed that way and nothing said so.
     """
 
     attempt: models.FetchAttempt
@@ -181,6 +186,7 @@ class AtsFetch:
     details: dict[str, Any] = field(default_factory=dict)
     listed: int = 0
     planned: int = 0
+    detail_errors: list[str] = field(default_factory=list)
 
 
 def _listing(payload, key: str) -> list[dict]:
@@ -305,20 +311,30 @@ def _fetch_workday(
         )
 
     details: dict[str, Any] = {}
+    errors: list[str] = []
     for job in planned:
         path = job.get("externalPath") or ""
         if not path:
             continue
+        # A missing description is not a failed board, but it is recorded: the row is
+        # then judged on its title alone, which the digest has to be able to say.
         try:
             detail = client.get(f"{base}{path}")
-            requests += 1
-            if detail.status_code < 300:
-                details[path] = detail.json()
-        except Exception:
-            pass  # a missing description is not a failed board
+        except Exception as exc:
+            errors.append(type(exc).__name__)
+            continue
+        requests += 1
+        if detail.status_code >= 300:
+            errors.append(f"HTTP {detail.status_code}")
+            continue
+        try:
+            details[path] = detail.json()
+        except ValueError:
+            errors.append("not JSON")
     return AtsFetch(
         attempt=models.FetchAttempt(source_id="", ok=True, status=200, requests=requests),
         pages=pages, details=details, listed=len(listed), planned=len(planned),
+        detail_errors=errors,
     )
 
 

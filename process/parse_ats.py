@@ -170,6 +170,8 @@ MAX_COLLAPSE_SAMPLES = 10
 
 NOT_STUDENT = "ats-not-a-student-role"
 NOT_US = "ats-not-us"
+# Not a filter: nothing is removed. The rows stay, without their posting text.
+WORKDAY_NO_DESCRIPTION = "ats-workday-description-failed"
 # The screens that run before this layer produces a Posting at all: Workday's
 # "is this description worth a second request", and Phenom's recruiting category.
 PRE_SCREENED = {
@@ -315,7 +317,12 @@ def parse_workday(fetched: ats.AtsFetch, base: str) -> list[models.Posting]:
                     title=(job.get("title") or "").strip(),
                     location=(job.get("locationsText") or "").strip(),
                     department="(no department)",
-                    employment_type=info.get("timeType") or "",
+                    # Not `info["timeType"]`. It arrives only when the description
+                    # request succeeds, and a row value that loses a field whenever a
+                    # request is refused reports the row as changed. On 2026-12-02 that
+                    # reported 135 Workday rows as changed, some of them on their boards
+                    # since September. The Workday screen never reads the type.
+                    employment_type="",
                     url=f"{site}{path}",
                     text=_clean(info.get("jobDescription") or ""),
                 )
@@ -566,6 +573,13 @@ def assess(
         filter_id, reason = PRE_SCREENED[method]
         filters.append(
             _report(filter_id, source_id, fetched.listed, pre_screened, reason))
+    if method == ats.WORKDAY and fetched.detail_errors:
+        filters.append(_report(
+            WORKDAY_NO_DESCRIPTION, source_id, fetched.planned,
+            len(fetched.detail_errors),
+            "the description request failed, so those rows reach the classifier with "
+            "only a title unless enrich can read the posting",
+            tuple(fetched.detail_errors)))
 
     previous_snapshot = snapshot.parse_snapshot(previous) if previous else None
 

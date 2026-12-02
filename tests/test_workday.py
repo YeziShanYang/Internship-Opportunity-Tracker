@@ -114,5 +114,96 @@ class WorkdayLinkTests(unittest.TestCase):
         return parse_ats.parse_workday(fetched, base)
 
 
+class WorkdayDescriptionTests(unittest.TestCase):
+    """A description that does not arrive is reported, and does not move the row.
+
+    On 2026-12-02, 135 of 165 description requests failed on the runner. Each of those
+    rows lost the `Type=` its description had supplied, was reported as changed, and
+    went back to the classifier with only a title. Nothing in HEALTH said why.
+    """
+
+    PATHS = ["/job/Chicago/Quant-Intern_R1", "/job/Chicago/Quant-Intern_R2",
+             "/job/Chicago/Quant-Intern_R3", "/job/Chicago/Quant-Intern_R4"]
+
+    def _board(self, detail):
+        jobs = [{"externalPath": p, "title": f"Quant Trading Intern {i}",
+                 "locationsText": "Chicago, IL"} for i, p in enumerate(self.PATHS)]
+
+        def handler(request: httpx.Request) -> httpx.Response:
+            if request.method == "POST":
+                return httpx.Response(200, json={"total": len(jobs), "jobPostings": jobs})
+            return detail(request.url.path)
+
+        client = httpx.Client(transport=httpx.MockTransport(handler))
+        return ats._fetch_workday(client, BASE, lambda job: True)
+
+    def test_each_failed_description_records_its_cause(self):
+        def detail(path):
+            if path.endswith("R1"):
+                return httpx.Response(429, text="Security Check")
+            if path.endswith("R2"):
+                return httpx.Response(200, text="<html>shell</html>")
+            if path.endswith("R3"):
+                raise httpx.ReadTimeout("slow")
+            return httpx.Response(200, json={"jobPostingInfo": {
+                "jobDescription": "<p>Quant</p>", "timeType": "Full time"}})
+
+        fetched = self._board(detail)
+        self.assertEqual(fetched.detail_errors, ["HTTP 429", "not JSON", "ReadTimeout"])
+        self.assertEqual(len(fetched.details), 1)
+
+    def test_a_refused_description_does_not_change_the_row(self):
+        from process import parse_ats
+
+        def fetched_with(details):
+            jobs = [{"externalPath": p, "title": "Quant Trading Intern",
+                     "locationsText": "Chicago, IL"} for p in self.PATHS[:1]]
+            return ats.AtsFetch(
+                attempt=models.FetchAttempt(source_id="x-workday", ok=True, status=200),
+                pages=[{"total": 1, "jobPostings": jobs}], details=details, listed=1)
+
+        read = fetched_with({self.PATHS[0]: {"jobPostingInfo": {
+            "jobDescription": "<p>Quant</p>", "timeType": "Full time"}}})
+        refused = fetched_with({})
+        rows = [parse_ats.to_snapshot(parse_ats.parse_workday(f, BASE))[0].rows
+                for f in (read, refused)]
+        self.assertEqual([r.value for r in rows[0]], [r.value for r in rows[1]])
+
+    def test_health_names_the_count_and_the_causes(self):
+        from deliver import health
+        from process import parse_ats
+        fetched = ats.AtsFetch(
+            attempt=models.FetchAttempt(source_id="x-workday", ok=True, status=200),
+            pages=[{"total": 1, "jobPostings": [{
+                "externalPath": self.PATHS[0], "title": "Quant Trading Intern",
+                "locationsText": "Chicago, IL"}]}],
+            listed=1, planned=3, detail_errors=["HTTP 429", "HTTP 429", "ReadTimeout"])
+        source = {"source_id": "x-workday", "method": "workday", "url": BASE}
+        result = parse_ats.assess(source, fetched, None)
+        lines = [line for line in health.filter_lines(result.filters)
+                 if "description" in line]
+        self.assertEqual(len(lines), 1, health.filter_lines(result.filters))
+        self.assertIn("3 of 3 descriptions not fetched (x-workday)", lines[0])
+        self.assertIn("Causes: HTTP 429 ×2, ReadTimeout ×1.", lines[0])
+
+    def test_the_causes_survive_the_raw_artifact(self):
+        from gather import collect
+        from process import build
+        fetched = ats.AtsFetch(
+            attempt=models.FetchAttempt(source_id="x-workday", ok=True, status=200),
+            pages=[{"total": 0, "jobPostings": []}], detail_errors=["HTTP 429"])
+        body = collect._encode_body("workday", fetched)
+        rebuilt = build._rebuild("workday", fetched.attempt, body)
+        self.assertEqual(rebuilt.detail_errors, ["HTTP 429"])
+
+    def test_a_body_with_no_failures_is_unchanged(self):
+        from gather import collect
+        fetched = ats.AtsFetch(
+            attempt=models.FetchAttempt(source_id="x-workday", ok=True, status=200),
+            pages=[{"total": 0, "jobPostings": []}])
+        self.assertEqual(json.loads(collect._encode_body("workday", fetched)),
+                         {"pages": [{"total": 0, "jobPostings": []}], "details": {}})
+
+
 if __name__ == "__main__":
     unittest.main()
