@@ -33,11 +33,11 @@ DeltaHacks
 JAN 09 - 10
 Hamilton, Ontario, CA
 In-Person
-Ottawa , Ontario
-uOttaHack 9
-JAN 15 - 17
-Ottawa, Ontario , CA
-In-Person
+Isla Vista , CA
+SB Hacks XIII
+JAN 09 - 10
+Isla Vista, CA, US
+In-Person Hardware
 Rajpura , Punjab
 Techacks 5.0
 JAN 15 - 16
@@ -48,6 +48,17 @@ UofTHacks
 JAN 15 - 17
 Toronto, Ontario, CA
 In-Person
+Ottawa , Ontario
+uOttaHack 9
+JAN 15 - 17
+Ottawa, Ontario , CA
+In-Person
+La Jolla , California
+D
+DataHacks
+JAN 16 - 17
+La Jolla, California, US
+In-Person Hardware
 Vancouver , British Columbia
 nwHacks
 JAN 16 - 17
@@ -68,6 +79,11 @@ Hoya Hacks
 JAN 22 - 24
 Washington, DC, US
 In-Person
+Waterloo , Ontario
+TechNova
+JAN 22 - 24
+Waterloo, Ontario, CA
+In-Person Diversity Hardware
 Oakville , Ontario
 Hackville 2027
 JAN 23 - 24
@@ -83,6 +99,16 @@ HackBU
 JAN 30 - 31
 Vestal, NY, US
 In-Person
+Leeds , West Yorkshire
+LeedsHack 2027
+JAN 30 - 31
+Leeds, West Yorkshire, GB
+In-Person
+Gainesville , Florida
+Code for Change
+JAN 30 - 31
+Gainesville, Florida, US
+In-Person Diversity Hardware
 Providence , RI
 Hack@Brown 2027
 FEB 05 - 07
@@ -102,31 +128,6 @@ East Lansing , Michigan
 SpartaHack
 FEB 06 - 07
 East Lansing, Michigan, US
-In-Person
-Raleigh , North Carolina
-Hack_NCState
-FEB 06 - 07
-Raleigh, North Carolina, US
-In-Person Hardware
-West Lafayette , Indiana
-InnovateHer
-FEB 13 - 14
-West Lafayette, Indiana, US
-In-Person Diversity
-Toronto , Ontario
-MakeUofT
-FEB 13 - 14
-Toronto, Ontario, CA
-In-Person
-San Francisco , CA
-SF Hacks
-FEB 19 - 21
-San Francisco, CA, US
-In-Person
-Clemson , SC
-CUhackit
-FEB 20 - 21
-Clemson, SC, US
 In-Person
 24 upcoming and 24 past events shown
 Location data © OpenStreetMap contributors

@@ -1,4 +1,6 @@
 Internships | Ai2
+Our Privacy Notice is changing on January 1, 2027. Read the update
+We’re updating our Privacy Notice. Our updated Ai2 Privacy Notice takes effect on January 1, 2027. It explains how we use third-party AI model providers to power AI features, where your information may be processed, and how to exercise your privacy rights. From that date, it applies to your use of our Sites and Services. Read the updated Privacy Notice .
 Skip to main content -&gt;
 Ai2 Open models Open models
 Olmo
@@ -24,7 +26,7 @@ Skylight
 Climate Modeling
 All projects
 AI for robotics
-Embodied AI
+Robotics
 Research Research
 Latest
 Papers
@@ -65,7 +67,7 @@ Hugging Face
 LinkedIn
 Bluesky
 Legal Terms of use
-Privacy policy
+Privacy notice
 DMCA policy
 Business code of conduct
 Responsible use

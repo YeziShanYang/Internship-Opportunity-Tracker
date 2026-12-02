@@ -62,6 +62,8 @@ Simons Laufer Mathematical Sciences Institute (formerly MSRI)
 [ PROOF ] PROOF 2027 (Promoting Research Opportunities and Open Forums) &nbsp; (deadline 2026/10/17 04:00AM) &nbsp; ez Apply
 Texas A&M University, Department of Mathematics
 [ PDESCHOOL27 ] Undergraduate Summer School on Modeling and Simulation with PDEs &nbsp; Apply
+University of California, Irvine, Department of Mathematics
+[ REUPPDES ] REU Patterns and PDEs 2027 Leiden &nbsp; Apply
 University of California, Los Angeles, Department of Mathematics
 [ DHBSRI ] David Harold Blackwell Summer Research Institute &nbsp; Apply
 [ REUCAM27 ] Applied and Computational Mathematics REU Program &nbsp; Apply
@@ -79,6 +81,5 @@ Williams College, Mathematics and Statistics
 [ COMMUTATIVEALGEBRA ] Williams College SMALL REU 2027: Commutative Algebra &nbsp; Apply
 [ ERGODIC ] Williams College SMALL REU 2027: Ergodic Theory &nbsp; Apply
 [ ISOMETRICSURFACES ] Williams College SMALL REU 2027: Isometric Surfaces &nbsp; Apply
-[ NTPROBABILITY ] Williams College SMALL REU 2027: Number Theory and Probability &nbsp; Apply
 next... all...
 &copy; 2026 MathPrograms.Org, American Mathematical Society. All Rights Reserved.

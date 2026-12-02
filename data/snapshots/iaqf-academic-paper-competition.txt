@@ -69,32 +69,7 @@ Student FAQ
 Log in
 Events /&nbsp; Upcoming
 Switch to Calendar View
-IAQF &amp; Thalesians Seminar Series: Machine Learning Meets Markowitz - A Seminar by Xinyuan Tao
-When
-01 Dec 2026
-&nbsp;
-6:00 PM
-Location
-Fordham University McNally Amphitheater 140 West 62nd Street New York, NY 10023
-Register
-Machine Learning Meets Markowitz
-A Seminar by &nbsp;&nbsp; Xinyuan Tao
-Tuesday, December 1st 2026
-6:00 PM Seminar Begins
-7:30 PM Reception
-Hybrid Event
-Fordham University
-McNally Amphitheater
-140 West 62nd Street
-New York, NY 10023
-Free Registration!
-For Virtual Attendees: Please select virtual instead of member type upon registration.
-Abstract:
-The standard approach to portfolio selection involves two stages: forecast the asset returns and then plug them into an optimizer. We argue that this separation is deeply problematic. The first stage treats cross-sectional prediction errors as equally important across all securities. However, given that final portfolios might differ given distinct risk preferences and investment restrictions, the standard approach fails to recognize that the investor is not just concerned with the average forecast error—but the precision of the forecasts for the specific assets that are most important for their portfolio. Hence, it is crucial to integrate the two stages. We propose a novel implementation utilizing machine learning tools that unifies the expected return generation process and the final optimized portfolio. Our empirical example provides convincing evidence that our end-to-end method outperforms the traditional two-stage approach. In our framework, each investor has their own, endogenously determined, efficient frontier that depends on risk preferences, investor-specific constraints, as well as exposure to market frictions.
-Bio:
-Dr. Xinyuan (Stacie) Tao is a tenured Associate Professor of Finance at the Martin Tuchman School of Management (MTSM), New Jersey Institute of Technology. She earned her Ph.D. in Finance from the State University of New York at Buffalo.
-Her primary research focus is fixed income markets, and in recent years, her work has increasingly explored the intersection of finance and machine learning, with applications to asset pricing. Her research has been published in well-respected journals and presented at major national and international conferences, including the European Finance Association Annual Meeting and the Frontiers in Quantitative Finance Conference at Wharton’s Jacobs Levy Center.&nbsp;
-Show details
+No events available
 For information about sponsoring one of our events&nbsp; click here &nbsp;or email&nbsp; info@iaqf.org &nbsp;for details.
 Subscribe to our mailing list
 © Copyright 2020 International Association for Quantitative Finance
