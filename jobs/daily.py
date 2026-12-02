@@ -350,7 +350,7 @@ def run(args: argparse.Namespace) -> int:
     # deliver.issue.already_sent. Either source saying "delivered" is enough --
     # a stale marker cannot cause a duplicate, only a redundant suppression, and the
     # marker is only ever stale in the direction of a delivery this run did not see.
-    today = clock.today_iso()
+    today = clock.digest_date()
     delivered_today = _already_delivered(today)
 
     send, status_only = issue.should_send(
@@ -693,7 +693,7 @@ def deliver_only(args: argparse.Namespace) -> int:
                         artifacts.read_text(artifacts.DIGEST_FULL)))
         return 0
 
-    today = clock.today_iso()
+    today = clock.digest_date()
     if _already_delivered(today):
         print(
             f"a digest was already delivered on {today}: the cadence is exactly one "

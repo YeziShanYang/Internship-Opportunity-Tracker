@@ -400,7 +400,8 @@ def render(
     same shape every day: on a quiet day that is the calendar block and the health
     block, which is exactly what a reminder with nothing to report should look like.
     """
-    today = clock.today_iso()
+    today = clock.today_iso()  # compared with the pin dates, which are recorded facts
+    label = clock.digest_date()  # the title, and the date the one-a-day cap counts
     health_lines, escalated = health.source_lines(results, sources)
 
     # Sorted by tier, then by reason, best first (`urgency.order`). A stable sort, so the
@@ -424,11 +425,11 @@ def render(
     if status_only and not escalated:
         # Quiet days mail now, so the title has to carry the whole message for an owner
         # triaging a notification list without opening anything.
-        title = f"Opportunity digest — {today} (no changes)"
+        title = f"Opportunity digest — {label} (no changes)"
     else:
-        title = f"Opportunity digest — {today}"
+        title = f"Opportunity digest — {label}"
 
-    body: list[str] = [f"Opportunity digest — {today}", ""]
+    body: list[str] = [f"Opportunity digest — {label}", ""]
 
     # Degraded mode announces itself once, at the top. When every unclassified item
     # shares one reason -- almost always "no classifier credentials are configured" --

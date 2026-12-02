@@ -14,9 +14,11 @@ on:
   #
   # GitHub cron is UTC-only with no notion of DST, so 07:00 UTC is exactly midnight PDT
   # in summer and 23:00 PST in winter. The winter hour of drift is earlier, which is the
-  # harmless direction; note the UTC date is already the new day at 07:00 either way, so
-  # the digest is still labelled -- and still counted, for the one-a-day lock -- as the
-  # day the owner wakes up into.
+  # harmless direction. The digest is labelled, and counted for the one-a-day lock, by
+  # the day its tick was due (`clock.digest_date`: the UTC date seven hours before the
+  # run starts), not by the day it happens to start. Ticks ran 8-21 hours late in late
+  # November, and the one due on 2026-12-01 started on 12-02 UTC and took 12-02's
+  # label. Change `clock.SCHEDULE_HOUR_UTC` along with the cron line; a test checks.
   #
   # One tick. There were three -- 07:00, 08:20 and 09:40 -- added on 2026-09-07 after a
   # tick was dropped outright with no run, no log and no notification. Removed
@@ -127,10 +129,13 @@ jobs:
             # anything upstream moved. The snapshots change only on real content
             # changes, which makes them a precise discriminator -- so say which kind of
             # commit this is and keep `git log` scannable for change days.
+            # The same date as the digest's title (clock.digest_date), so a late tick's
+            # commit and its issue name the same morning.
+            day=$(python -c 'from core import clock; print(clock.digest_date())')
             if git diff --cached --quiet -- data/snapshots; then
-              git commit -q -m "state: heartbeat $(date -u +%Y-%m-%d) (no upstream changes)"
+              git commit -q -m "state: heartbeat ${day} (no upstream changes)"
             else
-              git commit -q -m "state: $(date -u +%Y-%m-%d) upstream changes detected"
+              git commit -q -m "state: ${day} upstream changes detected"
             fi
             git push
           fi
