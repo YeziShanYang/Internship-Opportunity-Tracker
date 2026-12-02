@@ -62,10 +62,11 @@ def _encode_body(method: str, fetched) -> bytes:
     of Workday detail documents, and a faithful replay needs both. Text otherwise.
     """
     if method in ats.ENDPOINTS or method in ats.BULK:
-        return json.dumps(
-            {"pages": fetched.pages, "details": fetched.details},
-            ensure_ascii=False, default=str,
-        ).encode("utf-8")
+        stored = {"pages": fetched.pages, "details": fetched.details}
+        # Only when there are some, so every other body stays byte-identical.
+        if getattr(fetched, "detail_errors", None):
+            stored["detail_errors"] = fetched.detail_errors
+        return json.dumps(stored, ensure_ascii=False, default=str).encode("utf-8")
     text = getattr(fetched, "html", None)
     if text is None:
         text = getattr(fetched, "text", "")

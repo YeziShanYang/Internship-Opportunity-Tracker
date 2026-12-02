@@ -7,6 +7,7 @@ happened -- and the stage forbidden to emit markdown was emitting markdown.
 """
 from __future__ import annotations
 
+import collections
 import re
 
 from core import models, paths
@@ -56,8 +57,12 @@ FILTER_UNITS = {
     "bulk-board-unreadable": "boards unreadable",
     "page-churn": "changed pages dropped",
     "page-no-new-posting": "changed pages dropped",
+    "ats-workday-description-failed": "descriptions not fetched",
 }
 NAME_SAMPLES = {"bulk-board-unreadable"}
+# Reports whose samples are one cause per failure, printed as a tally. Which cause it
+# was decides what to do: a run of HTTP 429s is Workday's Cloudflare check.
+CAUSE_SAMPLES = {"ats-workday-description-failed"}
 
 
 def filter_lines(reports: list[models.FilterReport]) -> list[str]:
@@ -100,6 +105,11 @@ def filter_lines(reports: list[models.FilterReport]) -> list[str]:
             # Which boards, not just how many: a board that stays unreadable for weeks
             # is carrying stale rows, and only its name says which list to fix.
             named = " Boards: " + "; ".join(s for r in group for s in r.samples) + "."
+        elif filter_id in CAUSE_SAMPLES:
+            causes = collections.Counter(s for r in group for s in r.samples)
+            named = " Causes: " + ", ".join(
+                f"{cause} ×{n}" for cause, n in sorted(
+                    causes.items(), key=lambda item: (-item[1], item[0]))) + "."
         lines.append(
             f"· {filter_id}: {removed} of {considered} {what}{where}"
             f" — {group[0].reason}.{named}"
