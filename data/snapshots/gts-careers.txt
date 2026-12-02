@@ -18,6 +18,12 @@ Job Location (Descending)
 Overview (Ascending)
 Overview (Descending)
 Job Title
+Talent Acquisition Partner &ndash; Quantitative &amp; Campus Recruiting
+GTS is seeking an experienced and motivated Talent Acquisition Partner to help attract, engage, and hire exceptional talent across our quantitative trading and research teams, while also leading our campus recruiting efforts across the firm.
+In this highly visible role, you will partner closely with business leaders and hiring managers across multiple groups to develop thoughtful recruiting strategies and identify talent in an increasingly competitive market. You will manage the full recruitment lifecycle, from proactive sourcing and candidate engagement through interviews, offers, and...
+Job Location
+US-NY-New York
+Job Title
 Senior DeFi Trading Systems Engineer
 GTS is seeking a Senior DeFi Trading Systems Engineer to build and scale our quantitative trading capabilities across decentralized markets. We are looking for a highly capable, hands-on developer who combines strong software engineering expertise with a quantitative trading background and practical experience developing production DeFi trading systems.In this role, you will design, develop, and optimize high-performance trading applications supporting automated market making, pricing, liquidity provision, execution, and risk management. You will work...
 Job Location
@@ -70,15 +76,6 @@ Our team makes markets and manages risk across equity products spanning dozens o
 &nbsp;
 Job Location
 US-NY-New York
-Job Title
-Operations Analyst
-GTS Asset Management is seeking an Operations Analyst to support the day-to-day operational activities of multiple fund-of-funds vehicles. The role sits within the operations function and works closely with portfolio management, fund administrators, counterparties, and internal control teams to ensure accurate, timely, and well-controlled execution of operational processes. This position is well-suited to a detail-oriented individual with strong organisational skills and a foundational understanding of fund operations and financial processes.
-&nbsp;
-GTS is a...
-Job Location
-UY-Montevideo
-Additional Locations
-AR
 Job Title
 Senior Software Engineer C++
 Senior Software Engineer &ndash; C++

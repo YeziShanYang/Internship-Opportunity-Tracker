@@ -35,26 +35,26 @@ UK
 Our Stories
 Your jobs
 Jobs for you
-Client Development Executive - UHNW - 12-month fixed-term-contract
+Director - Analytics Platform, Prague Lead
+Prague (Czechia)
+Scrum Master - SAFe
+Glasgow (United Kingdom)
+Full Stack Java Developer
+Whippany (United States)
+Senior Site Reliability Engineer (SRE) - VP
+Whippany (United States)
+Strategy &amp; External Engagement Lead
+London (United Kingdom), Northampton (United Kingdom)
+Workday Specialist VP
+Whippany (United States)
+Senior Software Engineer (Go / Golang)
+Knutsford (United Kingdom), Glasgow (United Kingdom)
+Data Privacy Specialist
+New York (United States), Whippany (United States)
+Senior KDB&#x2B; Engineer
 London (United Kingdom)
-Automation Software Engineering
-Glasgow (United Kingdom)
-Customer Service Associate - Direct Investing Complaints
-Glasgow (United Kingdom)
-2027 Operations Analyst Project Management Degree Apprenticeship Programme Knutsford
+2027 Technology Developer Degree Apprenticeship Programme Knutsford
 Knutsford (United Kingdom)
-AVP Fraud Analytics
-Gurugram (India)
-Customer Service Advisor
-Chennai (India)
-2027 Operations Analyst Data Science Degree Apprenticeship Programme Knutsford
-Knutsford (United Kingdom)
-2027 Business Banking Degree Apprenticeship Programme Northampton
-Northampton (United Kingdom)
-2027 Operations Analyst Degree Apprenticeship Programme Northampton
-Northampton (United Kingdom)
-2027 Technology Developer Summer Internship Programme Northampton
-Northampton (United Kingdom)
 Recently viewed jobs
 No jobs viewed yet.
 See all Barclays jobs
@@ -102,7 +102,7 @@ Sign up for job alerts
 Make sure you see job opportunities when they become available. Just add a few details below to stay up to date with jobs that suit you and your skills.
 Email
 Interested In Search for a category and select one from the list of suggestions. Select a location from the list of options. Finally, click &#x201C;Add&#x201D; to create your job alert. Category
-Location Location Aberdeen, Scotland Belfast, Northern Ireland Bengaluru, Karnataka Birmingham, England Bournemouth, England Bristol, England Calgary, Alberta Cambridge, England Chennai, Tamil Nadu Chicago, Illinois Cramlington, England Douglas, Douglas Dublin, Leinster Edinburgh, Scotland Frankfurt am Main, Hesse Geneva, Canton of Geneva Glasgow, Scotland Greater Manchester, England Gurugram, Haryana Hamburg, Hamburg Henderson, Nevada Hong Kong, Central and Western District Ipswich, England Istanbul, Istanbul Knutsford, England Leeds, England Liverpool, England London, England Luxembourg, Luxembourg Maidstone, England Mexico City, Mexico City Milan, Lombardy Monaco, Municipality of Monaco Mumbai, Maharashtra New Delhi, National Capital Territory of Delhi New York, New York Noida, Uttar Pradesh Northampton, England Norwich, England Paris, Île-de-France Region Prague, Czechia Pune, Maharashtra Reading, England Saint Helier, St Helier San Francisco, California Seattle, Washington Sheffield, England Singapore, Singapore Southampton, England St Peter Port, St Peter Port Stafford, England Sunderland, England Tel Aviv, Tel Aviv Tokyo, Tokyo Toronto, Ontario Washington, DC Welwyn Garden City, England Whippany, New Jersey Wilmington, Delaware Zurich, Canton of Zurich
+Location Location Aberdeen, Scotland Belfast, Northern Ireland Bengaluru, Karnataka Birmingham, England Bournemouth, England Bristol, England Calgary, Alberta Cambridge, England Chennai, Tamil Nadu Chicago, Illinois Cramlington, England Douglas, Douglas Edinburgh, Scotland Frankfurt am Main, Hesse Geneva, Canton of Geneva Glasgow, Scotland Greater Manchester, England Gurugram, Haryana Hamburg, Hamburg Henderson, Nevada Hong Kong, Central and Western District Ipswich, England Knutsford, England Leeds, England London, England Luxembourg, Luxembourg Maidstone, England Mexico City, Mexico City Milan, Lombardy Monaco, Municipality of Monaco Mumbai, Maharashtra New Delhi, National Capital Territory of Delhi New York, New York Noida, Uttar Pradesh Northampton, England Norwich, England Paris, Île-de-France Region Prague, Czechia Pune, Maharashtra Reading, England Saint Helier, St Helier San Francisco, California Seattle, Washington Sheffield, England Singapore, Singapore Southampton, England St Peter Port, St Peter Port Stafford, England Sunderland, England Tel Aviv, Tel Aviv Tokyo, Tokyo Toronto, Ontario Washington, DC Welwyn Garden City, England Whippany, New Jersey Wilmington, Delaware Zurich, Canton of Zurich
 Add x
 Sign up
 *By submitting your information, you acknowledge that you have read our privacy policy and consent to receive email communication from Barclays.

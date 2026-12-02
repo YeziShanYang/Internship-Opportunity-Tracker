@@ -42,7 +42,6 @@ espa
 etched
 exa
 fab2
-formulary
 gecko-robotics
 genesis-molecular-ai
 genmd
@@ -53,7 +52,6 @@ helion
 heliux
 human-computer-lab
 ibotta
-interplay
 kognitos
 kos.ai
 leantechniques
@@ -64,6 +62,7 @@ mistral.ai
 modal
 n1
 neocognition
+netic
 northwoodspace
 notion
 odysseyml
@@ -78,7 +77,6 @@ phonic
 physicalintelligence
 plot
 pluralis-research
-preply
 prophet-security
 pylon-labs
 quadrillion-labs
@@ -149,8 +147,6 @@ MaticRobots	Manufacturing Design Engineer Intern @ Menlo Park, CA	Type=Intern; U
 MaticRobots	Mechanical Design Engineer Intern @ Menlo Park, CA	Type=Intern; URL=https://jobs.ashbyhq.com/MaticRobots/4b9f178f-5346-443d-899e-4d8a76372517
 MaticRobots	Product Design Intern @ Menlo Park, CA	Type=Intern; URL=https://jobs.ashbyhq.com/MaticRobots/655f8bb2-26f0-4324-acd6-f9c0d0d24f6b
 NorthwoodSpace	Lifecycle Electrical Engineer (Prism) - New Grad @ Torrance, CA	Type=FullTime; URL=https://jobs.ashbyhq.com/northwoodspace/ca559bda-f67e-4bbd-a9d8-4737b5fe02e0
-NorthwoodSpace	Supply Chain Data & Analytics Intern (2027 Summer Internship) @ Torrance, CA	Type=Intern; URL=https://jobs.ashbyhq.com/northwoodspace/69f99cd7-3ce7-413a-8cfe-29b7ccbc1490
-NorthwoodSpace	Supply Chain Operations Intern (2027 Summer Internship) @ Torrance, CA	Type=Intern; URL=https://jobs.ashbyhq.com/northwoodspace/7bfa4ec0-7d5a-475b-aa2b-0cd0741e1549
 Serval	Software Engineer Intern @ San Francisco	Type=FullTime; URL=https://jobs.ashbyhq.com/Serval/d7fb089c-db8a-4877-a5f3-73a09e67f54b
 Sierra	APX (New Grad 2027) @ San Francisco, CA	Type=FullTime; URL=https://jobs.ashbyhq.com/Sierra/d9c445da-c7b4-43a3-8d71-d367681c3015
 Sierra	Research Intern @ San Francisco, CA	Type=Intern; URL=https://jobs.ashbyhq.com/Sierra/ef896ee9-e903-4a1f-84c2-537373cb9081
@@ -203,8 +199,33 @@ astera	Robotics Systems Intern @ Emeryville HQ	Type=Intern; URL=https://jobs.ash
 auctor	Software Engineering Intern @ New York	Type=FullTime; URL=https://jobs.ashbyhq.com/auctor/9d67c881-3ca7-4616-a059-e94c03e19607
 axiommath	Intern, Special Projects (MBA) @ Palo Alto	Type=Intern; URL=https://jobs.ashbyhq.com/axiommath/aa792a94-04dc-4bad-a0bf-c2dea06b6927
 axiommath	Member of Technical Staff Intern @ Palo Alto	Type=Intern; URL=https://jobs.ashbyhq.com/axiommath/bc494f2d-64d0-4f8e-a18a-3c9059d5940e
+barnes	1L Summer Associate @ Atlanta	Type=FullTime; URL=https://jobs.ashbyhq.com/barnes/a296a842-fd3d-456c-87a6-95143b90ea65
+barnes	1L Summer Associate @ Chicago	Type=FullTime; URL=https://jobs.ashbyhq.com/barnes/2a9b02ce-d549-4993-a97b-46f8eb115e1e
+barnes	1L Summer Associate @ Dallas	Type=FullTime; URL=https://jobs.ashbyhq.com/barnes/8ee551c4-4797-427b-9090-49fd857bbafa
+barnes	1L Summer Associate @ Grand Rapids	Type=FullTime; URL=https://jobs.ashbyhq.com/barnes/69c05d22-15ce-4f47-a94a-ed60c7a6ed8b
+barnes	1L Summer Associate @ Indianapolis	Type=FullTime; URL=https://jobs.ashbyhq.com/barnes/5b967f5c-7ce9-4b78-821d-7918821f38c6
+barnes	1L Summer Associate @ Minneapolis	Type=FullTime; URL=https://jobs.ashbyhq.com/barnes/3a9e8651-e861-4f92-970d-c056c3a0b3ba
+barnes	1L Summer Associate @ Raleigh	Type=Intern; URL=https://jobs.ashbyhq.com/barnes/dadd6976-741c-4e50-bbec-953d7f16cdc6
+barnes	1L Summer Associate @ South Bend	Type=Intern; URL=https://jobs.ashbyhq.com/barnes/8ed5d9bd-eb07-48d7-89b2-04717c13240e
+barnes	1L Summer Associate @ Washington, D.C.	Type=FullTime; URL=https://jobs.ashbyhq.com/barnes/ba68eb20-0a57-4a82-a969-ab56c49adda5
 barnes	2027 BT RISE Internship - Information Security @ Indianapolis	Type=Intern; URL=https://jobs.ashbyhq.com/barnes/c77ef2c2-6aeb-4350-9fd4-842931c14177
 barnes	2027 BT RISE Internship - Information Technology Data Intern @ Indianapolis	Type=FullTime; URL=https://jobs.ashbyhq.com/barnes/1881dbc0-846e-4805-968f-4e27d663f7b0
+barnes	2L Summer Associate @ Atlanta	Type=Intern; URL=https://jobs.ashbyhq.com/barnes/8fc414e8-b22d-40e7-9b87-b0d745c2e23d
+barnes	2L Summer Associate @ Boston	Type=Intern; URL=https://jobs.ashbyhq.com/barnes/a79aa283-79bd-4f8f-a7b0-e548ac6ad989
+barnes	2L Summer Associate @ Chicago	Type=Intern; URL=https://jobs.ashbyhq.com/barnes/8a12e218-46d7-4fc5-868b-3c4565dfa06a
+barnes	2L Summer Associate @ Columbus	Type=Intern; URL=https://jobs.ashbyhq.com/barnes/224732cb-82c7-448a-b806-9a27c8fd0815
+barnes	2L Summer Associate @ Dallas	Type=Intern; URL=https://jobs.ashbyhq.com/barnes/892a89fa-7a9f-4fa3-ae58-f599555ccb57
+barnes	2L Summer Associate @ Delaware	Type=Intern; URL=https://jobs.ashbyhq.com/barnes/48f83e1f-ae52-4e7f-99dc-3be4ae1726c0
+barnes	2L Summer Associate @ Grand Rapids	Type=Intern; URL=https://jobs.ashbyhq.com/barnes/edd25332-7cf2-491d-950c-bb0eeb6d5aea
+barnes	2L Summer Associate @ Indianapolis	Type=Intern; URL=https://jobs.ashbyhq.com/barnes/9037b9f5-f358-450c-8f1a-08890d16bf98
+barnes	2L Summer Associate @ Los Angeles	Type=Intern; URL=https://jobs.ashbyhq.com/barnes/403b4ceb-168a-4bfb-9cb2-ccb9e104b2c7
+barnes	2L Summer Associate @ Nashville	Type=Intern; URL=https://jobs.ashbyhq.com/barnes/59f1e092-edf7-43c7-897e-8d6e42859e06
+barnes	2L Summer Associate @ New Jersey	Type=Intern; URL=https://jobs.ashbyhq.com/barnes/46195761-4000-4005-9880-a7e3a29b8a0c
+barnes	2L Summer Associate @ Philadelphia	Type=Intern; URL=https://jobs.ashbyhq.com/barnes/52673721-38d4-401f-968b-f90963007ce5
+barnes	2L Summer Associate @ Raleigh	Type=Intern; URL=https://jobs.ashbyhq.com/barnes/08c075ed-d5f4-4c4d-88d4-3f73b05b42cd
+barnes	2L Summer Associate @ San Diego	Type=Intern; URL=https://jobs.ashbyhq.com/barnes/b3da0ad1-cd1d-42b3-a455-18c123aa518a
+barnes	2L Summer Associate @ South Bend	Type=Intern; URL=https://jobs.ashbyhq.com/barnes/37710e1c-f21d-4c99-ba78-0de881100612
+barnes	2L Summer Associate @ Washington, D.C.	Type=Intern; URL=https://jobs.ashbyhq.com/barnes/a91154e2-9df4-4618-8fab-631c23044505
 base-power	Accounting Intern @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/base-power/1b275bc7-7ea3-49f2-a41a-209431458d36
 base-power	Deployments Engineering Intern @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/base-power/0f7fefdb-7218-40c6-893f-859b08fb3935
 base-power	Deployments Operations Intern @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/base-power/7be0dc29-e42c-4a1f-8512-fd94c13aabf2
@@ -307,7 +328,6 @@ fab2	Process Engineering Intern - Summer @ Austin	Type=Intern; URL=https://jobs.
 fab2	Process Engineering Intern - Winter @ Austin	Type=Intern; URL=https://jobs.ashbyhq.com/Fab2/476007f4-4f8c-4160-86c2-8be11c5efee4
 fab2	Rust Software Engineering Intern, Chip Design Tools - Summer @ Austin	Type=Intern; URL=https://jobs.ashbyhq.com/Fab2/2b0ab443-c7d8-4547-9766-111747f0b361
 fab2	Rust Software Engineering Intern, Chip Design Tools - Winter @ Austin	Type=Intern; URL=https://jobs.ashbyhq.com/Fab2/4e3958f5-4e0d-4acc-9072-e40822ddf904
-formulary	Software Engineering Intern @ New York City (4 days on-site)	Type=Intern; URL=https://jobs.ashbyhq.com/formulary/bbc4fef5-3cff-4879-89bc-65aba1214b04
 gecko-robotics	AI/Machine Learning Engineering Intern @ New York City	Type=FullTime; URL=https://jobs.ashbyhq.com/gecko-robotics/c097505b-0a28-4a33-a917-268f463641e8
 gecko-robotics	Full Stack Software Engineering Intern @ New York City	Type=FullTime; URL=https://jobs.ashbyhq.com/gecko-robotics/01138338-ff3c-4982-8ba3-5401386bf082
 gecko-robotics	Software Engineering Intern @ Pittsburgh	Type=FullTime; URL=https://jobs.ashbyhq.com/gecko-robotics/24561868-f075-4edf-a991-59ff0174e92a
@@ -347,7 +367,6 @@ ibotta	Information Security Intern @ Hybrid - Denver	Type=FullTime; URL=https://
 ibotta	Information Technology Intern @ Hybrid - Denver	Type=FullTime; URL=https://jobs.ashbyhq.com/ibotta/a3981036-8c0e-47f3-8720-92362bbbda4f
 ibotta	Product Design Intern @ Hybrid - Denver	Type=FullTime; URL=https://jobs.ashbyhq.com/ibotta/18bc055e-8958-4a09-9d5d-59894e6b9747
 ibotta	Software Engineer Intern @ Denver, CO	Type=FullTime; URL=https://jobs.ashbyhq.com/ibotta/3130669e-16aa-4f63-834d-b83571c8d269
-interplay	AI Labs Intern @ New York	Type=Contract; URL=https://jobs.ashbyhq.com/interplay/bdf67758-1f20-4a01-8bb3-ccebfa79e9ac
 kognitos	Software Engineer Intern (AI-Native) — Fall 2026 @ San Jose - HQ	Type=FullTime; URL=https://jobs.ashbyhq.com/Kognitos/a3c5bd4c-f6fb-4eb0-b943-e0e1a1d878c5
 kos.ai	Software Engineer Intern @ San Francisco	Type=FullTime; URL=https://jobs.ashbyhq.com/kos.ai/efab6ffb-9658-47f7-8b5f-a295c55957d3
 leantechniques	Software Intern - Hybrid @ Hybrid	Type=FullTime; URL=https://jobs.ashbyhq.com/leantechniques/c89ba377-fab3-4246-a0cf-9d954cf4c862
@@ -366,9 +385,8 @@ n1	New Grad Software Engineer (Full Stack) @ New York City	Type=FullTime; URL=ht
 n1	Software Engineer Intern (Backend, Rust) @ New York City	Type=Intern; URL=https://jobs.ashbyhq.com/n1/afe7deb5-9cfd-4926-bcb4-058d418592a6
 n1	Software Engineer Intern (Fullstack) @ New York City	Type=Intern; URL=https://jobs.ashbyhq.com/n1/298585c3-96b1-4728-8d37-31482f85a064
 neocognition	Research Intern @ Palo Alto	Type=Intern; URL=https://jobs.ashbyhq.com/neocognition/f6b58e72-94eb-4090-a84e-d96197ffeb76
+netic	Software Engineer, Intern @ San Francisco	Type=Intern; URL=https://jobs.ashbyhq.com/netic/4fdf0ad2-7cc7-465d-8045-80adf42e90f1
 northwoodspace	Lifecycle Electrical Engineer (Prism) - New Grad @ Torrance, CA	Type=FullTime; URL=https://jobs.ashbyhq.com/northwoodspace/ca559bda-f67e-4bbd-a9d8-4737b5fe02e0
-northwoodspace	Supply Chain Data & Analytics Intern (2027 Summer Internship) @ Torrance, CA	Type=Intern; URL=https://jobs.ashbyhq.com/northwoodspace/69f99cd7-3ce7-413a-8cfe-29b7ccbc1490
-northwoodspace	Supply Chain Operations Intern (2027 Summer Internship) @ Torrance, CA	Type=Intern; URL=https://jobs.ashbyhq.com/northwoodspace/7bfa4ec0-7d5a-475b-aa2b-0cd0741e1549
 notion	Product Design Intern (Summer 2027) @ New York, New York	Type=Intern; URL=https://jobs.ashbyhq.com/notion/ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9
 notion	Software Engineer Intern (Summer 2027) @ San Francisco, California	Type=Intern; URL=https://jobs.ashbyhq.com/notion/3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c
 notion	Software Engineer, New Grad (Dec 2026) @ San Francisco, California	Type=FullTime; URL=https://jobs.ashbyhq.com/notion/e32799d2-8ef8-4803-8189-c72514afa816
@@ -393,7 +411,6 @@ physicalintelligence	Mechatronics Intern @ San Francisco	Type=FullTime; URL=http
 physicalintelligence	Research Internships @ San Francisco	Type=Intern; URL=https://jobs.ashbyhq.com/physicalintelligence/f020ff1a-4b4c-4415-8434-2da5010a7076
 plot	Co-op -- Applied AI @ New York City	Type=FullTime; URL=https://jobs.ashbyhq.com/plot/5f8cfeaa-c368-480f-aaa5-de52452a63d0
 pluralis-research	Research Scientist Intern @ San Francisco	Type=FullTime; URL=https://jobs.ashbyhq.com/pluralis-research/c8f78978-a693-4863-bcc0-66af5c3fd0be
-preply	Tutor Academy Senior Specialist @ Kyiv	Type=FullTime; URL=https://jobs.ashbyhq.com/preply/07ca6c0a-01ac-41c9-8f3a-67805cd78f86
 prophet-security	Software Engineer, Backend Intern @ Palo Alto (In office)	Type=FullTime; URL=https://jobs.ashbyhq.com/prophet-security/6319cd03-3d5f-47b9-815b-0f8b0d184612
 prophet-security	Software Engineer, Backend New Graduate @ Palo Alto (Hybrid)	Type=FullTime; URL=https://jobs.ashbyhq.com/prophet-security/51415149-9b19-4164-84b9-2ffa78478069
 pylon-labs	Software Engineer, Intern @ San Francisco	Type=FullTime; URL=https://jobs.ashbyhq.com/pylon-labs/fcea8b52-81f1-4b0c-b575-d7b180faec4d
@@ -431,6 +448,7 @@ rivianvw.tech	Software Engineering Intern - Connected Systems (Summer 2027) @ Pa
 rivianvw.tech	Software Engineering Intern - Embedded Platforms (Summer 2027) @ Palo Alto, California	Type=Intern; URL=https://jobs.ashbyhq.com/rivianvw.tech/30c3af69-2dfc-4224-9abc-b2d9c0c41048
 rivianvw.tech	Software Engineering Intern - Vehicle Controls (January - August 2027) @ Irvine, California	Type=Intern; URL=https://jobs.ashbyhq.com/rivianvw.tech/f5aa59d9-4fdc-42d5-931d-efd9e6d96f2f
 rivianvw.tech	Software Engineering Intern - Vehicle Controls (Summer 2027) @ Palo Alto, California	Type=Intern; URL=https://jobs.ashbyhq.com/rivianvw.tech/cb3559f0-2514-45f1-8d36-a11fa1dded0c
+rivianvw.tech	Technical Program Management Intern (Summer 2027) @ Palo Alto, California	Type=Intern; URL=https://jobs.ashbyhq.com/rivianvw.tech/7dabfc30-b9b7-4227-a6f8-38f169f599aa
 saronic	EHS Intern (Summer 2027) @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/saronic/45058422-8f60-426d-af8a-a5567d68deb7
 saronic	Electrical Engineer Intern (Summer 2027) @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/saronic/c7779462-3c4c-44d9-8314-1be93a0e478a
 saronic	Enterprise Technology Intern - AI and Automation (Summer 2027) @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/saronic/6118e5ce-36b0-4f9a-a0c4-34dceb46b9c1
@@ -456,6 +474,7 @@ simular	GTM Intern, Strategy & Operations @ Palo Alto	Type=Intern; URL=https://j
 simular	PhD Research Intern @ Palo Alto	Type=Intern; URL=https://jobs.ashbyhq.com/simular/94cbb2c9-392a-4cea-a9bf-cb6c80be3009
 simular	Software Engineer Intern @ Palo Alto	Type=Intern; URL=https://jobs.ashbyhq.com/simular/063f177b-c3f2-44d2-8eeb-622a977e7d5a
 skydio	Autonomy Engineer Intern, 2027 @ San Mateo, California, United States	Type=Intern; URL=https://jobs.ashbyhq.com/skydio/d39c46ce-a4e9-45d2-99bf-17e3b7dac34b
+skydio	Autonomy Engineer Intern, Autonomy Infrastructure, Systems and Tools, 2027 (HQ) @ San Mateo, California, United States	Type=Intern; URL=https://jobs.ashbyhq.com/skydio/ec82eb16-a5b4-46e7-827a-326b33d7d2cb
 skydio	Autonomy Engineer Intern, Computer Vision / Deep Learning, 2027 @ San Mateo, California, United States	Type=Intern; URL=https://jobs.ashbyhq.com/skydio/ae4a6f7d-a240-4fa2-8c8e-04cc906e4ef9
 skydio	Electrical Engineer Intern @ San Mateo, California, United States	Type=Intern; URL=https://jobs.ashbyhq.com/skydio/57336f0f-a8ed-4ede-b6da-d399e5335fe4
 skydio	Embedded Software Engineer Intern - Winter 2027 @ San Mateo, California, United States	Type=Intern; URL=https://jobs.ashbyhq.com/skydio/d79ccbaa-2901-4303-bd90-675db7802366

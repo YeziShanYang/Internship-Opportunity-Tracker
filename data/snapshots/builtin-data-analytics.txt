@@ -31,6 +31,17 @@ Save Job Alert
 Save Alert
 Maximum of 25 job preferences reached.
 Top Internship Data &amp; Analytics Jobs
+PwC
+State and Local Tax (SALT) - Data Engineering - Intern - Summer 2027
+<age> Saved
+Hybrid
+6 Locations
+29K-48K Hourly
+Internship
+29K-48K Hourly
+Internship
+Artificial Intelligence &#x2022; Professional Services &#x2022; Business Intelligence &#x2022; Consulting &#x2022; Cybersecurity &#x2022; Generative AI
+Supports state and local tax technology projects through research, tax compliance assistance, application development, system integration, and software engineering tasks. The intern will help automate tax-related processes, contribute to tailored client solutions, and collaborate with team members while developing programming and tax technology skills.
 Takeda
 2027 Summer Internship Program: Digital Complaint System Developer
 <age> Saved
@@ -79,6 +90,10 @@ AdTech &#x2022; eCommerce &#x2022; Food &#x2022; Marketing Tech &#x2022; Retail
 Analyze machine-learning settings in the RELEX demand planning module, with emphasis on weather data for retail forecasting. Evaluate forecast performance, assess data integrity and workflows, and develop configuration recommendations for the superuser team. The intern will support demand planning systems, business process improvement, and data-driven decision-making while participating in mentoring, development, networking, and project presentation activities.
 Top Skills:
 Data Analytics Machine Learning Excel MS Office Microsoft Powerpoint Programming Relex
+New
+Cut your apply time in half.
+Use our AI Assistant to automatically fill your job applications.
+Use For Free
 Spectrum
 2027 Summer Intern: Associate Billing Solutions Analyst (Customer Operations)
 <age> Saved
@@ -90,10 +105,6 @@ eCommerce &#x2022; Information Technology &#x2022; Internet of Things &#x2022; M
 Paid, full-time summer intern supporting billing solutions projects in the telecommunications industry. Responsibilities may include developing agentic AI offer generation, designing and analyzing operational information, communicating findings, and troubleshooting system and data issues in production. The role also includes professional development, networking, mentorship, and cross-functional internship activities.
 Top Skills:
 Agentic Ai Microsoft Access Excel Microsoft Powerpoint Microsoft Word
-New
-Cut your apply time in half.
-Use our AI Assistant to automatically fill your job applications.
-Use For Free
 TransUnion
 Data Analysis Internship - Summer 2027
 <age> Saved
@@ -140,21 +151,6 @@ Information Technology &#x2022; Software &#x2022; Financial Services &#x2022; Bi
 As a PhD intern, you will design and develop software solutions for automated trading systems, collaborating closely with the Quantitative Research team.
 Top Skills:
 C&#x2B;&#x2B; Python R
-Enova
-Analytics Internship Summer 2027 (Hybrid)
-<age> Saved
-Easy Apply
-Hybrid
-Chicago, IL, USA
-Easy Apply
-33-35 Hourly
-Internship
-33-35 Hourly
-Internship
-Fintech &#x2022; Information Technology &#x2022; Machine Learning &#x2022; Software &#x2022; Analytics &#x2022; Financial Services
-Analytics interns develop and test lending and verification models, conduct statistical and financial analyses, recommend risk, marketing, and operational strategies, create KPIs with senior management, and present findings to executives. The internship involves collaboration across Analytics teams and requires advanced Python programming, SQL, statistical and machine learning knowledge, and the ability to communicate technical concepts clearly.
-Top Skills:
-Machine Learning Python Relational Databases SQL
 1
 2
 3

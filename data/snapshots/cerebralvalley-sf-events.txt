@@ -16,123 +16,113 @@ Sign In
 Discover
 Featured Previous slide
 Next slide
-Nov 30
-re:Invent 2026 Watch Parties
-Mon, Nov 30 · 5:30 PM PST
-AWS Builder Loft
-The AWS Builder Loft will host a livestream of the re:Invent 2026 Developer Keynote, featuring the latest announcements and tools for builders. Attendees will get a front-row look at what’s next for the developer community.
-Dec 5
-Hackallax: Presented by Parallax &amp; Anthropic
-Sat, Dec 5 · 9:00 AM PST
-San Francisco, CA
-Parallax and Anthropic will host a hands-on hardware-building weekend featuring industrial fabrication tools, an air-powered motor challenge, and open-ended prototyping. The event will wrap with live demos, a fireside chat, and awards, with prizes including 3D printers and Claude API credits.
 Dec 4
 Shack15 Holiday Party
 Fri, Dec 4 · 7:45 PM PST
 Shack15
 On Friday, December 4, a winter-gala-meets-Ibiza night will bring holiday cocktails, a complimentary first drink, and house and techno sets from Berlin melodic-house DJ Julius, Avatar State, Beans on Toast, ChrisDN, and MONĪ. Gala attire will lean red and silver or white and beige, with dancing continuing at an afterparty.
-Dec 1
-How to train LLMs to beat frontier models
-Tue, Dec 1 · 6:00 PM PST
-AWS Builder Loft
-AWS experts will lead a hands-on workshop showing how to train a specialized model to outperform a frontier model on a narrow task. The session will unpack Phonely’s approach, then guide attendees through fine-tuning their own model.
-Nov 30
-Richard Socher | Why AI is Key to Unlocking New Era of Scientific Discovery
-Mon, Nov 30 · 12:00 PM PST LIVE
-Gates Computer Science
-On November 30, 2026, Richard Socher, CEO of Recursive, will speak as part of the lab’s seminar series.
-Nov 30
-Humanoid Happy Hour
-Mon, Nov 30 · 5:00 PM PST
+Dec 5
+Hackallax: Presented by Parallax &amp; Anthropic
+Sat, Dec 5 · 9:00 AM PST
 San Francisco, CA
-Akkar, OMNI Ventures and OPTIM will host a relaxed, small-group drinks gathering ahead of Humanoids Summit, bringing together founders, engineers, operators and investors working in humanoids, physical AI and robotics, without talks or pitches. Hosts bring deep experience in engineering talent, early-stage manufacturing investment, factory access and real-world AI communities.
-Nov 30
-Deep Tech Founders&#x27; Social | MFV Partners x Rho
-Mon, Nov 30 · 5:30 PM PST
-San Francisco, CA
-MFV Partners will bring deep tech founders together for an evening of food, drinks, and conversation, with Rho supporting as an ecosystem partner. The gathering will create space for founders to connect and share perspectives.
+Parallax and Anthropic will host a hands-on hardware weekend where teams use industrial fabrication tools to build and test an air-powered motor or create a freestyle machine. The program will feature live demos, a fireside chat, and awards, with support from Founders Fund, Lux Capital, Diffusion, and Eclipse.
 Nov 30
 re:Invent 2026 Watch Parties
-Mon, Nov 30 · 5:30 PM PST
+Mon, Nov 30 · 5:30 PM PST LIVE
 AWS Builder Loft
 The AWS Builder Loft will host a livestream of the re:Invent 2026 Developer Keynote, featuring the latest announcements and tools for builders. Attendees will get a front-row look at what’s next for the developer community.
 Nov 30
-Year-End AI Automation Sprint &amp; Founder Lounge
-Mon, Nov 30 · 5:30 PM PST
-Alloy Collective
-Attendees will build and test a practical AI-assisted workflow for 2027 using safe sample data, then wrap up the year with relaxed conversation among founders.
-Nov 30
-The Future of You: Rethinking Your Value in the Age of AI
-Mon, Nov 30 · 6:00 PM PST
-San Francisco, CA
-Light Dao’s salon will bring conscious entrepreneurs and investors into conversation about how AI will reshape work, human value, and new opportunities for contribution. Managing Partner of Daymaker Ventures Tonya Long, whose 25-year career spans corporate leadership, enterprise technology, and entrepreneurship, including 400+ products brought to market and 20+ M&amp;A transactions, will discuss the future of work with Light Dao co-founder Ruby Yeh.
-Nov 30
-CapCut x ElevenLabs - Chroma Awards - San Francisco Creator Meetup
-Mon, Nov 30 · 6:00 PM PST
-San Francisco, CA
-The Chroma Awards Season 2 gathering will bring together filmmakers, animators, musicians, game creators, entrants, finalists, judges, and AI creative technologists for a CapCut demo and screening, Q&amp;A, and networking. Attendees will connect with the creative teams behind the season and explore generative video, audio, and 3D tools.
-Nov 30
-art x robotics salon
-Mon, Nov 30 · 6:30 PM PST
-Mission Robotics
-Artists, designers, and builders working in human-robot interaction will explore how robots should look, feel, and connect with people, with projects, prototypes, and perspectives in the mix. The BCI company will sponsor the evening.
-Nov 30
-How to build a sales agent
-Mon, Nov 30 · 7:00 PM PST
-San Francisco, CA
-The event will explore how agentic AI can move sales systems beyond constant human direction and help determine what to do next. Attendee qualifications are not specified.
-Nov 30
-SF Lean Meetup
-Mon, Nov 30 · 7:00 PM PST
-Mox
-The weekly Lean meetup will feature presentations and discussions on formal methods, software verification, AI, and mathematics, with beginners welcome. Mox, a coworking and community space for AI safety, will host.
-Dec 1
-Hard Things
-Tue, Dec 1 · 5:00 PM PST
-1400 Industrial Way
-Hard Things Holiday will feature an intimate, unfiltered conversation with Adeo Ressi, CEO of Decile Group, Chairman of the Founder Institute, serial founder, investor, and inventor of the SAFE note. The discussion will explore the frontier of Physical AI, drawing on Ressi’s experience founding 11 startups and launching 14 venture funds.
+re:Invent 2026 Watch Parties
+Mon, Nov 30 · 5:30 PM PST LIVE
+AWS Builder Loft
+The AWS Builder Loft will host a livestream of the re:Invent 2026 Developer Keynote, featuring the latest announcements and tools for builders. Attendees will get a front-row look at what’s next for the developer community.
 Dec 1
 Local AI Drinks with Ivan Fioravanti
-Tue, Dec 1 · 5:00 PM PST
+Tue, Dec 1 · 5:00 PM PST LIVE
 Southern Pacific Brewing
 AI specialist Ivan will share insights from his extensive work testing and optimizing Apple Silicon inference engines and benchmarking their performance.
 Dec 1
-Nobody Reads Your Tweets (Yet): X for Founders
-Tue, Dec 1 · 5:30 PM PST
-WorkOS
-VibeFlow (YC S25) and WorkOS will kick off a founder distribution series with a practical session on building an audience on X, featuring a fireside chat, live profile teardowns, and Q&amp;A. Speakers include Wayne Sutton, Head of Community at Convex, and YC W25 co-founders Gregor Zunic of Browser Use and Zach Dive of Adam.
-Dec 1
-Agentics Foundation Meetup
-Tue, Dec 1 · 5:30 PM PST
-199 Museum Way
-The Agentics Foundation will spotlight the momentum behind its ecosystem, backed by 110 million downloads and 200,000 GitHub stars, at a December 1 evening event.
-Dec 1
-Agentics Foundation San Francisco
-Tue, Dec 1 · 5:30 PM PST
-199 Museum Way
-The Agentics Foundation will bring developers, founders, researchers, and AI enthusiasts together to explore agentic AI, open source, and real-world projects. Hosted by Reuven “Ruv” Cohen, whose open-source work has reached 110 million downloads and 200,000 GitHub stars, the evening will spark ideas and connections among builders.
-Dec 1
-Voice AI Agent Workshop for Business Owners
-Tue, Dec 1 · 6:00 PM PST
-Kitsch + Sync
-Business owners and managers will build a working voice AI agent in a hands-on, one-hour workshop led by Eclipse AI, a certified ElevenLabs partner. They’ll learn to handle calls, answer questions, book appointments, take orders, connect to business systems, and test their agent live.
-Dec 1
-Off the Record - YC Founders Dinner
-Tue, Dec 1 · 6:00 PM PST
-Copra
-YC founders, senior AI leaders, and ML researchers will swap candid, off-the-record insights on what’s working, and not working, with AI in production, with no pitches. Hosted by Unsiloed (YC F25), the document layer for AI products.
-Dec 1
 AGI Society San Francisco December Chapter Event
-Tue, Dec 1 · 6:00 PM PST
+Tue, Dec 1 · 6:00 PM PST LIVE
 590 Howard St
 AGI Society Chapter Event #2 will feature opportunities for sponsorship, speaking, and presentations; interested participants can contact outreach@agi-society.org.
 Dec 1
+Open Mic: Demo Night with Deepgram
+Tue, Dec 1 · 6:00 PM PST LIVE
+505 Howard St
+Deepgram’s Open Mic will showcase hands-on voice projects, from real-time AI avatars and voice games to accessibility tools and robots, with attendees able to test the demos. Builders using Deepgram can also share a five-minute demo in person or remotely.
+Dec 1
+Off the Record - YC Founders Dinner
+Tue, Dec 1 · 6:00 PM PST LIVE
+Copra
+YC founders, senior AI leaders, and ML researchers will swap candid, off-the-record insights on what’s working, and not working, with AI in production, with no pitches. Hosted by Unsiloed (YC F25), the document layer for AI products.
+Dec 1
 How to train LLMs to beat frontier models
-Tue, Dec 1 · 6:00 PM PST
+Tue, Dec 1 · 6:00 PM PST LIVE
 AWS Builder Loft
 Phonely CEO Will Bodewes and ML researcher Amit Kiran Rege will demonstrate how to turn real phone conversations into training data, fine-tune a small model on AWS GPUs, and evaluate its performance against base and frontier models. Engineers, AI practitioners, and technical founders will explore how to spot model failures and decide what to improve next.
 Dec 1
-When Agents Compete: The Hidden Bottlenecks of Scale | RocketRide × Hotdata Fireside
-Tue, Dec 1 · 6:00 PM PST
-360 Post St
-RocketRide co-founder and COO Joe Maionchi and Hotdata co-founder and CEO Divya Ranganathan will unpack what breaks as AI agent systems scale, from data contention and production risks to costs and debugging. The fireside chat will include audience Q&amp;A and networking with engineers and founders building agents for production.
+Robo Plov × Safe Learning Under Uncertainty
+Tue, Dec 1 · 7:00 PM PST LIVE
+Menlo Park, CA
+Former NASA JPL robotics researcher and aerospace engineer Rayan Mazouz will explain how safety certificates can provide rigorous guarantees as autonomous robots learn and adapt under uncertainty. The talk and Q&amp;A will draw on his work on the Mars Perseverance mission, precision-landing algorithms, and safe robotics research, followed by dinner and a sauna.
+Dec 2
+Milo’s AI Coffee Meetup
+Wed, Dec 2 · 8:30 AM PST
+The Grove Restaurant &amp; Bar
+AI builders will connect over coffee with quick introductions and an open conversation about their work and ideas. The meetup will wrap with an optional group photo.
+Dec 2
+TVOT SF 2026
+Wed, Dec 2 · 8:30 AM PST
+103 Montgomery St
+TVOT SF 2026 will bring television and advertising leaders together to explore AI’s impact on media buying, creative, measurement, production, distribution, and more. The intimate, discussion-focused event will connect industry visionaries with AI innovators and foster practical conversations, partnerships, and collaboration.
+Dec 2
+ando: &amp; IRL onboarding
+Wed, Dec 2 · 8:30 AM PST
+San Francisco, CA
+Ando’s team, backed by Index Ventures and Accel, will share early product insights and help attendees set up real team workflows in its AI-native Slack alternative. The small-group session will include pastries, strong coffee, a free Business plan for up to 20 seats, and $300 in workspace usage credits per team.
+Dec 2
+AI Builders Breakfast with 1Password x Founders Bay x You.com
+Wed, Dec 2 · 9:30 AM PST
+San Francisco, CA
+AI founders, engineers, developers, and investors will explore how AI agents, open-source innovation, and security are shaping the next generation of products through lightning talks and panels hosted by Founders Bay, 1Password, and You.com. Founders Bay’s 200,000-plus community of founders, executives, investors, and operators will bring a builder-focused perspective, with a Tesla vehicle experience rounding out the program.
+Dec 2
+Coffee Club | Early Stage B2B Tech Founders &amp; Funders
+Wed, Dec 2 · 10:00 AM PST
+San Francisco, CA
+Forum Ventures’ Deirdre Clute and Sruthi Sivanandan will host a relaxed coffee meetup for pre-Series A B2B and AI founders and investors, with an emphasis on creating space for underrepresented voices in tech. The gathering will offer a chance to connect with peers and VCs, backed by Forum Ventures’ experience as an early-stage fund, accelerator, and AI venture studio.
+Dec 2
+IGI BioML Journal Club - Coevolutionary mining of prokaryotic non-coding elements with a genome language model
+Wed, Dec 2 · 11:30 AM PST
+Innovative Genomics Institute Building
+Garyk Brixi of Stanford and the Arc Institute will present Minerva, a genome-language-model framework that detects coevolutionary signals without multiple sequence alignments. His team will share how it uncovered thousands of unannotated bacterial structures and revealed a novel reverse transcriptase-associated RNA system.
+Dec 2
+AI in Finance Lab
+Wed, Dec 2 · 12:30 PM PST
+San Francisco, CA
+Coterie CFO and Gaapsavvy will lead a hands-on AI in Finance Lab for CFOs, controllers, FP&amp;A leaders, and finance teams, featuring live workflow demos and guided exercises with frontier AI tools. Participants may be eligible for CPE credit through Deloitte, and will explore practical ways to build with AI and assess AI-native finance software.
+Dec 2
+Silicon Valley AI/Tech Investing Summit-Attend or Pitch
+Wed, Dec 2 · 1:00 PM PST
+2490 Middlefield Rd
+Angel Launch’s 110th monthly summit will bring together 400 startups and 70 investors across colocated healthtech and AI/tech investing sessions, with pitches, an exhibitor expo, and catered dinner. Keynote speaker Bing Gordon, Kleiner Perkins chief product officer and author of *Everybody Wins*, will headline alongside investor judges from Apple, Nvidia, Mighty Capital, and other firms.
+Dec 2
+Haas X GSB X Ello | Company Visit
+Wed, Dec 2 · 1:00 PM PST
+San Francisco, CA
+Attendees will hear how Y Combinator-backed edtech startup Ello built an AI reading coach that uses real books to help children strengthen their reading skills, followed by a team panel, Q&amp;A, and networking. The visit will also offer a chance to learn about Ello’s open roles.
+Dec 2
+Devin for Startups: Office Hours!
+Wed, Dec 2 · 4:00 PM PST
+San Francisco, CA
+Devin for Startups companies will get hands-on setup support, snacks, swag, coffee, and dinner during a flexible afternoon drop-in. The session will be hosted by Cognition Field Engineer Rose Huang, an AI-healthcare co-founder and former CTO, early Airplane engineer, and Facebook software engineer.
+Dec 2
+Physical AI South Bay Mixer: Deep Tech &amp; Forward-Deployed AI
+Wed, Dec 2 · 5:00 PM PST
+San Jose, CA
+House of 434 will host a year-end gathering focused on physical AI, forward-deployed engineering, and AI infrastructure, featuring live robotics and hardware demos, mentorship conversations, and networking with founders, researchers, investors, engineers, and industry leaders. Attendees will exchange practical insights on taking AI from development into real-world production across software, robotics, and industrial systems.
+Dec 2
+AI Infrastructure Night
+Wed, Dec 2 · 5:00 PM PST
+San Francisco, CA
+AI Infrastructure Night will feature four technical talks on building and operating production AI, from multi-provider sandbox routing and agent-ready infrastructure to deploying software in customer-controlled environments. Speakers include founders and engineers from Constal, Chalk AI, and Alien, sharing practical expertise in resilient compute, secure sandboxes, and AI operations.

@@ -286,7 +286,9 @@ EM-Resp/Emergency Management Response
 EM-RESP/Emergency Response
 Engineering (PFE-RCMR)
 Engineering Services - Fire Protection Engineering/ES-FPE
+Engineering Services - Weapons Facilities Operations/ES-WFO
 Engineering Services Division Fire Protection Engineering Group (ES-FPE)
+Environmental Protection and Compliance - Environmental Stewardship/EPC-ES
 EPC-CP/Environmental Compliance Programs
 EPC-CP/Environmental Protection and Compliance - Compliance Programs
 ES-DO/Engineering Services Division Office
@@ -333,6 +335,7 @@ IF-FWO/ Institutional Facilities Facility &amp; Waste Operations
 Institutional Quality and Performance Assurance—Institutional Quality (IQPA-IQ)
 Institutional Quality Group (IQPA-IQ)
 Institutional, Programmatic and SPP (FIN-INST)
+Intelligent &amp; Space Research - Space Instrument Realization (ISR5)
 IQPA-MPCL/Metrology Program &amp; Calibration Laboratory
 IQPA-PI Quality Assurance
 IQPA-PIQ/IQPA-Plutonium Infrastructure Quality
@@ -364,6 +367,7 @@ ISR-8/Space Nuclear Sensing
 ISR-DO/Intelligence &amp; Space Research
 ISR-DO/Intelligence and Space Research
 J-2/Dynamic Structure Design &amp; Engineering
+J-2/Dynamic Structure Design and Engineering
 J-4/DARHT Experiments And Radiographic Science
 J-4/DARHT Experiments and Radiographic Science Group
 J-6 / Engineering, Operations,, &amp; Physics Group
@@ -390,6 +394,7 @@ LOG-SUP/Logisitics Superintendent Field Work Execution
 LOG-SUP/Logistics Superintendent Field Work Execution
 LOG-SUP/Logistics Superintendent Field Work Execution Group
 M-3/Focused Experiments
+M-6 / Explosive Applications and Spec Prjcts
 M-6/Explosive Applications &amp; Special Projects Group
 M-6/Explosive Applications and Spec Prjcts
 M-8/HE FABRICATION AND DISPOSITION
@@ -438,12 +443,14 @@ MSS-TA55/MSS-TA55 Group
 MSS-UI/Utilities &amp; Infrastructure
 MSS-WASTE/MSS Waste Characterization &amp; Shipping Faciities (TWF/RANT/WCRRF)
 MSS-WC/Maintenance &amp; Site Services Work Control
+MSS-WC/Maintenance &amp; Site Services- Work Control
 MSS-WC/Maintenance &amp; Site Services-Work Control
 MSS-WFO/Weapons Facilities Operations
 MST-15/ Plutonium Microstructure &amp; Mechanics
 MST-15/Plutonium Microstructure &amp; Mechanics
 MST-15/Plutonium Microstructure and Mechanics
 MST-7 / Engineered Materials
+MST-7 / Polymers &amp; Coatings
 MST-7/Engineered Materials
 MST-7/Polymers &amp; Coatings
 MST-8 / Materials Science In Radiation &amp; Dynamics Extremes
@@ -473,6 +480,7 @@ Nuclear &amp; Radiochemistry
 Nuclear Criticality Safety (NCS)
 Nuclear Criticality Safety Division (NCS)
 Nuclear Engineering &amp; Nonproliferation: Safeguards Science and Techno (NEN-1)
+Nuclear Engineering &amp; Proliferation - Nuclear Systems (NEN-5)
 Nuclear Material Control and Accountability Group (NMCA)
 Nuclear Materials and TRU Waste Shipping (NPI-7)
 OCCI-UNCL
@@ -942,7 +950,9 @@ EM-Resp/Emergency Management Response
 EM-RESP/Emergency Response
 Engineering (PFE-RCMR)
 Engineering Services - Fire Protection Engineering/ES-FPE
+Engineering Services - Weapons Facilities Operations/ES-WFO
 Engineering Services Division Fire Protection Engineering Group (ES-FPE)
+Environmental Protection and Compliance - Environmental Stewardship/EPC-ES
 EPC-CP/Environmental Compliance Programs
 EPC-CP/Environmental Protection and Compliance - Compliance Programs
 ES-DO/Engineering Services Division Office
@@ -989,6 +999,7 @@ IF-FWO/ Institutional Facilities Facility &amp; Waste Operations
 Institutional Quality and Performance Assurance—Institutional Quality (IQPA-IQ)
 Institutional Quality Group (IQPA-IQ)
 Institutional, Programmatic and SPP (FIN-INST)
+Intelligent &amp; Space Research - Space Instrument Realization (ISR5)
 IQPA-MPCL/Metrology Program &amp; Calibration Laboratory
 IQPA-PI Quality Assurance
 IQPA-PIQ/IQPA-Plutonium Infrastructure Quality
@@ -1020,6 +1031,7 @@ ISR-8/Space Nuclear Sensing
 ISR-DO/Intelligence &amp; Space Research
 ISR-DO/Intelligence and Space Research
 J-2/Dynamic Structure Design &amp; Engineering
+J-2/Dynamic Structure Design and Engineering
 J-4/DARHT Experiments And Radiographic Science
 J-4/DARHT Experiments and Radiographic Science Group
 J-6 / Engineering, Operations,, &amp; Physics Group
@@ -1046,6 +1058,7 @@ LOG-SUP/Logisitics Superintendent Field Work Execution
 LOG-SUP/Logistics Superintendent Field Work Execution
 LOG-SUP/Logistics Superintendent Field Work Execution Group
 M-3/Focused Experiments
+M-6 / Explosive Applications and Spec Prjcts
 M-6/Explosive Applications &amp; Special Projects Group
 M-6/Explosive Applications and Spec Prjcts
 M-8/HE FABRICATION AND DISPOSITION
@@ -1094,12 +1107,14 @@ MSS-TA55/MSS-TA55 Group
 MSS-UI/Utilities &amp; Infrastructure
 MSS-WASTE/MSS Waste Characterization &amp; Shipping Faciities (TWF/RANT/WCRRF)
 MSS-WC/Maintenance &amp; Site Services Work Control
+MSS-WC/Maintenance &amp; Site Services- Work Control
 MSS-WC/Maintenance &amp; Site Services-Work Control
 MSS-WFO/Weapons Facilities Operations
 MST-15/ Plutonium Microstructure &amp; Mechanics
 MST-15/Plutonium Microstructure &amp; Mechanics
 MST-15/Plutonium Microstructure and Mechanics
 MST-7 / Engineered Materials
+MST-7 / Polymers &amp; Coatings
 MST-7/Engineered Materials
 MST-7/Polymers &amp; Coatings
 MST-8 / Materials Science In Radiation &amp; Dynamics Extremes
@@ -1129,6 +1144,7 @@ Nuclear &amp; Radiochemistry
 Nuclear Criticality Safety (NCS)
 Nuclear Criticality Safety Division (NCS)
 Nuclear Engineering &amp; Nonproliferation: Safeguards Science and Techno (NEN-1)
+Nuclear Engineering &amp; Proliferation - Nuclear Systems (NEN-5)
 Nuclear Material Control and Accountability Group (NMCA)
 Nuclear Materials and TRU Waste Shipping (NPI-7)
 OCCI-UNCL
@@ -1460,7 +1476,7 @@ Filter Jobs
 Join Our Talent Network
 Talent Network
 ×
-Showing 12 out of 34
+Showing 12 out of 33
 Job Title
 Job Number
 Organization
@@ -1472,13 +1488,13 @@ PSS-4 Undergraduate Student-Computer Science IRC147090 PSS-4 / Factory Operation
 PSS-4 Data, Insight, and Visualization Undergraduate Student IRC147075 PSS-4 / Factory Operations &amp; Industrial Engineering Los Alamos, NM
 ESH&amp;Q Undergraduate Student IRC147045 ALDESHQ / Associate Laboratory Directorate Environment, Safety, Health, and Quality Los Alamos, NM
 LANL LAESF Scholars Technical Internship Program IRC147038 PAT / Production Analysis and Transformation Los Alamos, NM
-A-4 Undergraduate Student IRC147019 A-4 / Advanced Research in Cyber Systems Los Alamos, NM
 LANL LAESF Scholars Administrative Internship Program IRC147039 PAT / Production Analysis and Transformation Los Alamos, NM
+A-4 Undergraduate Student IRC147019 A-4 / Advanced Research in Cyber Systems Los Alamos, NM
 Professional (non-STEM) - Undergraduate Student Intern IRC146778 MSS-OOI / MSS- Office of Improvement Los Alamos, NM
 Undergrad Student ST 1 IRC146706 PSD-4 / Material Recovery and Recycle Los Alamos, NM
 Plasma Physics Undergraduate Students IRC146637 T-5/ Applied Mathematics And Plasma Physics Los Alamos, NM
 Load more jobs Load more jobs
-Showing 12 out of 34
+Showing 12 out of 33
 Los Alamos National Laboratory
 P.O. Box 1663
 Los Alamos, NM 87545
