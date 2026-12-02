@@ -90,6 +90,23 @@ WORKDAY_MAX_PAGES = 40
 # board instead.
 WORKDAY_MAX_DETAILS = 80
 
+
+def workday_site_url(base: str) -> str:
+    """The careers site a person opens, for a CXS base URL.
+
+    `https://peak6group.wd1.myworkdayjobs.com/wday/cxs/peak6group/PEAK6` ->
+    `https://peak6group.wd1.myworkdayjobs.com/PEAK6`. A posting's `externalPath`
+    ("/job/Chicago-IL/...") is relative to this URL. Joined to the bare host it gives
+    Workday's "Requested page not found", which is how every Workday link in the
+    digest was printed until 2026-12-01. The site is the last segment of the base URL.
+    A detail response's `jobPostingInfo.externalUrl` is the same link, but only the
+    postings whose description was fetched have one, and this covers every row.
+    """
+    host, _, rest = base.rstrip("/").partition("/wday/cxs/")
+    site = rest.rsplit("/", 1)[-1] if "/" in rest else ""
+    return f"{host}/{site}" if site else host
+
+
 # Phenom pages 100 at a time and reports `totalCount`. Measured on Susquehanna: 263
 # postings over three pages.
 PHENOM_PAGE = 100

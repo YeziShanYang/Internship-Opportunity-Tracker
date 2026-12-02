@@ -303,6 +303,7 @@ def parse_ashby(payload: dict) -> list[models.Posting]:
 def parse_workday(fetched: ats.AtsFetch, base: str) -> list[models.Posting]:
     """Only the planned postings become Postings: the rest were never fetched."""
     out = []
+    site = ats.workday_site_url(base)
     for payload in fetched.pages:
         for job in ats._page_items(payload, "jobPostings"):
             if not wants_workday_detail(job):
@@ -315,7 +316,7 @@ def parse_workday(fetched: ats.AtsFetch, base: str) -> list[models.Posting]:
                     location=(job.get("locationsText") or "").strip(),
                     department="(no department)",
                     employment_type=info.get("timeType") or "",
-                    url=f"{base.split('/wday/')[0]}{path}",
+                    url=f"{site}{path}",
                     text=_clean(info.get("jobDescription") or ""),
                 )
             )
@@ -632,7 +633,10 @@ def assess(
                     "board restructure rather than news. First "
                     f"{len(samples)}:\n" + "\n".join(f"- {s}" for s in samples)
                 ),
-                url=ats.ENDPOINTS[method].format(slug=slug),
+                # Workday's endpoint answers only a POST, so the notice links the
+                # careers site, which shows the same board.
+                url=(ats.workday_site_url(slug) if method == ats.WORKDAY
+                     else ats.ENDPOINTS[method].format(slug=slug)),
                 program_name=source.get("program_names", ""),
             )
         ]
