@@ -287,6 +287,7 @@ class _Pinned:
 
     def pin(self):
         self.addCleanup(setattr, clock, "today_iso", clock.today_iso)
+        self.addCleanup(setattr, clock, "digest_date", clock.digest_date)
         self.addCleanup(setattr, calendar_reminders, "for_month",
                         calendar_reminders.for_month)
         self.addCleanup(setattr, calendar_reminders, "ALWAYS", calendar_reminders.ALWAYS)
@@ -294,6 +295,7 @@ class _Pinned:
                         profile.PROFILE_LAST_REVIEWED)
 
         clock.today_iso = lambda: TODAY
+        clock.digest_date = lambda now=None: TODAY
         calendar_reminders.for_month = lambda when=None: (FAKE_MONTH[0], list(FAKE_MONTH[1]))
         calendar_reminders.ALWAYS = list(FAKE_ALWAYS)
         profile.PROFILE_LAST_REVIEWED = self.STALE_REVIEW

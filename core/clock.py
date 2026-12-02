@@ -23,6 +23,29 @@ def today_iso() -> str:
     return utcnow().date().isoformat()
 
 
+# The hour of the daily cron in .github/workflows/daily.yml. A test checks they agree.
+SCHEDULE_HOUR_UTC = 7
+
+
+def digest_date(now: datetime.datetime | None = None) -> str:
+    """The day a run's digest is labelled and capped by: the day of its scheduled tick.
+
+    The UTC date when the run starts stops being that once GitHub runs a tick late
+    enough. The tick due at 07:00 on 2026-12-01 started at 04:15 UTC on 12-02, 21 hours
+    late, so it was labelled 12-02 and there was no 12-01 digest. The next tick, had it
+    started before midnight UTC, would have found 12-02 delivered, been capped, and
+    committed what it found without mailing it. A run belongs to the latest tick due at
+    or before it, whose date is the UTC date `SCHEDULE_HOUR_UTC` hours earlier; that is
+    also the Pacific date. A tick more than 24 hours late is still mislabelled, because
+    GitHub's schedule event names the cron line and not the time the tick was due.
+
+    Only the label and the one-a-day cap use this. Dates recorded as facts (pins,
+    judgments, deadlines) stay on `today_iso`.
+    """
+    when = (now or utcnow()) - datetime.timedelta(hours=SCHEDULE_HOUR_UTC)
+    return when.date().isoformat()
+
+
 def sha256_text(text: str) -> str:
     return hashlib.sha256(text.encode("utf-8")).hexdigest()
 

@@ -200,4 +200,4 @@ def read_last_delivered() -> str:
 
 def write_last_delivered(date: str | None = None) -> None:
     paths.LAST_DELIVERED.parent.mkdir(parents=True, exist_ok=True)
-    paths.LAST_DELIVERED.write_text(f"{date or clock.today_iso()}\n", encoding="utf-8")
+    paths.LAST_DELIVERED.write_text(f"{date or clock.digest_date()}\n", encoding="utf-8")

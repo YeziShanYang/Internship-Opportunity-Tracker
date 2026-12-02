@@ -536,7 +536,7 @@ class AcceptanceTests(_IsolatedState, unittest.TestCase):
         # Tick 2, an hour later, after tick 1 recorded a delivery: silence, whatever
         # this run happened to find.
         store.write_last_delivered()
-        self.assertEqual(store.read_last_delivered(), clock.today_iso())
+        self.assertEqual(store.read_last_delivered(), clock.digest_date())
         for name, judgments, results in (
             ("a quiet retry", [], [healthy]),
             ("a retry that found changes", [judgment], [healthy]),
@@ -550,7 +550,7 @@ class AcceptanceTests(_IsolatedState, unittest.TestCase):
 
         # A marker from a previous day suppresses nothing.
         store.write_last_delivered("2020-01-01")
-        self.assertNotEqual(store.read_last_delivered(), clock.today_iso())
+        self.assertNotEqual(store.read_last_delivered(), clock.digest_date())
         self.assertEqual(issue.should_send([], _metrics(healthy)), (True, True))
 
     def test_14_6c_the_delivery_lock_falls_back_when_github_cannot_be_asked(self):
