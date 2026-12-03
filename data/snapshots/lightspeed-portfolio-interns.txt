@@ -2,7 +2,7 @@ Jobs at Lightspeed Venture Partners Companies | Lightspeed Venture Partners
 Menu 01 About 02 Team 03 Companies 04 Founder Experience 05 Stories 06 Launch 07 Research Hub
 Faction Gaming LP Login Events Lighthouse Contact Portfolio Jobs
 Careers
-524 companies. 17,651 jobs.
+524 companies. 17,619 jobs.
 Jobs Companies
 Filter jobs by skills and more
 Roles
@@ -23,7 +23,31 @@ Powered by Consider
 10-100 employees, 1-10 employees
 Internships only
 Clear filters
-22 jobs
+17 jobs
+#LI-DNI Normalyze Software Engineer Intern
+Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
+Similar jobs pay USD 45,000 - 115,000 / year
+Pittsburgh, PA, United States of America Posted <age>
+Security
+10–100 employees
+Computer Security Python Artificial Intelligence Databases Global Teams
+Apply
+#LI-DNI Normalyze HR Shared Services Intern
+Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
+Similar jobs pay USD 40,000 - 55,000 / year
+Pittsburgh, PA, United States of America Posted <age>
+Security
+10–100 employees
+Computer Security Attention to Detail Artificial Intelligence Shared Services Organization Skills Human Resources Global Teams
+Apply
+#LI-DNI Normalyze Software Engineering Intern, Agentic Security
+Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
+Similar jobs pay USD 45,000 - 115,000 / year
+Sunnyvale, CA, United States of America Posted <age>
+Security
+10–100 employees
+Computer Security Database Arch/Design Python TypeScript Artificial Intelligence Databases Algorithms and Data Structures Quality Assurance Java Global Teams
+Apply
 #LI-DNI Composio Fullstack Engineering Internship, Product Team (Fall 2026 &amp; Winter 2027)
 Always confirm salary details from the job posting.
 Salary USD 10,000 / month
@@ -31,7 +55,7 @@ San Francisco, California, USA Posted 30+ days ago
 Engineering
 AI
 Series A, 10–100 employees
-React.js TypeScript Next.js Infrastructure Amazon Web Services Github Tailwind SDK HubSpot Salesforce
+Salesforce React.js Next.js TypeScript HubSpot Amazon Web Services Github Infrastructure SDK Tailwind
 Apply
 #LI-DNI Skild AI Founding Brand Design Intern
 Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
@@ -40,63 +64,34 @@ San Mateo, CA Posted <age>
 Marketing
 AI, Research
 Growth, 10–100 employees
-Rendering Artificial Intelligence Brand Design After Effects Graphic Design Modeling 3D Workflow Scheduling Motion Graphics Adobe Creative Suite
-Apply
-#LI-DNI Airbound Admin &amp; Operations Process Intern
-Hoskote, Bangalore, Karnataka , India Posted <age>
-Administration
-Logistics and Supply Chain
-Seed, 10–100 employees
-Databases Drones Field Work Google Sheets Goods Aerospace Standard operating procedure Attention to Detail Procurement
-Apply
-#LI-DNI Amca Mechanical Engineering Intern (Summer 2027)
-Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
-Similar jobs pay USD 40,000 - 85,000 / year
-El Segundo, CA Posted 30+ days ago
-Engineering
-Series A, 10–100 employees
-Manufacturing Engineering SolidWorks Team Leadership Finite Element Analysis CAD Thermodynamics Infrastructure Physics Instrumentation Aerospace
+Blender Compositing Brand Design 3D Adobe Creative Suite Typography Modeling Artificial Intelligence Motion Graphics Graphic Design
 Apply
 #LI-DNI Periodic Labs Research Intern, Thin Films
 Menlo Park, California, United States Posted 30+ days ago
 Science
 AI, Research
 Seed, 10–100 employees
-Thin Films Research Good Lab Practice Artificial Intelligence MEMS Photonics Sputtering SEM Characterization Process Flow Documentation
+Nanofabrication Thin Films MEMS Photonics SEM Optoelectronics Sputtering Artificial Intelligence Process Flow Documentation Research
 Apply
 #LI-DNI Smartex.ai Software Development Intern
 Porto, Portugal Posted 30+ days ago
 Industrial Automation
 Growth, 10–100 employees
-English User Experience Natural Language Processing Artificial Intelligence Written Communication Skills Software Development Processes Analytical Skills Version Control Systems Onboarding Language Models
-Apply
-#LI-DNI Amca Electrical Engineering Internship (Summer 2027)
-Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
-Similar jobs pay USD 35,000 - 85,000 / year
-El Segundo, CA Posted 30+ days ago
-Engineering
-Series A, 10–100 employees
-EDA Team Leadership Infrastructure Aerospace Altium Designer Electronic circuit simulation Electrical Design Vehicles Robotics Quality Assurance
+English Analytical Skills Python User Experience Language Models Git REST Artificial Intelligence Natural Language Processing Data Integration
 Apply
 #LI-DNI k-ID Finance Intern (SG)
 Remote Singapore, Singapore, Singapore Posted 30+ days ago
 Finance &amp; Ops
 Entertainment, Video Games
 Series A, 10–100 employees
-Data Visualization Process Improvement Privacy Finance Artificial Intelligence Infrastructure Audit Power BI Financial Reporting Attention to Detail
+Analytics Process Improvement Python Data Visualization Attention to Detail Compliance Data Driven Power BI Artificial Intelligence Financial Systems
 Apply
 #LI-DNI Cylake Security Research Intern (2027 Masters/PhD)
 Sunnyvale, California, United States Posted 30+ days ago
 Engineering
 AI, Computer &amp; Network Security
 Seed, 10–100 employees
-Early-Stage Threat Hunting Research Security Research Network Security
-Apply
-#LI-DNI Amca Engineering Internship, Business Operations (Summer 2027)
-El Segundo, CA Posted 30+ days ago
-Business Operations
-Series A, 10–100 employees
-Government Contracting Business Operations Aerospace DoD Attention to Detail Procurement Cancer Biology
+Early-Stage Network Security Threat Hunting Research Security Research
 Apply
 #LI-DNI Airbound Mechanical Engineer - Internship
 Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
@@ -105,36 +100,41 @@ Hoskote, Bangalore, Karnataka , India Posted 30+ days ago
 Research &amp; Development
 Logistics and Supply Chain
 Seed, 10–100 employees
-Assembly Hardware Engineering Drones Budgeting Tolerance Analysis Prototyping Goods System Design Aerospace Concept Design
-Apply
-#LI-DNI Amca Program Management Internship, Business Operations (Summer 2027)
-Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
-Similar jobs pay USD 40,000 - 150,000 / year
-El Segundo, CA Posted 30+ days ago
-Business Operations
-Series A, 10–100 employees
-Software Project Management Government Contracting Business Operations Aerospace DoD Attention to Detail Procurement Cancer Biology
+Budgeting Sketch App Drones Aerospace Concept Design Prototyping Tolerance Analysis System Design Goods Assembly
 Apply
 #LI-DNI Composio Forward Deployed Engineering Internship (Fall 2026 &amp; Winter 2027)
 San Francisco, California, USA Posted 30+ days ago
 Engineering
 AI
 Series A, 10–100 employees
-Infrastructure Amazon Web Services Github HubSpot Salesforce
+Salesforce HubSpot Amazon Web Services Github Infrastructure
 Apply
 #LI-DNI k-ID Engineering Internship Program
 Remote Singapore, Singapore, Singapore Posted 30+ days ago
 Engineering
 Entertainment, Video Games
 Series A, 10–100 employees
-Databases React.js Privacy TypeScript Web Technologies Analytical Skills
+Analytical Skills React.js Web Technologies TypeScript Databases Privacy
 Apply
 #LI-DNI Airbound Compliance &amp; Legal Intern
 Hoskote, Bangalore, Karnataka , India Posted 30+ days ago
 Compliance &amp; Legal
 Logistics and Supply Chain
 Seed, 10–100 employees
-Drones Regulatory Compliance Corporate Law Goods Commercial Agreements Aerospace Investor Relations Attention to Detail Compliance Corporate Governance
+Corporate Governance Commercial Agreements Drones Aerospace Attention to Detail Compliance Investor Relations Regulatory Compliance Goods Corporate Law
+Apply
+#LI-DNI NextBillion.ai Technical Content Writing Intern/Freelancer (Remote)
+Remote Indianapolis, United States of America Posted 30+ days ago
+AI
+Growth, 10–100 employees
+English GIS Content Management Content Development Research Online Research SEO Written Communication Skills
+Apply
+#LI-DNI k-ID Legal Internship Program
+Remote Singapore, Singapore, Singapore Posted 30+ days ago
+Legal &amp; Privacy
+Entertainment, Video Games
+Series A, 10–100 employees
+Social Media Realm Strategic Partnerships Service Compliance Legal Research Regulatory Compliance Aging Research Privacy
 Apply
 Show more jobs Back to top
 Share these results

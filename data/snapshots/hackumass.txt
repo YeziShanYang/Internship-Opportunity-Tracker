@@ -1,5 +1,5 @@
 HackUMass XIV - An outpost for your craziest ideas
-Applications for HackUMass XIV are open now!
+This hackathon has concluded, but stay tuned for HackUMass XV next year!
 ☰
 About Us
 Schedule
@@ -12,9 +12,7 @@ An outpost for,
 Your craziest ideas.
 HackUMass XIV
 Nov 13–15 | 36 Hours | Amherst, MA
-Dashboard ➜
-Apply to be a Judge! ➜
-Sign Up to Host a Workshop/Talk! ➜
+Applications Are Closed
 Why HackUMass?
 HackUMass is the perfect place for students of all backgrounds and experience levels to dive into the world of technology.
 As a beginner-friendly hackathon, we provide hands-on workshops and dedicated mentorship to teach you the skills you need

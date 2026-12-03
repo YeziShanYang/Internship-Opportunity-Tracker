@@ -31,6 +31,32 @@ Save Job Alert
 Save Alert
 Maximum of 25 job preferences reached.
 Top Internship Software Engineer Jobs
+T-Mobile
+Summer 2027 Software Engineering Internship
+<age> Saved
+In-Office
+Overland Park, KS, USA
+27-50 Hourly
+Internship
+27-50 Hourly
+Internship
+Other &#x2022; Utilities
+Paid 11-week software engineering internship supporting T-Mobile’s Digital Fraud Protection Service. Interns will contribute to fraud-related projects, AI automation, cybersecurity initiatives, vulnerability remediation, testing, operational improvements, and new platform development. Responsibilities span the software lifecycle, including analysis, development, API and microservices testing, deployment, and collaboration with business stakeholders. Mentorship, training, hands-on projects, and relocation assistance are provided for eligible participants.
+Top Skills:
+Ai Automation APIs AWS Docker Grafana Java JavaScript Kafka Kubernetes Microservices Python RabbitMQ Sonarqube Splunk SQL
+T-Mobile
+Summer 2027 Software Engineering Internship
+<age> Saved
+In-Office
+Atlanta, GA, USA
+27-50 Hourly
+Internship
+27-50 Hourly
+Internship
+Other &#x2022; Utilities
+Participate in an 11-week software engineering internship building and testing features for T-Mobile’s device trade-in platform. Responsibilities include developing REST APIs and services, writing unit and integration tests, participating in Agile ceremonies, troubleshooting issues, documenting work, reviewing code, and presenting project results. Interns collaborate with product, design, QA, and engineering teams throughout the development lifecycle.
+Top Skills:
+Ci/Cd Cloud Platforms Databases Git Java JavaScript Microservices Python Rest Apis
 Shield
 2027 Summer Intern - Hardware Test, Software Engineering #6342
 <age> Saved
@@ -55,17 +81,6 @@ Gaming
 Supports a global engineering team by maintaining and improving build, packaging, deployment, testing, and software supply-chain automation. Completes development and scripting tasks, troubleshoots internal tools, supports technical operations, researches technologies, collaborates with engineers, and documents work. The role offers hands-on exposure to DevOps tools, version control, databases, virtual environments, and software development while working five days per week in the office.
 Top Skills:
 Asp.Net Awk Bash C# C&#x2B;&#x2B; Chocolatey Docker Git HTML JavaScript Jenkins Lua Ms Sql Server Packer Perforce Perl Powershell Python Vbscript Virtual Environments
-Spectrum
-2027 Summer Intern: Software Engineer
-<age> Saved
-In-Office
-Greenwood Village, CO, USA
-Internship
-Internship
-eCommerce &#x2022; Information Technology &#x2022; Internet of Things &#x2022; Mobile &#x2022; On-Demand &#x2022; Retail &#x2022; Software
-Software Engineering Intern supporting high-scale AWS backend services for video streaming, cloud DVR, authentication, entitlements, and content discovery. Responsibilities include developing Java or TypeScript microservices, writing automated tests, participating in code reviews and Agile ceremonies, optimizing databases and APIs, improving observability with Datadog, documenting architecture and operations, and presenting project results. The internship provides mentorship, professional development, networking, and hands-on experience with enterprise software engineering practices.
-Top Skills:
-AWS Ci/Cd Datadog Docker Documentdb DynamoDB Ec2 Git Gitlab Java JavaScript Kafka Kubernetes RabbitMQ Rest Apis S3 SQL Typescript
 Ericsson
 AI and Automation Engineer Intern
 <age> Saved
@@ -77,6 +92,10 @@ Cloud &#x2022; Information Technology &#x2022; Internet of Things &#x2022; Machi
 Supports technology operations and AI automation for cellular networking workflows. Identifies manual processes, documents requirements, develops scripts, applications, dashboards, integrations, and automation frameworks, and prototypes AI-assisted solutions. Cleans and validates operational data, performs testing, documents solutions, monitors deployments, and resolves issues. Collaborates with RAN engineering, construction, field operations, project management, and business teams while following cybersecurity, privacy, access-control, confidentiality, and responsible-AI requirements.
 Top Skills:
 APIs Artificial Intelligence Automation Frameworks Dashboards Data Visualization Databases Python Ran Architecture Rf Technology Scripting Spreadsheets
+New
+Track Smarter, Apply Better.
+Ditch the spreadsheets. Organize your job search with our free Application Tracker.
+Use For Free
 Blacksmith
 Software Engineering Intern
 <age> Saved
@@ -90,10 +109,6 @@ Information Technology &#x2022; Software
 Engineering interns build and ship production systems across infrastructure, AI agent sandboxes, and product engineering. Responsibilities include designing projects, writing and debugging code, optimizing bare-metal systems, orchestrating Firecracker microVMs, improving agent tooling, investigating customer issues, and measuring impact. Interns work closely with experienced engineers, interact with customers, and use AI tools throughout their workflow.
 Top Skills:
 C C&#x2B;&#x2B; Ceph Firecracker Github Actions Go Python Rust Typescript
-New
-Cut your apply time in half.
-Use our AI Assistant to automatically fill your job applications.
-Use For Free
 Gusto
 Software Engineer Internship (Summer 2027)
 <age> Saved
@@ -166,7 +181,7 @@ AI APIs
 5
 ...
 ...
-81
+80
 Let Your Resume Do The Work
 Upload your resume to be matched with jobs you're a great fit for.
 All Filters

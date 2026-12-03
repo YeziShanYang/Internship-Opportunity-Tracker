@@ -290,18 +290,24 @@ https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl
 <timestamp>
 ID:1838
 Title:2027 Investment Banking Off Cycle Internship Programme - Dubai, MENA (January - June 2027)
-https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/1832-2027-Investment-Banking-Internship-Frankfurt-M-A-Q2-Q4/en-GB
-2027 Investment Banking Internship – Frankfurt, M&amp;A (Q2 - Q4)
+https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/1832-2027-Investment-Banking-Internship-Frankfurt-M-A-Q4/en-GB
+2027 Investment Banking Internship – Frankfurt, M&amp;A (Q4)
 <timestamp>
 <timestamp>
 ID:1832
-Title:2027 Investment Banking Internship – Frankfurt, M&amp;A (Q2 - Q4)
+Title:2027 Investment Banking Internship – Frankfurt, M&amp;A (Q4)
 https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/1833-2027-Investment-Banking-Internship-Frankfurt-Equity-Capital-Markets-July-October-Start-Dates/en-GB
 2027 Investment Banking Internship – Frankfurt, Equity Capital Markets (July / October Start Dates)
 <timestamp>
 <timestamp>
 ID:1833
 Title:2027 Investment Banking Internship – Frankfurt, Equity Capital Markets (July / October Start Dates)
+https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/1815-2027-Summer-Analyst-Program-Investment-Banking-Singapore/en-GB
+2027 Summer Analyst Program - Investment Banking - Singapore
+<timestamp>
+<timestamp>
+ID:1815
+Title:2027 Summer Analyst Program - Investment Banking - Singapore
 https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/1821-2027-Investment-Banking-Off-Cycle-Internship-Programme-Paris-Generalist-Team-January-start/en-GB
 2027 Investment Banking Off-Cycle Internship Programme Paris - Generalist Team (January start)
 <timestamp>
@@ -314,6 +320,12 @@ https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl
 <timestamp>
 ID:1822
 Title:2027 Investment Banking Off Cycle Internship Programme Paris – Consumer Team (January start)
+https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/1816-2027-Summer-Analyst-Program-Investment-Banking-Japan/en-GB
+2027 Summer Analyst Program - Investment Banking - Japan
+<timestamp>
+<timestamp>
+ID:1816
+Title:2027 Summer Analyst Program - Investment Banking - Japan
 https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/1799-2027-Investment-Banking-Off-Cycle-Internship-Programme-VARIOUS-Groups-London-Feb-Start-Date/en-GB
 2027 Investment Banking Off Cycle Internship Programme - VARIOUS Groups London (Feb Start Date)
 <timestamp>

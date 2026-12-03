@@ -26,7 +26,7 @@ Series A
 Series B
 Clear all
 Powered by Getro
-Showing 28 jobs
+Showing 26 jobs
 Octant Apprentice
 Octant Bio
 Location: Emeryville, CA, USA
@@ -319,39 +319,6 @@ Supply Chain Management
 Transportation
 + 99 more
 View job
-Software Engineering Internship (Summer 2027)
-Amca
-Location: El Segundo, CA, USA
-Compensation: USD 30-50 / hour
-Posted <age>
-Series B
-Internship
-Aerospace
-Aerospace &amp; Defense
-Aviation
-Defense
-Industrials
-Manufacturing
-Manufacturing &amp; Industrial
-Other Commercial Products
-Science and Engineering
-Supply Chain Management
-Transportation
-Series B
-Internship
-Aerospace
-Aerospace &amp; Defense
-Aviation
-Defense
-Industrials
-Manufacturing
-Manufacturing &amp; Industrial
-Other Commercial Products
-Science and Engineering
-Supply Chain Management
-Transportation
-+ 99 more
-View job
 Sourcing Intern, Supply Chain (Summer 2027)
 Amca
 Location: El Segundo, CA, USA
@@ -599,39 +566,6 @@ Technology
 Test &amp; Measurement
 + 99 more
 View job
-Electrical Engineering Internship (Summer 2027)
-Amca
-Location: El Segundo, CA, USA
-Compensation: USD 30-50 / hour
-Posted <age>
-Series B
-Internship
-Aerospace
-Aerospace &amp; Defense
-Aviation
-Defense
-Industrials
-Manufacturing
-Manufacturing &amp; Industrial
-Other Commercial Products
-Science and Engineering
-Supply Chain Management
-Transportation
-Series B
-Internship
-Aerospace
-Aerospace &amp; Defense
-Aviation
-Defense
-Industrials
-Manufacturing
-Manufacturing &amp; Industrial
-Other Commercial Products
-Science and Engineering
-Supply Chain Management
-Transportation
-+ 99 more
-View job
 Mechanical Engineering Intern (Summer 2027)
 Amca
 Location: El Segundo, CA, USA
@@ -702,6 +636,70 @@ Program Management Internship, Business Operations (Summer 2027)
 Amca
 Location: El Segundo, CA, USA
 Compensation: USD 30-50 / hour
+Posted <age>
+Series B
+Internship
+Aerospace
+Aerospace &amp; Defense
+Aviation
+Defense
+Industrials
+Manufacturing
+Manufacturing &amp; Industrial
+Other Commercial Products
+Science and Engineering
+Supply Chain Management
+Transportation
+Series B
+Internship
+Aerospace
+Aerospace &amp; Defense
+Aviation
+Defense
+Industrials
+Manufacturing
+Manufacturing &amp; Industrial
+Other Commercial Products
+Science and Engineering
+Supply Chain Management
+Transportation
++ 99 more
+View job
+Open Application, Legal
+Amca
+Location: El Segundo, CA, USA
+Posted <age>
+Series B
+Internship
+Aerospace
+Aerospace &amp; Defense
+Aviation
+Defense
+Industrials
+Manufacturing
+Manufacturing &amp; Industrial
+Other Commercial Products
+Science and Engineering
+Supply Chain Management
+Transportation
+Series B
+Internship
+Aerospace
+Aerospace &amp; Defense
+Aviation
+Defense
+Industrials
+Manufacturing
+Manufacturing &amp; Industrial
+Other Commercial Products
+Science and Engineering
+Supply Chain Management
+Transportation
++ 99 more
+View job
+Open Application, Finance
+Amca
+Location: El Segundo, CA, USA
 Posted <age>
 Series B
 Internship

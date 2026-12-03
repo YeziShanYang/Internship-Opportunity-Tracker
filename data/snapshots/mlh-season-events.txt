@@ -7,11 +7,6 @@ Filter events This Month Next Month Diversity Focused Region Sort: Date
 Sponsored
 Upcoming Events
 2026
-Pleasanton , CA
-Workday Internal Hackathon
-NOV 29 - DEC 02
-Pleasanton, CA, US
-In-Person
 Manhattan , Kansas
 Hack Cats
 DEC 04 - 06
@@ -88,12 +83,22 @@ Oakville , Ontario
 Hackville 2027
 JAN 23 - 24
 Oakville, Ontario, CA
-In-Person Diversity Hardware
+In-Person Hardware
 Toronto , Ontario
 ElleHacks
 JAN 29 - 31
 Toronto, Ontario, CA
 In-Person Diversity
+Kingston , Ontario
+QHacks
+JAN 29 - 31
+Kingston, Ontario, CA
+In-Person Hardware
+Patiala , Punjab
+Makeathon 9.0
+JAN 30 - 31
+Patiala, Punjab, IN
+In-Person Hardware
 Vestal , NY
 HackBU
 JAN 30 - 31
@@ -123,11 +128,6 @@ Athens , Georgia
 UGAHacks
 FEB 05 - 07
 Athens , Georgia, US
-In-Person
-East Lansing , Michigan
-SpartaHack
-FEB 06 - 07
-East Lansing, Michigan, US
 In-Person
 24 upcoming and 24 past events shown
 Location data © OpenStreetMap contributors

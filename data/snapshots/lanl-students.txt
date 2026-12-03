@@ -157,6 +157,7 @@ ALDPI/The Line-Item Projects - Early Installs (LIP-EI)
 ALDPS / Associate Laboratory Directorate for Physical Sciences
 ALDPS/Associate Laboratory Directorate for Physical Sciences
 ALDW-DAQ/Design Agency Quality
+ALDW-PIO-M/Mission Integration and Special Projects
 ALDW-PIO-MISP/ALDW Program Integration - Mission Integration &amp; Special Projects
 ALDWP-SPM / Stockpile Production Management
 AOT-AE/ APPLIED ELECTRODYNAMICS
@@ -241,6 +242,7 @@ CPE-PS/Project Services
 CP-PMO/Construction Projects - Project Management Office
 CWF-WCRR/Waste Characterization, Reduction, and Repackaging
 DARHT Engineering Operations and Physics Group (J-6)
+DARHT Engineering, Operations, and Physics Group (J-6)
 DARHT Experiments and Radiographic Science (J-4)
 Deputy Laboratory Director for Weapons (DDW’s) Office
 Design Engineers (PFE-DE)
@@ -336,6 +338,8 @@ Institutional Quality and Performance Assurance—Institutional Quality (IQPA-IQ
 Institutional Quality Group (IQPA-IQ)
 Institutional, Programmatic and SPP (FIN-INST)
 Intelligent &amp; Space Research - Space Instrument Realization (ISR5)
+IQPA-IQ/Infrastructure Quality Group
+IQPA-IQ/IQPA-Infrastructure Quality
 IQPA-MPCL/Metrology Program &amp; Calibration Laboratory
 IQPA-PI Quality Assurance
 IQPA-PIQ/IQPA-Plutonium Infrastructure Quality
@@ -528,6 +532,7 @@ PFE-CV/
 PFE-CV/Confinement Ventilation Systems
 PFE-DD/Designers and Drafters
 PFE-DE/Design Engineering
+PFE-DE/Design Engineers
 PFE-DO / Plutonium Facilities Engineering Division Office
 PFE-DO/ Plutonium Facilities Engineering Division Office
 PFE-DO/PLUTONIUM FACILITIES ENGINEERING DIVISION OFFICE
@@ -581,6 +586,7 @@ PRRO - Product Realization and Reliability Office
 PRRO/Product Realization &amp; Reliability Office Group
 PRRO/Product Realization and Reliability Office
 PSD-1 / Metal Production
+PSD-1 Metal Production
 PSD-1/Metal Production
 PSD-3/ARIES
 PSD-4 / Material Recovery and Recycle
@@ -654,6 +660,7 @@ SIGMA-DO/Sigma Manufacturing Science Division
 SIGMA-DO/SIGMA-DIvision Office
 SIGMA-OPS/SIGMA Operations
 SIGMA-OPS/Sigma Operations Group
+SIGMA-PO/ SIGMA Program Office
 SO-PS/Personal Security
 SO-PS/Personnel Security Group
 SO-SS/Security Systems
@@ -821,6 +828,7 @@ ALDPI/The Line-Item Projects - Early Installs (LIP-EI)
 ALDPS / Associate Laboratory Directorate for Physical Sciences
 ALDPS/Associate Laboratory Directorate for Physical Sciences
 ALDW-DAQ/Design Agency Quality
+ALDW-PIO-M/Mission Integration and Special Projects
 ALDW-PIO-MISP/ALDW Program Integration - Mission Integration &amp; Special Projects
 ALDWP-SPM / Stockpile Production Management
 AOT-AE/ APPLIED ELECTRODYNAMICS
@@ -905,6 +913,7 @@ CPE-PS/Project Services
 CP-PMO/Construction Projects - Project Management Office
 CWF-WCRR/Waste Characterization, Reduction, and Repackaging
 DARHT Engineering Operations and Physics Group (J-6)
+DARHT Engineering, Operations, and Physics Group (J-6)
 DARHT Experiments and Radiographic Science (J-4)
 Deputy Laboratory Director for Weapons (DDW’s) Office
 Design Engineers (PFE-DE)
@@ -1000,6 +1009,8 @@ Institutional Quality and Performance Assurance—Institutional Quality (IQPA-IQ
 Institutional Quality Group (IQPA-IQ)
 Institutional, Programmatic and SPP (FIN-INST)
 Intelligent &amp; Space Research - Space Instrument Realization (ISR5)
+IQPA-IQ/Infrastructure Quality Group
+IQPA-IQ/IQPA-Infrastructure Quality
 IQPA-MPCL/Metrology Program &amp; Calibration Laboratory
 IQPA-PI Quality Assurance
 IQPA-PIQ/IQPA-Plutonium Infrastructure Quality
@@ -1192,6 +1203,7 @@ PFE-CV/
 PFE-CV/Confinement Ventilation Systems
 PFE-DD/Designers and Drafters
 PFE-DE/Design Engineering
+PFE-DE/Design Engineers
 PFE-DO / Plutonium Facilities Engineering Division Office
 PFE-DO/ Plutonium Facilities Engineering Division Office
 PFE-DO/PLUTONIUM FACILITIES ENGINEERING DIVISION OFFICE
@@ -1245,6 +1257,7 @@ PRRO - Product Realization and Reliability Office
 PRRO/Product Realization &amp; Reliability Office Group
 PRRO/Product Realization and Reliability Office
 PSD-1 / Metal Production
+PSD-1 Metal Production
 PSD-1/Metal Production
 PSD-3/ARIES
 PSD-4 / Material Recovery and Recycle
@@ -1318,6 +1331,7 @@ SIGMA-DO/Sigma Manufacturing Science Division
 SIGMA-DO/SIGMA-DIvision Office
 SIGMA-OPS/SIGMA Operations
 SIGMA-OPS/Sigma Operations Group
+SIGMA-PO/ SIGMA Program Office
 SO-PS/Personal Security
 SO-PS/Personnel Security Group
 SO-SS/Security Systems
@@ -1476,7 +1490,7 @@ Filter Jobs
 Join Our Talent Network
 Talent Network
 ×
-Showing 12 out of 33
+Showing 12 out of 32
 Job Title
 Job Number
 Organization
@@ -1488,13 +1502,13 @@ PSS-4 Undergraduate Student-Computer Science IRC147090 PSS-4 / Factory Operation
 PSS-4 Data, Insight, and Visualization Undergraduate Student IRC147075 PSS-4 / Factory Operations &amp; Industrial Engineering Los Alamos, NM
 ESH&amp;Q Undergraduate Student IRC147045 ALDESHQ / Associate Laboratory Directorate Environment, Safety, Health, and Quality Los Alamos, NM
 LANL LAESF Scholars Technical Internship Program IRC147038 PAT / Production Analysis and Transformation Los Alamos, NM
-LANL LAESF Scholars Administrative Internship Program IRC147039 PAT / Production Analysis and Transformation Los Alamos, NM
 A-4 Undergraduate Student IRC147019 A-4 / Advanced Research in Cyber Systems Los Alamos, NM
+LANL LAESF Scholars Administrative Internship Program IRC147039 PAT / Production Analysis and Transformation Los Alamos, NM
 Professional (non-STEM) - Undergraduate Student Intern IRC146778 MSS-OOI / MSS- Office of Improvement Los Alamos, NM
 Undergrad Student ST 1 IRC146706 PSD-4 / Material Recovery and Recycle Los Alamos, NM
 Plasma Physics Undergraduate Students IRC146637 T-5/ Applied Mathematics And Plasma Physics Los Alamos, NM
 Load more jobs Load more jobs
-Showing 12 out of 33
+Showing 12 out of 32
 Los Alamos National Laboratory
 P.O. Box 1663
 Los Alamos, NM 87545
