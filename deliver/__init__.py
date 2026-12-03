@@ -9,5 +9,6 @@ functions over data here now.
 Along with `gather` and `enrich`, one of only three packages permitted to import
 `httpx`. That is not an exception grudgingly made: `deliver.issue` POSTs the issue and
 asks GitHub whether today's has already been opened, and the second of those is half of
-the exactly-once guarantee. `deliver.mail` POSTs the untrimmed digest to an email API.
+the exactly-once guarantee. `deliver.mail` POSTs the digest to an email API, untrimmed
+unless it is over `paths.MAX_EMAIL_CHARS`.
 """

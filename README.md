@@ -10,7 +10,8 @@ There is no server. The job runs on GitHub Actions, and each digest goes out twi
 opens a GitHub Issue, which keeps the archive and is what the once-a-day check reads,
 and it emails the same digest as HTML through [Resend](https://resend.com). On a busy
 morning the issue is cut to fit GitHub's 65,536-character limit. The email carries every
-row.
+row unless it would pass 250,000 characters, because a larger one was quarantined by the
+receiving mail filter on 2026-12-03. Each workflow run keeps the full digest for 7 days.
 
 ```
 Opportunity digest — 2026-11-18
@@ -150,7 +151,7 @@ enrich    →  fetch the posting behind each row        scales with changes, not
 screen    →  rule out what a quoted phrase settles    deterministic, no model
 classify  →  one model call per remaining change      ~$0.10-0.16 a day since 2026-11-15
 render    →  build the digest
-deliver   →  open the issue (once a day), then email the full digest
+deliver   →  open the issue (once a day), then email the digest
 ```
 
 There are two network stages. Which postings to fetch is only known after the diff, so
@@ -194,7 +195,8 @@ here.
 | `MIN_TEXT_HTML_RATIO` | 0.0015 | Text-to-HTML floor. Catches a JavaScript shell serving 221 characters out of 402KB |
 | `MIN_ABSOLUTE_CHARS` | 500 | A page with less text than this didn't really load |
 | `SHRINK_RATIO` | 0.4 | A page below 40% of its last good size was redesigned or blocked. Measured per source, so there is no constant to maintain |
-| `MAX_ISSUE_BODY_CHARS` | 65,536 | GitHub's limit. Over it, the API returns 422 and opens nothing, so the issue drops its least urgent rows. The email is never trimmed |
+| `MAX_ISSUE_BODY_CHARS` | 65,536 | GitHub's limit. Over it, the API returns 422 and opens nothing, so the issue drops its least urgent rows |
+| `MAX_EMAIL_CHARS` | 250,000 | The email's HTML and text together. An email with 342,689 characters of HTML was quarantined on 2026-12-03, and one with 204,741 arrived the day before. Over the ceiling, the email drops its rule-outs, then its least urgent rows |
 | `MAX_CLASSIFICATIONS_PER_RUN` | 250 | Spend ceiling, counted after the screen. Hit on 17 of 35 days from 2026-10-10 to 11-13, and rows past it are printed unjudged. Since judgments started being reused per posting, runs from 2026-11-15 have used 86 to 146 calls |
 | `CLASSIFY_REASONING_EFFORT` | `low` | Was `minimal`. See [classifier reasoning effort](#classifier-reasoning-effort) |
 | `REQUEST_DELAY_SECONDS` | 1.0 | Requests go one at a time under an honest User-Agent |
@@ -284,7 +286,11 @@ Some smaller numbers:
   year (7 of 592 when first measured in September). Urgency therefore can't come from the
   row text and has to read the posting itself.
 - A table row costs about 577 bytes, so the issue fits roughly 126 changes. Past that it
-  trims its least urgent rows. The email, added on 2026-11-18, carries every row.
+  trims its least urgent rows. The email, added on 2026-11-18, carried every row until
+  2026-12-03, when 808 changes made 342,689 characters of HTML and the receiving mail
+  filter quarantined it. About a third of that was a style attribute repeated on every
+  table cell. The cells now take their borders from the table, and the email has a
+  250,000-character ceiling of its own.
 
 ## Reflection
 
@@ -595,10 +601,11 @@ python -m venv .venv && .venv/bin/pip install -r requirements.txt
 ```
 
 `--dry-run` still makes a real request to every source, so a full run takes a while. It
-opens no issue, sends no email and writes no state, and the email it would have sent is
-saved to `.run/digest.html`. Six tests skip without `ANTHROPIC_API_KEY` or
-`AZURE_OPENAI_API_KEY`, which is expected. Neither key is needed to run the job. Without
-one, every change reaches the digest unclassified rather than being dropped.
+opens no issue, sends no email and writes no state. The email it would have sent is
+saved to `.run/digest.html`, and the full digest to `.run/digest_full.html`. Six tests
+skip without `ANTHROPIC_API_KEY` or `AZURE_OPENAI_API_KEY`, which is expected. Neither
+key is needed to run the job. Without one, every change reaches the digest unclassified
+rather than being dropped.
 
 To see how reliable each kind of source has been, from the committed history (no network):
 

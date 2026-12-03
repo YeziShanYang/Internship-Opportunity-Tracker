@@ -143,6 +143,17 @@ HTTP_TIMEOUT_SECONDS = 30.0
 # says what it withheld instead of letting the whole digest be lost.
 MAX_ISSUE_BODY_CHARS = 65_536
 
+# The emailed digest's ceiling: its HTML part and its plain-text part together, in
+# characters. Over some size the receiving mail filter quarantines the message, and a
+# quarantined digest shows a notice in place of every row. 2026-12-03's email was
+# quarantined at 342,689 characters of HTML; 2026-12-02's arrived at 204,741 characters
+# of HTML plus a text part of 86,000 to 176,000 (its size was not recorded, and the
+# range comes from the HTML-to-markdown ratios of that week's digests: 2.37 for table
+# rows, 1.16 for bullet lines). The filter's own limit is not known, so this sits below
+# the smallest total that arrived. Here for the same reason as the issue's limit:
+# `deliver.digest` names it in the note that says what the email left out.
+MAX_EMAIL_CHARS = 250_000
+
 # Spec section 10.1: a source this broken is an emergency, not a footnote.
 FAILURE_ESCALATION_THRESHOLD = 3
 

@@ -111,6 +111,10 @@ MAX_FILTER_SOURCES = 6
 # WORTH A LOOK before 2026-10-08). The two top tiers are bold.
 BOLD_TIERS = (tiers.SS, tiers.S)
 
+# Which copy `render` trims for: the issue, or the email when it is over its own
+# ceiling (`_fit`).
+ISSUE, EMAIL = "issue", "email"
+
 
 def _priority(tier: str, reason: str) -> str:
     label = f"**{tier}**" if tier in BOLD_TIERS else tier
@@ -385,12 +389,15 @@ def render(
     coverage_line: str | None = None,
     notes: list[str] | None = None,
     limit: int | None = paths.MAX_ISSUE_BODY_CHARS,
+    channel: str = ISSUE,
 ) -> tuple[str, str]:
     """Return (title, body).
 
-    `limit` is the issue's body ceiling, and the default is what gets posted. The email
-    passes None and gets every row: it has no 65,536-character ceiling, so the rows the
-    issue withholds on a busy morning are exactly the ones it exists to carry.
+    `limit` is the issue's body ceiling, and the default is what gets posted. None gives
+    every row: the full digest, which is the email on any morning under
+    `paths.MAX_EMAIL_CHARS` and is kept with the workflow run. `channel=EMAIL` trims for
+    the email instead (`mail.fit` picks its limit), in the email's own order and with
+    its own notes.
 
     `notes` are the weekly pass's warnings, printed as the last HEALTH lines. They are
     rendered here rather than appended by the caller so that they count toward the
@@ -600,7 +607,7 @@ def render(
 
     if limit is None:
         return title, "\n".join(body)
-    return title, _fit(body, blocks, limit)
+    return title, _fit(body, blocks, limit, channel)
 
 
 class _Block:
@@ -613,32 +620,62 @@ class _Block:
 _TABLE, _RULED_OUT, _PAGE_CHANGES, _DISCOVERED, _FRESHMEN = (
     "table", "ruled_out", "page_changes", "discovered", "freshmen")
 
-# The order `_fit` trims in, and the note each trimmed block ends with. The table goes
-# first because it is the largest block and the one built for trimming from the end;
-# that was the only block trimmed before 2026-11-23, so the order leaves every digest
-# that used to fit, trimmed or not, byte-identical. The rest go only when the table
-# alone cannot make room, and the freshman block goes last because it is the most
-# valuable rows in the digest.
-_TRIM_ORDER = (_TABLE, _RULED_OUT, _PAGE_CHANGES, _DISCOVERED, _FRESHMEN)
+# The order `_fit` trims in. In the issue the table goes first because it is the
+# largest block and the one built for trimming from the end; that was the only block
+# trimmed before 2026-11-23, so the order leaves every digest that used to fit, trimmed
+# or not, byte-identical. The rest go only when the table alone cannot make room, and
+# the freshman block goes last because it is the most valuable rows in the digest.
+# The email trims RULED OUT first. Its rows are the reasons for leaving postings out,
+# which the issue keeps when it trims its table, so on a morning both are trimmed the
+# email still carries the postings and the issue the reasons.
+_TRIM_ORDER = {
+    ISSUE: (_TABLE, _RULED_OUT, _PAGE_CHANGES, _DISCOVERED, _FRESHMEN),
+    EMAIL: (_RULED_OUT, _TABLE, _PAGE_CHANGES, _DISCOVERED, _FRESHMEN),
+}
+# The full digest goes up with the workflow run as an artifact (daily.yml), so every
+# note can point there. None of them names the run: a note has to render the same in
+# `run.py render`, which has no run to name.
+_KEPT = "The full digest is kept with this morning's workflow run for 7 days."
+_ISSUE_REST = "The email carries them unless it is over its own size limit. " + _KEPT
+_EMAIL_LIMIT = "the email's {ceiling:,}-character size limit"
 _TRIM_NOTES = {
-    _TABLE: "rows did not fit GitHub's {limit:,}-character issue body limit and were "
-            "withheld here, least urgent first. The emailed digest carries every row, "
-            "and so does this morning's state commit.",
-    _RULED_OUT: "rule-outs did not fit GitHub's {limit:,}-character issue body limit and "
-                "were withheld here, value rule-outs kept first. The emailed digest "
-                "carries every one.",
-    _PAGE_CHANGES: "page changes did not fit GitHub's {limit:,}-character issue body "
-                   "limit and were withheld here. The emailed digest carries every one.",
-    _DISCOVERED: "discovery lines did not fit GitHub's {limit:,}-character issue body "
-                 "limit and were withheld here. The emailed digest carries every one.",
-    _FRESHMEN: "rows did not fit GitHub's {limit:,}-character issue body limit and were "
-               "withheld here. The emailed digest carries every row.",
+    ISSUE: {
+        _TABLE: "rows did not fit GitHub's {limit:,}-character issue body limit and "
+                "were withheld here, least urgent first. " + _ISSUE_REST,
+        _RULED_OUT: "rule-outs did not fit GitHub's {limit:,}-character issue body "
+                    "limit and were withheld here, value rule-outs kept first. "
+                    + _ISSUE_REST,
+        _PAGE_CHANGES: "page changes did not fit GitHub's {limit:,}-character issue "
+                       "body limit and were withheld here. " + _ISSUE_REST,
+        _DISCOVERED: "discovery lines did not fit GitHub's {limit:,}-character issue "
+                     "body limit and were withheld here. " + _ISSUE_REST,
+        _FRESHMEN: "rows did not fit GitHub's {limit:,}-character issue body limit and "
+                   "were withheld here. " + _ISSUE_REST,
+    },
+    EMAIL: {
+        _TABLE: f"rows did not fit {_EMAIL_LIMIT} and were left out, least urgent "
+                f"first. {_KEPT}",
+        _RULED_OUT: f"rule-outs did not fit {_EMAIL_LIMIT} and were left out, value "
+                    f"rule-outs kept first. The issue lists them unless it is over its "
+                    f"own limit. {_KEPT}",
+        _PAGE_CHANGES: f"page changes did not fit {_EMAIL_LIMIT} and were left out. "
+                       f"{_KEPT}",
+        _DISCOVERED: f"discovery lines did not fit {_EMAIL_LIMIT} and were left out. "
+                     f"{_KEPT}",
+        _FRESHMEN: f"rows did not fit {_EMAIL_LIMIT} and were left out. {_KEPT}",
+    },
+}
+_CUT_NOTICES = {
+    ISSUE: "- ⚠ _This issue was cut at GitHub's {limit:,}-character issue body limit "
+           "after every trimmable block was emptied. " + _KEPT + "_",
+    EMAIL: f"- ⚠ _This email was cut at {_EMAIL_LIMIT} after every trimmable block "
+           f"was emptied. {_KEPT}_",
 }
 
 
 def _fit(
     body: list[str], blocks: dict[str, _Block],
-    limit: int = paths.MAX_ISSUE_BODY_CHARS,
+    limit: int = paths.MAX_ISSUE_BODY_CHARS, channel: str = ISSUE,
 ) -> str:
     """Join the body, trimming blocks until GitHub will accept it. Always fits.
 
@@ -660,7 +697,10 @@ def _fit(
     took a trimmed body back over the limit (by about 1,800 characters, reproduced),
     and the email and the state commit were lost with the issue. The notes now go
     through `render`, and the final fallback is a cut at a line boundary, followed by a
-    line saying the issue was cut. The email still carries everything.
+    line saying the issue was cut.
+
+    The email is trimmed the same way when it is over `paths.MAX_EMAIL_CHARS`, with
+    `limit` chosen by `mail.fit` and its own order and notes.
     """
     rendered = "\n".join(body)
     if len(rendered) <= limit:
@@ -675,12 +715,13 @@ def _fit(
             keep = kept[name]
             out += body[cursor:block.start + keep]
             if keep < block.size:
-                note = _TRIM_NOTES[name].format(limit=limit)
+                note = _TRIM_NOTES[channel][name].format(
+                    limit=limit, ceiling=paths.MAX_EMAIL_CHARS)
                 out += ["", f"- _{block.size - keep} of {block.size} {note}_"]
             cursor = block.start + block.size
         return "\n".join(out + body[cursor:])
 
-    for name in _TRIM_ORDER:
+    for name in _TRIM_ORDER[channel]:
         if name not in blocks:
             continue
         # Reassembled each time: the note's own length is part of what has to fit, and
@@ -690,13 +731,12 @@ def _fit(
             candidate = assemble()
             if len(candidate) <= limit:
                 return candidate
-    return _cut(assemble(), limit)
+    return _cut(assemble(), limit, channel)
 
 
-def _cut(text: str, limit: int) -> str:
+def _cut(text: str, limit: int, channel: str = ISSUE) -> str:
     """The last resort: whole lines up to the limit, then a line saying it was cut."""
-    notice = (f"- ⚠ _This issue was cut at GitHub's {limit:,}-character issue body limit "
-              "after every trimmable block was emptied. The emailed digest is complete._")
+    notice = _CUT_NOTICES[channel].format(limit=limit, ceiling=paths.MAX_EMAIL_CHARS)
     head = text[:limit - len(notice) - 1]
     if "\n" in head:
         head = head[:head.rindex("\n")]

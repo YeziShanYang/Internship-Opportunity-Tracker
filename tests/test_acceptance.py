@@ -15,6 +15,8 @@ prompt was written against.
 from __future__ import annotations
 
 import datetime
+import functools
+import inspect
 import json
 import os
 import pathlib
@@ -3172,7 +3174,7 @@ class BodyLimitTests(_IsolatedState, unittest.TestCase):
             "the body must fit, or GitHub opens no issue at all",
         )
         self.assertIn("did not fit GitHub's", body, "the trim must announce itself")
-        self.assertIn("state commit", body, "and say where the rest is")
+        self.assertIn("workflow run", body, "and say where the rest is")
 
     def test_the_trim_keeps_the_urgent_rows_and_the_footers(self):
         """Trimming from the end is what makes it safe: the table is already sorted."""
@@ -3191,8 +3193,9 @@ class BodyLimitTests(_IsolatedState, unittest.TestCase):
         self.assertNotIn("did not fit", body)
         self.assertIn("■ OPPORTUNITIES (8)", body)
 
-    def test_the_emailed_digest_is_never_trimmed(self):
-        """The email exists to carry the rows the issue withholds, so it gets them all."""
+    def test_the_full_digest_is_never_trimmed(self):
+        """The full digest carries the rows the issue withholds: it is the email on any
+        morning under the email's own ceiling, and the workflow run keeps it."""
         judgments = self._judgments(400, "C" * 300)
         _, issue_body = digest.render(judgments, [], {})
         _, full = digest.render(judgments, [], {}, limit=None)
@@ -3253,7 +3256,7 @@ class BodyLimitTests(_IsolatedState, unittest.TestCase):
         notes = [f"note {i} " + "J" * 500 for i in range(200)]
         _, body = digest.render(self._judgments(3, "K"), [], {}, notes=notes)
         self.assertLessEqual(len(body), paths.MAX_ISSUE_BODY_CHARS)
-        self.assertTrue(body.endswith("The emailed digest is complete._"))
+        self.assertTrue(body.endswith("kept with this morning's workflow run for 7 days._"))
         self.assertIn("This issue was cut at GitHub's", body)
         self.assertIn("■ HEALTH", body)
 
@@ -3326,7 +3329,130 @@ class EmailTests(_IsolatedState, unittest.TestCase):
         daily._write_digest("T", "issue body", self.BODY)
         self.assertEqual(artifacts.read_text(artifacts.DIGEST), "issue body")
         self.assertEqual(artifacts.read_text(artifacts.DIGEST_FULL), self.BODY)
+        self.assertEqual(artifacts.read_text(artifacts.DIGEST_EMAIL), self.BODY,
+                         "an email under the ceiling is the full digest")
         self.assertIn("<table", artifacts.read_text(artifacts.DIGEST_HTML))
+        self.assertIn("<table", artifacts.read_text(artifacts.DIGEST_FULL_HTML))
+
+    def test_the_email_sends_its_own_copy(self):
+        daily._write_digest("T", "issue body", "full body", "email body")
+        with unittest.mock.patch.object(mail, "send", return_value="sent") as send:
+            daily._email("T", 75)
+        subject, html_body, text_body = send.call_args.args
+        self.assertEqual(text_body, "email body")
+        self.assertIn("email body", html_body)
+        self.assertNotIn("full body", html_body)
+
+
+class EmailCeilingTests(_IsolatedState, unittest.TestCase):
+    """The email is capped at `paths.MAX_EMAIL_CHARS`, HTML and text together.
+
+    2026-12-03's email, 342,689 characters of HTML from 808 changes, was quarantined by
+    the receiving mail filter and arrived as a notice with none of its rows.
+    """
+
+    def _postings(self, n: int, filler: str):
+        return [
+            models.Judgment(
+                change=models.Change(
+                    source_id="simplify-2027", kind="added",
+                    key=f"[Firm {i}](https://simplify.jobs/c/Firm-{i}) / "
+                        f"Software Engineer Intern @ Somewhere, ST",
+                    detail="x", url=f"https://x.test/{i}"),
+                program_name="SimplifyJobs Summer 2027", relevant=True,
+                outcome=models.MODEL, confidence="high",
+                class_year=filler, location="Somewhere, ST",
+            )
+            for i in range(n)
+        ]
+
+    def _ruled_out(self, n: int, why: str):
+        return [
+            models.Judgment(
+                change=models.Change(source_id="s", kind="added",
+                                     key=f"Firm {i} / Analyst Intern", detail="x"),
+                relevant=False, outcome=models.MODEL, why=why,
+                ruled_out_by=digest.ELIGIBILITY)
+            for i in range(n)
+        ]
+
+    def _email(self, judgments):
+        render = functools.partial(digest.render, judgments, [], {})
+        title, _ = render()
+        _, full = render(limit=None)
+        email = mail.fit(title, full, lambda limit: render(
+            limit=limit, channel=digest.EMAIL)[1])
+        return title, full, email
+
+    def test_cells_take_their_style_from_the_table(self):
+        """A style on every <td> cost about 300 characters a row, more than the row."""
+        body = ("| Priority | Company | Position | Notes |\n|---|---|---|---|\n"
+                + "\n".join(f"| **SS** · small firm | Firm {i} | [Intern @ X](https://x.test/{i}) "
+                            f"| • **Year:** any undergraduate<br>• **Location:** X |"
+                            for i in range(50)))
+        html = mail.to_html("T", body)
+        self.assertNotIn("<td ", html, "no attributes on the cells")
+        self.assertIn('<tr valign="top">', html)
+        self.assertRegex(html, r'<table border="1" cellpadding="6" cellspacing="0" '
+                               r'bordercolor="#d0d7de" style="[^"]+">')
+        # The tags and the document wrapper cost about 120 characters a row over the
+        # markdown. A style on each cell added another 300.
+        self.assertLess((len(html) - len(body)) / 50, 200)
+
+    def test_an_email_under_the_ceiling_is_the_full_digest(self):
+        judgments = self._postings(8, "short")
+        _, full, _ = self._email(judgments)
+        email = mail.fit("T", full, lambda limit: self.fail("trimmed a small email"))
+        self.assertEqual(email, full)
+
+    def test_an_email_over_the_ceiling_is_trimmed_to_fit(self):
+        judgments = self._postings(400, "C" * 300)
+        judgments[-1].firm_field = "quant_or_ai"  # a small ML firm is SS, so it sorts first
+        judgments[-1].role_field = "ml_ai"
+        title, full, email = self._email(judgments)
+        self.assertGreater(mail.size(title, full), paths.MAX_EMAIL_CHARS)
+        self.assertLessEqual(mail.size(title, email), paths.MAX_EMAIL_CHARS)
+        self.assertIn("rows did not fit the email's 250,000-character size limit", email)
+        self.assertIn("kept with this morning's workflow run", email)
+        self.assertNotIn("GitHub's", email, "the issue's note does not belong here")
+        self.assertIn("**SS**", email, "the top-tier row must survive the trim")
+        self.assertIn("■ CALENDAR", email)
+        self.assertIn("■ HEALTH", email)
+        _, issue_body = digest.render(judgments, [], {})
+        self.assertGreater(email.count("| Firm "), issue_body.count("| Firm "),
+                           "the email still carries more rows than the issue")
+        self.assertGreater(len(email), 0.8 * paths.MAX_EMAIL_CHARS / 2.4,
+                           "and is not trimmed far past what the ceiling needs")
+
+    def test_the_email_trims_rule_outs_before_postings(self):
+        """The issue trims its table first and keeps the reasons; the email keeps the
+        postings, so on a morning both are trimmed each carries what the other lost."""
+        judgments = self._postings(150, "D" * 100) + self._ruled_out(900, "E" * 200)
+        title, full, email = self._email(judgments)
+        self.assertGreater(mail.size(title, full), paths.MAX_EMAIL_CHARS)
+        self.assertLessEqual(mail.size(title, email), paths.MAX_EMAIL_CHARS)
+        self.assertEqual(email.count("| Firm "), 150, "every posting stays in the email")
+        self.assertIn("rule-outs did not fit the email's", email)
+        _, issue_body = digest.render(judgments, [], {})
+        self.assertIn("rows did not fit GitHub's", issue_body)
+
+    def test_both_render_verbs_write_the_same_email(self):
+        """`run.py all` and `run.py render` share one helper, so a re-render of a trimmed
+        morning reproduces the email byte for byte."""
+        judgments = self._postings(400, "F" * 300)
+        render = functools.partial(digest.render, judgments, [], {})
+        daily._render_digest(render)
+        first = {name: artifacts.read_text(name) for name in (
+            artifacts.DIGEST, artifacts.DIGEST_EMAIL, artifacts.DIGEST_HTML,
+            artifacts.DIGEST_FULL, artifacts.DIGEST_FULL_HTML)}
+        daily._render_digest(render)
+        for name, text in first.items():
+            self.assertEqual(artifacts.read_text(name), text, name)
+        self.assertNotEqual(first[artifacts.DIGEST_EMAIL], first[artifacts.DIGEST_FULL])
+        for verb in (daily.run, daily.render_only):
+            source = inspect.getsource(verb)
+            self.assertIn("_render_digest(", source, verb.__name__)
+            self.assertNotIn("limit=None", source, f"{verb.__name__} renders on its own")
 
 
 class AggregatorRowRenderingTests(_IsolatedState, unittest.TestCase):

@@ -1,12 +1,18 @@
-"""The full digest, by email.
+"""The digest, by email.
 
 The issue cannot carry a busy morning. GitHub refuses a body over 65,536 characters, so
 `digest._fit` withholds the least urgent rows. From 2026-11-11 to 11-18 the issue body
 ended within 260 characters of that ceiling on five mornings of eight. GitHub's
 new-issue notification also arrived as a pointer to the issue rather than the list. So
 one render now goes out twice. The issue is unchanged, because it is the delivery log
-that `issue.already_sent` reads for the one-a-day cap. This module emails the untrimmed
-body as HTML.
+that `issue.already_sent` reads for the one-a-day cap. This module emails the digest as
+HTML, untrimmed unless it is over `paths.MAX_EMAIL_CHARS` (see `fit`).
+
+That ceiling exists because the receiving mail filter quarantines an email past some
+size, and a quarantined digest arrives as a notice with no rows at all. On 2026-12-03
+an aggregator added 505 postings overnight, and the 808 changes made an email of
+342,689 characters of HTML, which Proofpoint quarantined. The 204,741-character email
+of 2026-12-02 arrived.
 
 Resend rather than SMTP because it is one HTTPS call through the client this stage
 already uses, and the sending domain is verified by DNS records rather than by a mailbox
@@ -22,6 +28,7 @@ from __future__ import annotations
 import html
 import os
 import re
+from collections.abc import Callable
 
 import httpx
 import markdown
@@ -33,26 +40,32 @@ ENV_KEY = "RESEND_API_KEY"
 ENV_FROM = "DIGEST_EMAIL_FROM"
 ENV_TO = "DIGEST_EMAIL_TO"
 
-# Inline styles rather than a <style> block: Outlook, which is what a university
-# Microsoft 365 inbox renders with, ignores most of a stylesheet but keeps attributes.
+# Styling goes inline or in HTML attributes rather than a <style> block: Outlook, which
+# is what a university Microsoft 365 inbox renders with, ignores most of a stylesheet but
+# keeps attributes. The table cells take theirs from the table's own `border`,
+# `cellpadding` and `bordercolor` and from `valign` on each row, which Outlook honours
+# too. A `style` on every <td> used to cost about 300 characters a row, more than the
+# row's markdown, and was about a third of the 342,689 characters quarantined on
+# 2026-12-03.
 _FONT = ("-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, "
          "sans-serif")
-_STYLES = {
-    "table": "border-collapse: collapse; width: 100%; margin: 8px 0 16px;",
-    "th": ("border: 1px solid #d0d7de; padding: 6px 8px; text-align: left; "
-           "background: #f6f8fa; vertical-align: top;"),
-    "td": "border: 1px solid #d0d7de; padding: 6px 8px; vertical-align: top;",
-    "h2": "font-size: 16px; margin: 20px 0 6px; border-bottom: 1px solid #d0d7de; "
-          "padding-bottom: 4px;",
-    "blockquote": "margin: 8px 0; padding: 4px 12px; border-left: 3px solid #d0d7de; "
-                  "color: #57606a;",
+_ATTRS = {
+    "table": ('border="1" cellpadding="6" cellspacing="0" bordercolor="#d0d7de" '
+              'style="border-collapse: collapse; width: 100%; margin: 8px 0 16px;"'),
+    "tr": 'valign="top"',
+    "th": ('style="border: 1px solid #d0d7de; padding: 6px 8px; text-align: left; '
+           'background: #f6f8fa; vertical-align: top;"'),
+    "h2": ('style="font-size: 16px; margin: 20px 0 6px; border-bottom: 1px solid '
+           '#d0d7de; padding-bottom: 4px;"'),
+    "blockquote": ('style="margin: 8px 0; padding: 4px 12px; border-left: 3px solid '
+                   '#d0d7de; color: #57606a;"'),
 }
 
 # GitHub collapses RULED OUT into a <details> block. Most mail clients cannot open one,
 # and markdown inside it would not be converted, so the email shows it as a heading.
 _DETAILS_OPEN = re.compile(r"^<details><summary>(.*)</summary>\s*$", re.MULTILINE)
 _DETAILS_CLOSE = re.compile(r"^</details>\s*$", re.MULTILINE)
-_TAG = re.compile(r"<(table|th|td|h2|blockquote)(\s[^>]*)?>")
+_TAG = re.compile(r"<(table|tr|th|h2|blockquote)(\s[^>]*)?>")
 # The digest's own markup is three tags. Any other "<" came from posting or page text,
 # which GitHub sanitises and a mail client does not, so it is escaped before conversion:
 # a title reading "Quant <Intern>" must print, not open an element and swallow the row.
@@ -63,7 +76,7 @@ def _style(match: re.Match) -> str:
     tag, attrs = match.group(1), match.group(2) or ""
     # The tables extension writes `style="text-align: ..."` on aligned columns; ours are
     # not aligned, but keep any attributes it does write rather than drop them.
-    return f'<{tag}{attrs} style="{_STYLES[tag]}">'
+    return f"<{tag}{attrs} {_ATTRS[tag]}>"
 
 
 def to_html(title: str, body: str) -> str:
@@ -83,6 +96,36 @@ def to_html(title: str, body: str) -> str:
         f'<div style="max-width: 1100px; margin: 0 auto;">\n{converted}\n</div>\n'
         "</body></html>\n"
     )
+
+
+def size(title: str, body: str) -> int:
+    """What `paths.MAX_EMAIL_CHARS` counts: the HTML part plus the plain-text part."""
+    return len(to_html(title, body)) + len(body)
+
+
+def fit(title: str, full_body: str, render: Callable[[int], str]) -> str:
+    """The email's markdown: `full_body` if it is under the ceiling, else a trimmed one.
+
+    `render(limit)` returns the digest trimmed to `limit` markdown characters with the
+    email's own trim order and notes. The ceiling counts HTML and text, and the HTML
+    runs 1.16 to 1.37 times the markdown depending on how much of it is table, so the
+    first limit comes from this body's own ratio. Each miss shrinks the limit in
+    proportion to the overshoot, by at least a twentieth. It stops at the issue's limit:
+    an issue-sized body comes to about 155,000 characters even if all of it is table,
+    well under the ceiling. A body under the ceiling is returned as it is, so an
+    ordinary morning's email is the full digest, unchanged.
+    """
+    total = size(title, full_body)
+    if total <= paths.MAX_EMAIL_CHARS:
+        return full_body
+    floor = paths.MAX_ISSUE_BODY_CHARS
+    limit = max(len(full_body) * paths.MAX_EMAIL_CHARS // total, floor)
+    while True:
+        body = render(limit)
+        got = size(title, body)
+        if got <= paths.MAX_EMAIL_CHARS or limit == floor:
+            return body
+        limit = max(min(limit * paths.MAX_EMAIL_CHARS // got, limit * 19 // 20), floor)
 
 
 def configured() -> list[str]:
@@ -121,5 +164,5 @@ def send(subject: str, html_body: str, text_body: str) -> str:
         )
     # Says how many recipients and the size, never the addresses: this line lands in a
     # public Actions log.
-    return (f"emailed the full digest to {len(recipients)} recipient(s), "
+    return (f"emailed the digest to {len(recipients)} recipient(s), "
             f"{len(html_body):,} characters of HTML")

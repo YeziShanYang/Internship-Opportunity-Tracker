@@ -6,7 +6,8 @@
 
 A daily job that watches a fixed list of sources for quant / math / CS opportunities
 relevant to one specific person — a Stanford first-year, class of 2030 — and delivers a
-digest each morning twice: as a GitHub Issue, and as an HTML email carrying every row.
+digest each morning twice: as a GitHub Issue, and as an HTML email carrying every row
+up to a 250,000-character ceiling.
 
 Runs on GitHub Actions, so it does not care whether your laptop is awake. State lives in
 this repo as CSVs, which makes **git the database**: `git log` answers "which page
@@ -44,7 +45,7 @@ posting, since those URLs expire inside the year.
      still reports everything; changes simply arrive unclassified rather than being
      dropped. Set `CLASSIFIER_PROVIDER` to `anthropic` or `azure` to force one.
    - `GITHUB_TOKEN` is provided automatically.
-   - `RESEND_API_KEY`, `DIGEST_EMAIL_FROM`, `DIGEST_EMAIL_TO` — the full digest by
+   - `RESEND_API_KEY`, `DIGEST_EMAIL_FROM`, `DIGEST_EMAIL_TO` — the digest by
      email (`deliver/mail.py`). **Optional**: with any one unset, the email is skipped
      and the issue delivers alone. The sending domain is verified in Resend by DNS
      records; the key needs only sending access to that domain. Test the settings with

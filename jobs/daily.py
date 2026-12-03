@@ -18,6 +18,7 @@ that anything happened.
 from __future__ import annotations
 
 import argparse
+import functools
 import sys
 
 import classify
@@ -421,13 +422,11 @@ def run(args: argparse.Namespace) -> int:
         # body limit.
         notes=discovery_notes,
     )
-    title, body = digest.render(judgments, metrics, by_id, **render_args)
-    _, full_body = digest.render(judgments, metrics, by_id, limit=None, **render_args)
-
     # The exact bytes that would be posted. This is the artifact worth having most: it
     # is what a later `run.py render` has to reproduce byte-for-byte, and it is the
     # evidence for "the refactor did not change the digest".
-    _write_digest(title, body, full_body)
+    title, body = _render_digest(
+        functools.partial(digest.render, judgments, metrics, by_id, **render_args))
 
     print(f"{len(results)} sources checked, {len(changes)} changes, {len(judgments)} judged")
     for result in results:
@@ -477,16 +476,41 @@ def run(args: argparse.Namespace) -> int:
     return 0
 
 
-def _write_digest(title: str, body: str, full_body: str) -> None:
-    """The issue body, its title, and the emailed digest in both its parts."""
+def _render_digest(render: functools.partial) -> tuple[str, str]:
+    """Render each copy of the digest from one `digest.render` into `.run/`.
+
+    Both `run.py all` and `run.py render` come through here, which is what keeps a
+    re-render byte-identical to the run it re-renders, email included. Returns the title
+    and the issue body.
+    """
+    title, body = render()
+    _, full_body = render(limit=None)
+    email_body = mail.fit(
+        title, full_body,
+        lambda limit: render(limit=limit, channel=digest.EMAIL)[1])
+    _write_digest(title, body, full_body, email_body)
+    return title, body
+
+
+def _write_digest(title: str, body: str, full_body: str,
+                  email_body: str | None = None) -> None:
+    """The issue body, its title, the full digest, and the email in both its parts.
+
+    The email is the full digest unless it was over `paths.MAX_EMAIL_CHARS`. The full
+    digest is written as HTML too, because it is what the workflow keeps for the rows a
+    trimmed copy left out, and a browser reads the HTML.
+    """
+    email_body = full_body if email_body is None else email_body
     artifacts.write_text(artifacts.DIGEST, body)
     artifacts.write_text(artifacts.DIGEST_TITLE, title + "\n")
     artifacts.write_text(artifacts.DIGEST_FULL, full_body)
-    artifacts.write_text(artifacts.DIGEST_HTML, mail.to_html(title, full_body))
+    artifacts.write_text(artifacts.DIGEST_FULL_HTML, mail.to_html(title, full_body))
+    artifacts.write_text(artifacts.DIGEST_EMAIL, email_body)
+    artifacts.write_text(artifacts.DIGEST_HTML, mail.to_html(title, email_body))
 
 
 def _email(title: str, number: int | None) -> None:
-    """Email the full digest from `.run/`, reporting a failure on the issue.
+    """Email the digest from `.run/`, reporting a failure on the issue.
 
     Called only after the issue opened, so the one-a-day cap covers the email too. It
     never raises: the workflow's state-commit step runs only if this process exits 0,
@@ -497,7 +521,7 @@ def _email(title: str, number: int | None) -> None:
         print(mail.send(
             title,
             artifacts.read_text(artifacts.DIGEST_HTML),
-            artifacts.read_text(artifacts.DIGEST_FULL),
+            artifacts.read_text(artifacts.DIGEST_EMAIL),
         ))
     except Exception as exc:  # the state commit must survive a broken email
         failure = f"{type(exc).__name__}: {exc}"
@@ -505,8 +529,9 @@ def _email(title: str, number: int | None) -> None:
         if number is not None:
             print(issue.comment(
                 number,
-                f"⚠ The full digest email failed, so this issue is the only copy this "
-                f"morning (rows past GitHub's limit are in the state commit).\n\n"
+                f"⚠ The digest email failed, so this issue is the only copy this "
+                f"morning. The full digest is kept with this morning's workflow run "
+                f"for 7 days.\n\n"
                 f"`{failure}`",
             ))
 
@@ -618,9 +643,8 @@ def render_only(args: argparse.Namespace) -> int:
         # commit has landed since. This is what keeps the byte-identical property.
         pinned=judged.pinned,
     )
-    title, body = digest.render(*render_args, **render_kwargs)
-    _, full_body = digest.render(*render_args, limit=None, **render_kwargs)
-    _write_digest(title, body, full_body)
+    title, _ = _render_digest(
+        functools.partial(digest.render, *render_args, **render_kwargs))
     print(title)
     print(f"wrote {artifacts.path(artifacts.DIGEST)}")
     return 0
@@ -676,7 +700,8 @@ def deliver_only(args: argparse.Namespace) -> int:
     the fallback, for the same reason `all` does: late ticks do not dispatch in cron
     order, so a checked-out marker can be stale.
     """
-    if not artifacts.exists(artifacts.DIGEST) or not artifacts.exists(artifacts.DIGEST_HTML):
+    if not all(artifacts.exists(name) for name in (
+            artifacts.DIGEST, artifacts.DIGEST_HTML, artifacts.DIGEST_EMAIL)):
         print("no rendered digest; run `run.py render` first", file=sys.stderr)
         return 2
     body = artifacts.read_text(artifacts.DIGEST)
@@ -690,7 +715,7 @@ def deliver_only(args: argparse.Namespace) -> int:
                   f"{artifacts.path(artifacts.DIGEST_HTML)}")
             return 0
         print(mail.send(title, artifacts.read_text(artifacts.DIGEST_HTML),
-                        artifacts.read_text(artifacts.DIGEST_FULL)))
+                        artifacts.read_text(artifacts.DIGEST_EMAIL)))
         return 0
 
     today = clock.digest_date()
