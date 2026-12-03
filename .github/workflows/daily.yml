@@ -97,12 +97,18 @@ jobs:
           DIGEST_EMAIL_TO: ${{ secrets.DIGEST_EMAIL_TO }}
         run: python run.py all
 
-      # The rendered digest of a failed run, which `.run/` would otherwise take away
-      # with the runner. 2026-11-23's 422 could only be diagnosed by re-running the
-      # morning to see which block had overflowed. The digest files only: the issue
-      # already publishes this content, and the fetched bodies are ~43MB.
-      - name: Keep the rendered digest of a failed run
-        if: failure()
+      # Every copy of the rendered digest, which `.run/` would otherwise take away with
+      # the runner: the full one (markdown, and HTML to open in a browser), the issue
+      # body and the email. The issue trims to GitHub's 65,536-character limit and the
+      # email to `paths.MAX_EMAIL_CHARS`, and their trim notes point here for the rows
+      # they left out. Kept on failure too: 2026-11-23's 422 could only be diagnosed by
+      # re-running the morning to see which block had overflowed. The digest files
+      # only: the issue already publishes this content, and the fetched bodies are
+      # ~43MB. Allowed to fail, because it now runs before the state commit on a good
+      # morning, and losing the copy must not cost the morning its state.
+      - name: Keep the rendered digest
+        if: always()
+        continue-on-error: true
         uses: actions/upload-artifact@v4
         with:
           name: digest-${{ github.run_id }}

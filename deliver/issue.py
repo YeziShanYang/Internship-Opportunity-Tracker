@@ -4,8 +4,8 @@ The issue is the delivery log every run shares: `already_sent` reads it for the
 one-a-day cap, whatever commit a run checked out. It used to be the only delivery as
 well, relying on GitHub's new-issue notification email. That notification never carried
 the list itself, and the body is capped at 65,536 characters, so since 2026-11-18 the
-untrimmed digest is also emailed by `deliver.mail`. The issue still opens first and
-stays the fallback: a failed email is reported as a comment on it.
+digest is also emailed by `deliver.mail`, with a larger ceiling of its own. The issue
+still opens first and stays the fallback: a failed email is reported as a comment on it.
 
 Separate from the renderer because `digest.render` used to query the GitHub API from
 inside rendering. That is the concrete version of "deliver must be allowed to import

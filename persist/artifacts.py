@@ -36,9 +36,13 @@ DIGEST = "digest.md"
 # The title is part of the delivered artifact and has to survive the stage boundary
 # too, so it gets a file rather than being smuggled into the first line of the body.
 DIGEST_TITLE = "digest.title"
-# The emailed digest: every row, with no issue-body ceiling to trim to. The markdown is
-# the email's plain-text part and the HTML is what a mail client shows.
+# The full digest, every row, in markdown and as HTML for a browser. The workflow keeps
+# both with the run, for the rows the issue or the email left out.
 DIGEST_FULL = "digest_full.md"
+DIGEST_FULL_HTML = "digest_full.html"
+# The emailed digest: the full one unless it was over `paths.MAX_EMAIL_CHARS`. The
+# markdown is the email's plain-text part and the HTML is what a mail client shows.
+DIGEST_EMAIL = "digest_email.md"
 DIGEST_HTML = "digest.html"
 
 
