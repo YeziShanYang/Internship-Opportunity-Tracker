@@ -452,7 +452,7 @@ def diff_pages(
             program_name=program_name,
             # Added text only. A removed "Freshman" line is a programme going away, not
             # a discovery, and flagging it would push a closure into ACT NOW.
-            is_discovery_candidate=flaggable and bool(snapshot.DISCOVERY_PATTERN.search(blob)),
+            is_discovery_candidate=flaggable and snapshot.is_discovery(blob),
             rolling=flaggable and bool(snapshot.ROLLING_PATTERN.search(blob)),
             posting_text=blob[: coretext.MAX_TEXT_CHARS],
         )
@@ -515,7 +515,7 @@ def _return_change(
         detail="\n".join(body),
         url=source.get("url", ""),
         program_name=source.get("program_names", ""),
-        is_discovery_candidate=bool(snapshot.DISCOVERY_PATTERN.search(blob)),
+        is_discovery_candidate=snapshot.is_discovery(blob),
         rolling=bool(snapshot.ROLLING_PATTERN.search(blob)),
         posting_text=blob[: coretext.MAX_TEXT_CHARS],
     )

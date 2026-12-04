@@ -41,7 +41,7 @@ from process import parse_ats
 
 # Bump when a rule changes. Stored on each verdict, so a rule fix re-screens the
 # backlog instead of applying only to changes seen afterwards.
-VERSION = 4
+VERSION = 5
 
 # The graduation years that exclude this owner, and the ones that include them. A window
 # naming both ("graduating between 2027 and 2030") is inclusive and must not rule out.
@@ -100,6 +100,21 @@ _GRADUATE_ONLY = re.compile(
     re.IGNORECASE,
 )
 _BACHELOR_GUARD = re.compile(r"bachelor|undergraduate|b\.?s\.?\b|b\.?a\.?\b", re.IGNORECASE)
+
+# A title that names a graduate degree and no undergraduate one. Added 2026-12-03 (screen
+# v5): five PIMCO titles ("2027 PhD/MFE Summer Intern", "2027 MBA /MFE Summer Intern",
+# "2027 Summer Intern - Masters Quant Research Analyst") reached the model with no
+# readable posting and were kept, one with "PhD students" in its own class-year field,
+# because the prompt keeps a posting whose text it cannot read. The title is the
+# employer's own phrase, so this rules out on what was stated, not on silence. The guard
+# keeps "Internship in Investment Engineering (Undergraduate & Master's)" and "BS/MS".
+_GRADUATE_TITLE = re.compile(
+    r"\bph\.?\s?d\b|\bmba\b|\bmfe\b|\bmaster[\u2019']?s\b|\bmaster\s+of\b|\bdoctoral\b"
+    r"|\bgraduate\s+students?\b",
+    re.IGNORECASE,
+)
+_UNDERGRADUATE_TITLE = re.compile(
+    r"undergrad|bachelor|\bb\.?s\.?\b|\bb\.?a\.?\b|\bcollege\b", re.IGNORECASE)
 
 # A year this owner can actually graduate in, appearing near the match, means the
 # employer is enumerating an acceptable range rather than a ceiling.
@@ -286,6 +301,14 @@ def screen_title(title: str) -> Verdict | None:
                 f"{_quote(title)}",
             rule="sophomore-title",
         )
+    role, _place = _role_and_location(title)
+    hit = _GRADUATE_TITLE.search(role)
+    if hit and not _UNDERGRADUATE_TITLE.search(role):
+        return Verdict(
+            why=f'Title names a graduate degree and no undergraduate one ("{hit.group(0)}"): '
+                f"{_quote(title)}",
+            rule="graduate-title",
+        )
     hit = _OUT_OF_FIELD.search(title)
     if hit and not _TECHNICAL.search(title):
         return Verdict(
@@ -293,7 +316,6 @@ def screen_title(title: str) -> Verdict | None:
                 f"and nothing technical: {_quote(title)}",
             rule="out-of-field-title",
         )
-    role, _place = _role_and_location(title)
     hit = _NON_SOFTWARE_ENGINEERING.search(role)
     if hit and not _SOFTWARE_GUARD.search(role):
         return Verdict(
