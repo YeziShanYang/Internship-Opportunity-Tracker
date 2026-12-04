@@ -20,119 +20,119 @@ Dec 10
 Built for ChatGPT Hackathon
 Thu, Dec 10 · 9:00 AM PST
 San Francisco, CA
-The Built for ChatGPT Hackathon will bring developers and product teams together to build plugin experiences, with guidance from OpenAI Applied, DX, and Platform leads, design insights, demos, and API credits. Teams will compete for $100,000 in API credits, and finalists will pitch to OpenAI’s team and top VCs.
+The Built for ChatGPT Hackathon will bring developers and product teams together to build plugin experiences, with design guidance and demos from OpenAI’s Applied, DX, and Platform leads. Participants will have access to API credits, compete for $100K in OpenAI API credits, and finalists will pitch to the OpenAI team and leading VCs.
 Dec 5
 Hackallax: Presented by Parallax &amp; Anthropic
 Sat, Dec 5 · 9:00 AM PST
 San Francisco, CA
-Parallax and Anthropic will host a hands-on hardware weekend where teams use industrial fabrication tools to build and test an air-powered motor or create a freestyle machine. The program will feature live demos, a fireside chat, and awards, with support from Founders Fund, Lux Capital, Diffusion, and Eclipse.
+Parallax and Anthropic will host a hands-on hardware-building weekend with industrial fabrication tools, an air-powered motor challenge, and an open-ended build track. The event will culminate in live demos, a fireside chat, and awards, with prizes including 3D printers and Claude API credits.
 Dec 4
 Shack15 Holiday Party
 Fri, Dec 4 · 7:45 PM PST
 Shack15
 On Friday, December 4, a winter-gala-meets-Ibiza night will bring holiday cocktails, a complimentary first drink, and house and techno sets from Berlin melodic-house DJ Julius, Avatar State, Beans on Toast, ChrisDN, and MONĪ. Gala attire will lean red and silver or white and beige, with dancing continuing at an afterparty.
-Nov 30
-re:Invent 2026 Watch Parties
-Mon, Nov 30 · 5:30 PM PST LIVE
+Dec 4
+AI Demo Night
+Fri, Dec 4 · 5:00 PM PST
+San Francisco. CA
+AI Demo Night will showcase emerging AI products, ideas, and innovations, bringing together founders, developers, AI builders, and investors to exchange perspectives and connect with the tech community. Attendees will discover what builders are creating and explore the latest developments in AI.
+Dec 4
+AI x Fashion Coffee Club
+Fri, Dec 4 · 8:00 AM PST
+San Francisco, CA
+This Christmas coffee gathering will bring fashion and AI professionals together for relaxed conversation, pastries, and fresh connections, building on a community where members have already collaborated on a successful fashion show. Hosted by Hermione, a fashion enthusiast and AI advocate, it will celebrate the ideas emerging where the two fields meet.
+Dec 4
+super{set} Hackathon: Making Agents Reliable in the Enterprise
+Fri, Dec 4 · 10:00 AM PST
+San Francisco, CA
+On December 4, super{set} will host a 9-hour hackathon where developers and AI enthusiasts will build practical solutions for reliable enterprise AI agents. Projects will explore observability, evaluations, orchestration, privacy, and security, including applications for GTM and marketing workflows.
+Dec 4
+Cowork with the Best People / SF
+Fri, Dec 4 · 11:00 AM PST
+170 St Germain Ave
+AGI House will host a small-group Friday afternoon for AI builders and enthusiasts to swap ideas, share what they’re making, or settle in for focused work. The recurring gathering will keep attendance to a few dozen, leaving room for thoughtful conversations and new connections.
+Dec 4
+Good Evals for Naughty Agents w/ Ratel, AWS, Manufact, Xulux and Freestyle Cloud
+Fri, Dec 4 · 11:30 AM PST
 AWS Builder Loft
-The AWS Builder Loft will host a livestream of the re:Invent 2026 Developer Keynote, featuring the latest announcements and tools for builders. Attendees will get a front-row look at what’s next for the developer community.
-Nov 30
-re:Invent 2026 Watch Parties
-Mon, Nov 30 · 5:30 PM PST LIVE
+Founders and CTOs building agent infrastructure will explore practical ways to evaluate agents in production through a fireside chat, Q&amp;A, and networking lunch. Speakers include Ratel CTO Roberto Stagi, AWS Head of Solution Architects for Startups Andrea Friio, and Manufact (YC S25) CTO Enrico Toniato.
+Dec 4
+GC Lunch: Is Your AI Investment Actually Paying Off?
+Fri, Dec 4 · 12:00 PM PST
+Menlo Park, CA
+General counsel and chief legal officers will discuss how to measure AI’s financial value, negotiate AI-related legal fees, and manage liability, insurance, and oversight when AI agents fail. Speakers include Preet Gill of Lockton, Ann Kang of Harvey, and Foley &amp; Lardner LLP attorneys Peter Stockburger and Kelly Boyd.
+Dec 4
+AI x Marketing Holiday Party
+Fri, Dec 4 · 12:00 PM PST
+Menlo Park, CA
+E-commerce founders, Shopify merchants, marketers, operators, and venture capitalists will trade ideas on AI, growth, and the future of marketing over festive drinks and bites. The gathering will celebrate a year of building and experimenting while connecting people shaping what’s next in AI and commerce.
+Dec 4
+Treehub Health x AI Founders Lunch with Camille Canon of Kalium
+Fri, Dec 4 · 12:30 PM PST
+Mountain View, CA
+Treehub will host an intimate lunch and Q&amp;A with Camille Canon, Kalium’s Founder and Managing Director, whose work includes co-founding the Purpose Network and supporting Patagonia’s conversion to a Purpose Trust. AI healthcare founders will discuss fundraising and company building with her.
+Dec 4
+Moms who AI: Show and Tell
+Fri, Dec 4 · 2:00 PM PST
+Mox
+Moms Who AI will host a hands-on Show and Tell on using AI to build family-focused tools, featuring Deniz’s NFC-card music player, Emeline’s research-informed kids’ game design and live build, and Lisa’s Toniebox/Yoto content automation. The event will highlight practical ideas from a grassroots community of moms shaping the future of AI.
+Dec 4
+Children and AI: Connecting developmental neuroscience to design and governance
+Fri, Dec 4 · 2:30 PM PST
+Gates Computer Science
+Cognitive neuroscientist and neuropsychologist Dr. Mathilde Cerioli, co-founder and Chief Scientist of everyone.AI and a member of OpenAI’s Expert Council on Well-Being and AI, will explore how developmental science can guide AI research, design, and governance for children. The talk will cover children’s interactions with AI, the CALIBER assessment method, and efforts to shape policy through iRAISE and international child-protection initiatives.
+Dec 4
+Full Stack Capital x Blume Ventures x NANDA Huddle
+Fri, Dec 4 · 3:00 PM PST
+The Treehouse
+Alongside YC Demo Day Fall 2026, founders and ecosystem builders will share drinks and notes, with briefings on “Inside the AI of Punjab” and Project NANDA’s “Internet of Agents.” Hosts will include Jasminder Singh Gulati (NowFloats, Full Stack Capital, Digital Desh), Blume Ventures’ Sanjay Nath, and Project NANDA’s Mahesh Lambe.
+Dec 4
+Totem Raising in the AI Era VC Panel
+Fri, Dec 4 · 5:00 PM PST
+Entrepreneurs First
+AI startup founders will hear VCs and San Francisco founders unpack what earns a first meeting, which traction matters, and what investors expect between pre-seed and Series A, alongside a hands-on Totem Build Challenge. Hosted by Totem with support from Entrepreneurs First, whose portfolio companies are valued at over $24 billion.
+Dec 4
+Funded Founders Dinner hosted by Founders Bay
+Fri, Dec 4 · 5:00 PM PST
+San Francisco, CA
+Founders, investors, and tech operators will connect over dinner and candid discussion on startup spending after a funding round, featuring Bryan Liu, Principal at Alumni Ventures, and Laura Moreno Lucas, General Partner at L’ATTITUDE Ventures. The evening will also include curated and open networking, hosted by Founders Bay and early-stage venture firm Hustle Fund.
+Dec 4
+Innovating Real Estate Solutions
+Fri, Dec 4 · 5:00 PM PST
+Cupertino
+Developers, planners, lenders, engineers, and AI builders will gather to tackle real estate&#x27;s toughest problems through short talks and live demos from founders like Iman Novin (ProforMap), Olya Krasnykh (Contor.ai), and Curtis Wong (Cloud Apartments)—no panels or sales pitches, just practical solutions and open conversations. You&#x27;ll hear about AI applications in site selection, entitlements research, and modular housing while connecting with people actually working at the intersection of real estate and technology.
+Dec 4
+Gemini Meetup
+Fri, Dec 4 · 5:00 PM PST
+Mountain View, CA
+This informal, discussion-based Gemini meetup will feature a welcome, magic moments, and networking. Attendees will need a government-issued ID for Google Security screening, and photos or videos may be taken.
+Dec 4
+AI Demo Night
+Fri, Dec 4 · 5:00 PM PST
 AWS Builder Loft
-The AWS Builder Loft will host a livestream of the re:Invent 2026 Developer Keynote, featuring the latest announcements and tools for builders. Attendees will get a front-row look at what’s next for the developer community.
-Dec 2
-TVOT SF 2026
-Wed, Dec 2 · 8:30 AM PST LIVE
-103 Montgomery St
-TVOT SF 2026 will bring television and advertising leaders together to explore AI’s impact on media buying, creative, measurement, production, distribution, and more. The intimate, discussion-focused event will connect industry visionaries with AI innovators and foster practical conversations, partnerships, and collaboration.
-Dec 3
-Agent Builders Breakfast with Agent37
-Thu, Dec 3 · 11:00 AM PST
+AI Demo Night will showcase live AI products, emerging startups, and presentations from founders and builders, with opportunities to exchange ideas and network with engineers and investors. Attendees will explore current AI trends and projects in an evening of demos and community conversations.
+Dec 4
+Physical AI South Bay Mixer: Deep Tech &amp; Forward-Deployed AI
+Fri, Dec 4 · 5:00 PM PST
 San Francisco, CA
-Founders building AI agents will share what they’re working on, compare notes, and hear how other teams run their agents over breakfast hosted by Agent37, a Y Combinator F26 company. Agent37 gives each agent a persistent cloud sandbox that sleeps when idle, keeping costs to cents per month.
-Dec 3
-Stanford Computational Medicine Research Colloquium | Practical Considerations for Operationalizing AI in Clinical Practice
-Thu, Dec 3 · 12:00 PM PST
-3180 Porter Dr
-Saira Haque, PhD, MHSA, FAMIA, ACHIP, Pfizer’s Senior Director of Clinical Informatics, will discuss how healthcare organizations can move AI beyond pilots into sustainable clinical practice through governance, inclusive design, workflow integration, and ongoing evaluation. The webinar will feature Q&amp;A and lunch.
-Dec 3
-When building proves nothing: Is Lean Startup Dead?
-Thu, Dec 3 · 12:00 PM PST
-Nordic Innovation House
-A Lunch &amp; Learn will explore how generative AI and vibe coding are changing startup validation, the meaning of an MVP, and how investors and incubators assess traction. The discussion will draw on Vibe-Lean, a Vinnova-funded pre-study led by Business Innovation 360 with Umeå universitet Holding, SISP, and Nordic Innovation House Silicon Valley.
-Dec 3
-Maria Brbic: Multimodal AI for Decoding Cellular Complexity
-Thu, Dec 3 · 12:00 PM PST
-Barbara and Gerson Bakar Gateway
-EPFL Assistant Professor Maria Brbic will present generative AI methods that integrate multimodal omics to uncover cellular organization, spatial tissue structure, and links between nuclear morphology and molecular state. A CIFAR Fellow and recipient of the 2024 SNSF Starting Grant, she will also explore how understanding AI representations can make multimodal learning more effective and data-efficient.
-Dec 3
-Blueprint II Demo Day
-Thu, Dec 3 · 12:30 PM PST
+House of 434 and LVNR Partners will host an application-only year-end gathering featuring live demos in robotics, physical AI, hardware, and emerging technologies, alongside mentorship and networking. Founders, forward-deployed engineers, researchers, investors, and senior industry leaders will share practical insights on bringing AI into production and scaling real-world deployments.
+Dec 4
+AI Demo Night
+Fri, Dec 4 · 5:00 PM PST
+San Francisco. CA
+AI Demo Night will showcase emerging AI products, ideas, and innovations, bringing together founders, developers, AI builders, and investors to exchange perspectives and connect with the tech community. Attendees will discover what builders are creating and explore the latest developments in AI.
+Dec 4
+THE AGENT FUNK 🪩
+Fri, Dec 4 · 5:30 PM PST
 San Francisco, CA
-Blueprint II Demo Day will showcase 30 teams building across hardware, robotics, AI, manufacturing, energy, and biotech after 10 weeks of hands-on development. Founders Inc., an early-stage backer providing first checks and lab resources, will host rapid-fire pitches and live product demos.
-Dec 3
-Fireside Chat with Richard Socher, Recursive
-Thu, Dec 3 · 1:30 PM PST
+The Agent Funk will bring 1,500 people and AI agents together for an evening of music, networking, and VIP experiences, with founders, creators, investors, and operators among the expected attendees. Hosted by Founder Social Club and powered by Likely, an AI agent network for communities, the event will feature special guests and agent-powered experiences.
+Dec 4
+Build with Voice AI: Deepgram Student Night
+Fri, Dec 4 · 5:30 PM PST
 San Francisco, CA
-SPC’s Pretraining Forum will host a fireside chat with Richard Socher on AI, scientific discovery, and building self-improving systems. Socher is CEO and co-founder of Recursive and You.com, a Stanford Ph.D., former Salesforce chief scientist, and a leading NLP researcher with more than 250,000 citations.
-Dec 3
-AI and Technology Symposium
-Thu, Dec 3 · 3:00 PM PST
-BASF Offices
-The AI and Technology Symposium will offer two hours of CLE on deepfakes and AI-generated evidence, privilege and AI tools, California SB 574 compliance, and bias in AI-assisted legal work. A reception will follow.
-Dec 3
-The Women in AI Pitch Competition (SF Winter &#x27;26) + Holiday Party!
-Thu, Dec 3 · 3:30 PM PST
-San Francisco, CA
-The Winter ’26 Women in AI Pitch Competition will feature six women-led, pre-seed and seed AI startups pitching to investors, with live Q&amp;A, awards, and networking. Judges will include Mariana Klober, a startup veteran and former investment-platform partner, while the event will be hosted by Oasis Collective, a national nonprofit advancing women’s leadership in AI.
-Dec 3
-FLUX: In Production - SF build night
-Thu, Dec 3 · 4:00 PM PST
-San Francisco, CA
-Builders will work hands-on with FLUX, with support from the Black Forest Labs team and the option to develop a head start for the FLUX: In Production AI film competition. Briefs from RTL, Nura Studios, and Studio Babelsberg will offer a shot at more than $25,000 in prizes.
-Dec 3
-Agents in the Physical World: Fireside Chat and Happy Hour
-Thu, Dec 3 · 4:00 PM PST
-First Market Tower
-A holiday fireside chat will explore how AI agents will enter buildings, hotels and other real-world spaces, covering agent-ready operations, new revenue opportunities, risks and early pilots. Speakers include JLL Spark Managing Partner Raj Singh, Orthus.ai Founder Server Agirman and Novin Development CEO Iman Novin, moderated by Goodwin’s Andrew Harper.
-Dec 3
-GTM AI Roundtable: Year in Review and What’s Next
-Thu, Dec 3 · 4:30 PM PST
-Venture Dock
-Zime AI CEO Sanchit Garg and Chief Growth Officer Shekhar Gupta will host a candid, closed-door roundtable with GTM AI builders and executive sponsors, comparing 2026 adoption lessons and shaping 2027 plans around rep behavior, deal outcomes, and measurable returns. The no-slides, no-pitches discussion will follow the Chatham House Rule and be co-hosted with Venture Dock, a founder-first community and fund.
-Dec 3
-Davies Forum: Feminist Futures and AI
-Thu, Dec 3 · 4:45 PM PST
-Fromm Hall 110 - Maier Conference Room
-Tamara Kneese, Senior Research Scientist at Partnership on AI, will explore how gender and race shape AI, from automation and labor to technology infrastructures and resistance. Presented by the Davies Forum, the lecture will examine how these forces shape AI’s future.
-Dec 3
-Transatlantic InnoForum
-Thu, Dec 3 · 5:00 PM PST
-San Francisco, CA
-The Transatlantic InnoForum will bring together German company delegates, founders, corporate innovators, and investors for a keynote, panel, and networking focused on AI, manufacturing, and Physical AI. The event will spotlight the KI Innotour 2026 delegation and create opportunities to explore German–American partnerships in advanced manufacturing and robotics.
-Dec 3
-P-1 AI Happy Hour
-Thu, Dec 3 · 5:00 PM PST
-San Mateo, CA
-P-1 AI’s upcoming happy hour will bring AI researchers, engineers, and technical builders together for informal conversations over drinks and light snacks, with no talks or set agenda. The every-other-Thursday gathering will feature a changing mix of attendees, with attendance subject to approval.
-Dec 3
-Fireside Night: Ashish Kakran
-Thu, Dec 3 · 5:00 PM PST
-Mulford Hall
-Fireside Night will feature Ashish Kakran, Managing Partner at Seligman Ventures, discussing how he backs technical AI infrastructure founders from Seed to Series B. His portfolio includes Cohere, Harness, Isovalent, Clockwork.io, Smallest AI, and Opaque.
-Dec 3
-Expedition Meetup: Build an AI-Ready Data Foundation with Snowflake
-Thu, Dec 3 · 5:00 PM PST
-SVAI Hub
-The event will explore how Snowflake connects data to build trusted, understandable foundations for better AI experiences.
-Dec 3
-BOTOPIA: Live Finale + Afterparty | Afore x Cognition
-Thu, Dec 3 · 5:00 PM PST
-680 2nd St
-BOTOPIA’s live finale will showcase the top 10 teams building ambitious projects with Devin Bots, with judges selecting three winners. Finalists, judges, and the Cognition and Afore teams will connect during the afterparty.
+Deepgram engineers and researchers will introduce their voice AI work, then guide small teams in building demos with the company’s latest voice APIs, no prior experience required. Attendees will also get a Q&amp;A and direct consideration for Deepgram’s summer 2027 internship process.
 Dec 10
 Built for ChatGPT Hackathon
 Thu, Dec 10 · 9:00 AM PST
 San Francisco, CA
-The Built for ChatGPT Hackathon will bring developers and product teams together to build plugin experiences, with guidance from OpenAI Applied, DX, and Platform leads, design insights, demos, and API credits. Teams will compete for $100,000 in API credits, and finalists will pitch to OpenAI’s team and top VCs.
+The Built for ChatGPT Hackathon will bring developers and product teams together to build plugin experiences, with design guidance and demos from OpenAI’s Applied, DX, and Platform leads. Participants will have access to API credits, compete for $100K in OpenAI API credits, and finalists will pitch to the OpenAI team and leading VCs.
