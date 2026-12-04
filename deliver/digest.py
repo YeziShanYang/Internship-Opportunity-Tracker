@@ -298,6 +298,7 @@ _SCREEN_LABELS = {
     "already-graduated": "degree already required",
     "advanced-standing": "juniors and above",
     "graduate-only": "graduate students only",
+    "graduate-title": "graduate students only",
     "sophomore-title": "sophomores only",
     "engineering-field-title": "non-software engineering role",
     "non-us-location": "outside the US",

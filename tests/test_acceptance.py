@@ -1768,7 +1768,7 @@ class Phase2PageWatchTests(_IsolatedState, unittest.TestCase):
         """2026-10-08: a Built In list page added 41 lines, matched the discovery and
         rolling-firm patterns somewhere in them, and went into the High tier."""
         source = {"program_names": "P", "url": "u"}
-        lines = [f"NVIDIA Launch Intern {i}" for i in range(parse_page.MAX_FLAGGED_ADDED_LINES + 1)]
+        lines = [f"NVIDIA Freshman Intern {i}" for i in range(parse_page.MAX_FLAGGED_ADDED_LINES + 1)]
         big = parse_page.diff_pages("s", [], lines, source)[0]
         self.assertFalse(big.is_discovery_candidate)
         self.assertFalse(big.rolling)

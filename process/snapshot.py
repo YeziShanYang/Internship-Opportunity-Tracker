@@ -19,12 +19,29 @@ from core import clock, models
 
 
 # Spec section 5: a new row whose title looks like an underclassman program is a
-# candidate new program, not just a new posting.
+# candidate new program, not just a new posting. A candidate ranks SS ahead of the tier
+# grid, so the pattern names programmes, not words that occur in them. Until 2026-12-03
+# it matched bare substrings anywhere in the row, links included, and every match in the
+# six digests to that date was wrong: "insight" in "Maxinsights" and in "Customer
+# Insights Intern", "explore" in a link to explore.jobs.netflix.net. The anchors follow
+# `parse_ats.DISCOVERY_TITLE`, which made the same choice for the same reason.
 DISCOVERY_PATTERN = re.compile(
-    r"first.?year|freshman|sophomore|underclass|insight|discovery|invitational"
-    r"|immersion|explore|ignite|launch|winternship|pre.?intern",
+    r"\b(?:first.?year|1st.?year|freshm[ae]n|sophomores?|underclass\w*)\b"
+    r"|\b(?:career|early|spring|summer|winter)\s+insights?\b"
+    r"|\binsights?\s+(?:day|week|program|programme|series|event|session|summit)"
+    r"|\bdiscovery\s+(?:day|week|program|programme|series|fellowship|event)"
+    r"|\bexplore\s+(?:program|programme|intern\w*)|\bmicrosoft\s+explore\b"
+    r"|\b(?:invitational|immersion|ignite|launchpad|winternship|externship)\b|\bpre.?intern",
     re.IGNORECASE,
 )
+# A link is where a firm's name or careers host sits, and neither says who a posting is
+# for.
+_LINK = re.compile(r"\S*https?://\S*")
+
+
+def is_discovery(text: str) -> bool:
+    """Whether a row's own text, links removed, names an underclassman programme."""
+    return bool(DISCOVERY_PATTERN.search(_LINK.sub(" ", text)))
 
 # Spec section 8 rule 4: these review on a rolling basis and close when full, so any
 # change on a row mentioning them is high priority regardless of stated deadline.
@@ -187,7 +204,7 @@ def diff_snapshots(source_id: str, old: Snapshot, new: Snapshot) -> list[models.
                 url=row.url,
                 posting_url=row.posting_url,
                 closed=is_closed(row.value),
-                is_discovery_candidate=bool(DISCOVERY_PATTERN.search(f"{row.key} {row.value}")),
+                is_discovery_candidate=is_discovery(f"{row.key} {row.value}"),
                 rolling=bool(ROLLING_PATTERN.search(f"{row.key} {row.value}")),
             )
         )
@@ -220,7 +237,7 @@ def diff_snapshots(source_id: str, old: Snapshot, new: Snapshot) -> list[models.
                     url=new_by_key[key].url,
                     posting_url=new_by_key[key].posting_url,
                     closed=is_closed(after),
-                    is_discovery_candidate=bool(DISCOVERY_PATTERN.search(f"{key} {after}")),
+                    is_discovery_candidate=is_discovery(f"{new_by_key[key].key} {after}"),
                     rolling=bool(ROLLING_PATTERN.search(f"{key} {after}")),
                 )
             )
