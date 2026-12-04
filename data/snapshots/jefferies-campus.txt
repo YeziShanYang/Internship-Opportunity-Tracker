@@ -44,12 +44,6 @@ https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl
 <timestamp>
 ID:1858
 Title:2027 Investment Banking Analyst - Houston, Energy Group (February Start)
-https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/2040-2028-Investment-Banking-Summer-Analyst-Program-Boston-Industrials-Group/en-GB
-2028 Investment Banking Summer Analyst Program – Boston, Industrials Group
-<timestamp>
-<timestamp>
-ID:2040
-Title:2028 Investment Banking Summer Analyst Program – Boston, Industrials Group
 https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/2045-2028-Investment-Banking-Summer-Analyst-Program-Charlotte-Technology-Media-Telecom-Group/en-GB
 2028 Investment Banking Summer Analyst Program – Charlotte, Technology, Media &amp; Telecom Group
 <timestamp>
@@ -86,18 +80,12 @@ https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl
 <timestamp>
 ID:2041
 Title:2028 Investment Banking Summer Analyst Program – Calgary, Energy Group
-https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/2049-2028-Investment-Banking-Summer-Analyst-Program-Dallas-Secondary-Advisory-Group/en-GB
-2028 Investment Banking Summer Analyst Program – Dallas, Secondary Advisory Group
+https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/2026-2026-Human-Resources-Analyst-New-York-Campus-Recruiting/en-GB
+2026 Human Resources Analyst - New York, Campus Recruiting
 <timestamp>
 <timestamp>
-ID:2049
-Title:2028 Investment Banking Summer Analyst Program – Dallas, Secondary Advisory Group
-https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/2042-2028-Investment-Banking-Summer-Analyst-Program-Toronto/en-GB
-2028 Investment Banking Summer Analyst Program – Toronto
-<timestamp>
-<timestamp>
-ID:2042
-Title:2028 Investment Banking Summer Analyst Program – Toronto
+ID:2026
+Title:2026 Human Resources Analyst - New York, Campus Recruiting
 https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/2053-2027-Information-Technology-Summer-Analyst-Equity-Technology-Hong-Kong/en-GB
 2027 Information Technology Summer Analyst (Equity Technology) - Hong Kong
 <timestamp>

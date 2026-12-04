@@ -122,6 +122,7 @@ Organization
 8Q020A
 9R000C
 9R900C
+A-1 / Computational Intelligence &amp; Modeling
 A-1/Computational Intelligence &amp; Modeling
 A-1/Computational Intelligence &amp; Modeling Group
 A-2/Intelligence &amp; Systems Analysis
@@ -238,6 +239,7 @@ C-PCS/Chemical Diagnostics And Engineering
 C-PCS/Physical Chem &amp; Applied Spectroscopy
 C-PCS/Physical Chem &amp; Applied Spectroscopy Group
 CPE/Construction Project Execution
+CPE-PC / Construction Project Execution - Project Contracts
 CPE-PS/Project Services
 CP-PMO/Construction Projects - Project Management Office
 CWF-WCRR/Waste Characterization, Reduction, and Repackaging
@@ -318,6 +320,7 @@ Health Physics Measurements
 HPC-DO/ High Performance Computing
 HPC-DO/ High Performance Computing Division
 HPC-DO/High Performance Computing
+HPC-ENV/ High Performance Computer Systems
 HPC-ENV/High Performance Computing Environments Group
 HPC-ENV/HPC Environments
 HPC-ENV/HPC Environments Group
@@ -392,6 +395,7 @@ LOG-CONSUP/Construction Superintendents
 LOG-HERG/ LOGISTICS HEAVY EQUIPMENT ROADS &amp; GROUNDS
 LOG-MM/Logistics - Materials Mangement
 LOG-MM/Materials Management
+LOG-MSM/Modernization, Systems, and Subcontract Management
 LOG-PT/Packaging and Transportation
 LOG-PT/Packing and Transportation
 LOG-SUP/Logisitics Superintendent Field Work Execution
@@ -793,6 +797,7 @@ Organization
 8Q020A
 9R000C
 9R900C
+A-1 / Computational Intelligence &amp; Modeling
 A-1/Computational Intelligence &amp; Modeling
 A-1/Computational Intelligence &amp; Modeling Group
 A-2/Intelligence &amp; Systems Analysis
@@ -909,6 +914,7 @@ C-PCS/Chemical Diagnostics And Engineering
 C-PCS/Physical Chem &amp; Applied Spectroscopy
 C-PCS/Physical Chem &amp; Applied Spectroscopy Group
 CPE/Construction Project Execution
+CPE-PC / Construction Project Execution - Project Contracts
 CPE-PS/Project Services
 CP-PMO/Construction Projects - Project Management Office
 CWF-WCRR/Waste Characterization, Reduction, and Repackaging
@@ -989,6 +995,7 @@ Health Physics Measurements
 HPC-DO/ High Performance Computing
 HPC-DO/ High Performance Computing Division
 HPC-DO/High Performance Computing
+HPC-ENV/ High Performance Computer Systems
 HPC-ENV/High Performance Computing Environments Group
 HPC-ENV/HPC Environments
 HPC-ENV/HPC Environments Group
@@ -1063,6 +1070,7 @@ LOG-CONSUP/Construction Superintendents
 LOG-HERG/ LOGISTICS HEAVY EQUIPMENT ROADS &amp; GROUNDS
 LOG-MM/Logistics - Materials Mangement
 LOG-MM/Materials Management
+LOG-MSM/Modernization, Systems, and Subcontract Management
 LOG-PT/Packaging and Transportation
 LOG-PT/Packing and Transportation
 LOG-SUP/Logisitics Superintendent Field Work Execution
@@ -1490,7 +1498,7 @@ Filter Jobs
 Join Our Talent Network
 Talent Network
 ×
-Showing 12 out of 32
+Showing 12 out of 31
 Job Title
 Job Number
 Organization
@@ -1508,7 +1516,7 @@ Professional (non-STEM) - Undergraduate Student Intern IRC146778 MSS-OOI / MSS- 
 Undergrad Student ST 1 IRC146706 PSD-4 / Material Recovery and Recycle Los Alamos, NM
 Plasma Physics Undergraduate Students IRC146637 T-5/ Applied Mathematics And Plasma Physics Los Alamos, NM
 Load more jobs Load more jobs
-Showing 12 out of 32
+Showing 12 out of 31
 Los Alamos National Laboratory
 P.O. Box 1663
 Los Alamos, NM 87545

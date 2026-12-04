@@ -54,6 +54,11 @@ DataHacks
 JAN 16 - 17
 La Jolla, California, US
 In-Person Hardware
+Montreal , Quebec
+McHacks 14
+JAN 16 - 17
+Montreal, Quebec, CA
+In-Person
 Vancouver , British Columbia
 nwHacks
 JAN 16 - 17
@@ -73,6 +78,11 @@ Washington , DC
 Hoya Hacks
 JAN 22 - 24
 Washington, DC, US
+In-Person
+West Lafayette , Indiana
+Boilermake XIV
+JAN 22 - 24
+West Lafayette, Indiana, US
 In-Person
 Waterloo , Ontario
 TechNova
@@ -94,6 +104,11 @@ QHacks
 JAN 29 - 31
 Kingston, Ontario, CA
 In-Person Hardware
+Oshawa , Ontario
+HackHive
+JAN 29 - 31
+Oshawa, Ontario, CA
+In-Person Hardware
 Patiala , Punjab
 Makeathon 9.0
 JAN 30 - 31
@@ -114,21 +129,6 @@ Code for Change
 JAN 30 - 31
 Gainesville, Florida, US
 In-Person Diversity Hardware
-Providence , RI
-Hack@Brown 2027
-FEB 05 - 07
-Providence, RI, US
-In-Person
-Thrissur , Kerala
-BeachHack Season 8
-FEB 05 - 07
-Thrissur, Kerala, IN
-In-Person
-Athens , Georgia
-UGAHacks
-FEB 05 - 07
-Athens , Georgia, US
-In-Person
 24 upcoming and 24 past events shown
 Location data © OpenStreetMap contributors
 Footer

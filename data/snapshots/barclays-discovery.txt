@@ -35,25 +35,25 @@ UK
 Our Stories
 Your jobs
 Jobs for you
-Business Selection Officer
-Singapore (Singapore)
-Senior AI Engineer &#x2013; VP
-Whippany (United States)
-Quantitative Developer
-Prague (Czechia)
-Senior Quantitative Developer - Library Strategy
-Prague (Czechia)
-Customer Service Advisor &#x2013; Personal Banker
-Nottingham (United Kingdom)
-Kafka Streaming Architect &#x2013; VP
-New York (United States)
-Head of Cash &amp; Liquidity PBWM EME
-Geneva (Switzerland)
-Quantitative Developer - Analytics Service
-Prague (Czechia)
-Quantitative Developer - Library Strategy
-Prague (Czechia)
-Data Engineer
+FCS Senior Analyst
+Chennai (India)
+KYC Processing Analyst
+Gurugram (India)
+Team Manager KYC Onboarding
+Gurugram (India)
+Data Risk Management &#x2013; AVP
+Noida (India)
+FCS Senior Analyst
+Noida (India)
+Relationship Director
+Greater Manchester (United Kingdom), Birmingham (United Kingdom)
+Technical Product Owner
+Chennai (India)
+SAP Security &amp; GRC Developer
+Pune (India)
+Software Engineer - AI
+Pune (India)
+Senior Java Developer
 Pune (India)
 Recently viewed jobs
 No jobs viewed yet.
@@ -102,7 +102,7 @@ Sign up for job alerts
 Make sure you see job opportunities when they become available. Just add a few details below to stay up to date with jobs that suit you and your skills.
 Email
 Interested In Search for a category and select one from the list of suggestions. Select a location from the list of options. Finally, click &#x201C;Add&#x201D; to create your job alert. Category
-Location Location Aberdeen, Scotland Belfast, Northern Ireland Bengaluru, Karnataka Birmingham, England Bournemouth, England Bristol, England Calgary, Alberta Cambridge, England Chennai, Tamil Nadu Chicago, Illinois Cramlington, England Douglas, Douglas Frankfurt am Main, Hesse Geneva, Canton of Geneva Glasgow, Scotland Greater Manchester, England Gurugram, Haryana Hamburg, Hamburg Henderson, Nevada Hong Kong, Central and Western District Ipswich, England Istanbul, Istanbul Knutsford, England Leeds, England London, England Luxembourg, Luxembourg Maidstone, England Mexico City, Mexico City Milan, Lombardy Monaco, Municipality of Monaco Mumbai, Maharashtra New Delhi, National Capital Territory of Delhi New York, New York Noida, Uttar Pradesh Northampton, England Norwich, England Nottingham, England Paris, Île-de-France Region Prague, Czechia Pune, Maharashtra Reading, England Saint Helier, St Helier San Francisco, California Seattle, Washington Sheffield, England Singapore, Singapore Southampton, England St Peter Port, St Peter Port Stafford, England Sunderland, England Tel Aviv, Tel Aviv Tokyo, Tokyo Toronto, Ontario Washington, DC Whippany, New Jersey Wilmington, Delaware Zurich, Canton of Zurich
+Location Location Belfast, Northern Ireland Bengaluru, Karnataka Birmingham, England Bournemouth, England Bristol, England Calgary, Alberta Cambridge, England Chennai, Tamil Nadu Chicago, Illinois Coventry, England Cramlington, England Douglas, Douglas Frankfurt am Main, Hesse Geneva, Canton of Geneva Glasgow, Scotland Greater Manchester, England Gurugram, Haryana Hamburg, Hamburg Henderson, Nevada Hong Kong, Central and Western District Ipswich, England Istanbul, Istanbul Knutsford, England Leeds, England London, England Luxembourg, Luxembourg Maidstone, England Mexico City, Mexico City Milan, Lombardy Monaco, Municipality of Monaco Mumbai, Maharashtra New Delhi, National Capital Territory of Delhi New York, New York Noida, Uttar Pradesh Northampton, England Norwich, England Nottingham, England Paris, Île-de-France Region Prague, Czechia Pune, Maharashtra Reading, England Saint Helier, St Helier San Francisco, California Seattle, Washington Sheffield, England Singapore, Singapore Southampton, England Stafford, England Sunderland, England Tokyo, Tokyo Toronto, Ontario Washington, DC Whippany, New Jersey Wilmington, Delaware Zurich, Canton of Zurich
 Add x
 Sign up
 *By submitting your information, you acknowledge that you have read our privacy policy and consent to receive email communication from Barclays.

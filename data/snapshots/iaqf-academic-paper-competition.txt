@@ -69,7 +69,31 @@ Student FAQ
 Log in
 Events /&nbsp; Upcoming
 Switch to Calendar View
-No events available
+IAQF &amp; Thalesians Seminar Series: Options Market Makers - A Seminar by Dmitriy Muravyev
+When
+26 Jan 2027
+&nbsp;
+6:00 PM
+Location
+Fordham University McNally Amphitheater 140 West 62nd Street New York, NY 10023
+Register
+Options Market Makers
+A Seminar by Dmitriy Muravyev
+Tuesday, January 26th 2027
+6:00 PM Seminar Begins
+7:30 PM Reception
+Hybrid Event
+Fordham University
+McNally Amphitheater
+140 West 62nd Street
+New York, NY 10023
+Free Registration!
+For Virtual Attendees: Please select virtual instead of member type upon registration.
+Abstract
+Options market makers (OMMs) intermediate most option trades, yet little is known about how they perform and manage the directional risk of their option inventory. Using unique account-level data for KOSPI 200 index options and futures, we conduct the first study of individual OMMs. They earn high Sharpe ratios, with positive profits on 74% of days. They offset directional exposure primarily by rebalancing option inventory within minutes, rather than by delta hedging in the underlying. The minority of OMMs who consistently delta hedge balance underlying trading costs against residual inventory risk. At the market level, less than 3% of the delta imbalance that OMMs absorb reaches the futures market within an hour, so option order flow generates far less hedging demand in the underlying than a full-hedging assumption implies. Aggregate S&amp;P 500 options data corroborate the main mechanism: OMMs rapidly turnover their positions, with daily trading volume exceeding net position changes by a factor of 32. Our findings support microstructure theories of inventory management and suggest that underlying-based delta hedging is less universal than commonly assumed.
+Bio
+Dmitriy Muravyev is a Professor of Finance at the University of Illinois Urbana-Champaign. His research focuses on market microstructure, options, short selling, and empirical asset pricing, with work published in the Journal of Finance, Journal of Financial Economics, and Review of Financial Studies. His research examines how trading frictions, institutional constraints, and market design affect prices, liquidity, and investment strategies. He founded and co-organizes the Virtual Derivatives and Asset Pricing Workshop, an open online seminar series. In April 2026, he served as a panelist at the SEC Roundtable on Options Market Structure in Washington, DC.
+Show details
 For information about sponsoring one of our events&nbsp; click here &nbsp;or email&nbsp; info@iaqf.org &nbsp;for details.
 Subscribe to our mailing list
 © Copyright 2020 International Association for Quantitative Finance
