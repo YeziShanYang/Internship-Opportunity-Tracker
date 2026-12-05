@@ -2,7 +2,7 @@ Jobs at Lightspeed Venture Partners Companies | Lightspeed Venture Partners
 Menu 01 About 02 Team 03 Companies 04 Founder Experience 05 Stories 06 Launch 07 Research Hub
 Faction Gaming LP Login Events Lighthouse Contact Portfolio Jobs
 Careers
-524 companies. 17,415 jobs.
+524 companies. 17,045 jobs.
 Jobs Companies
 Filter jobs by skills and more
 Roles
@@ -23,28 +23,34 @@ Powered by Consider
 10-100 employees, 1-10 employees
 Internships only
 Clear filters
-18 jobs
+19 jobs
+#LI-DNI Normalyze Technical Account Manager Co-op
+Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
+Similar jobs pay USD 45,000 - 55,000 / year
+Pittsburgh, PA, United States of America Posted <age>
+Security
+10–100 employees
+Software as a Service Attention to Detail Artificial Intelligence Computer Security Global Teams Organization Skills
+Apply
+#LI-DNI Normalyze AI Research Intern
+Hyderabad, India, India Posted <age>
+Security
+10–100 employees
+Language Models Community Management Research Artificial Intelligence System Design Machine Learning Computer Security Agent Systems Global Teams Experimentation
+Apply
+#LI-DNI Normalyze AI GTM Engineer Intern - Marketing Intelligence
+Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
+Similar jobs pay USD 40,000 - 290,000 / year
+Sunnyvale, CA, United States of America Posted <age>
+Security
+10–100 employees
+REST SQL Artificial Intelligence Automation Analytics Computer Security TypeScript Global Teams Marketing Strategy Python
+Apply
 #LI-DNI Normalyze Environmental Sustainability Intern
 Sunnyvale, CA, United States of America Posted <age>
 Security
 10–100 employees
-Artificial Intelligence Research Computer Security Attention to Detail Global Teams Analytical Skills Environmental Science Procurement Supply Chain Management
-Apply
-#LI-DNI Normalyze Software Engineer Intern
-Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
-Similar jobs pay USD 45,000 - 115,000 / year
-Pittsburgh, PA, United States of America Posted <age>
-Security
-10–100 employees
-Python Artificial Intelligence Databases Computer Security Global Teams
-Apply
-#LI-DNI Normalyze Software Engineering Intern, Agentic Security
-Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
-Similar jobs pay USD 45,000 - 115,000 / year
-Sunnyvale, CA, United States of America Posted <age>
-Security
-10–100 employees
-Database Arch/Design Python Artificial Intelligence TypeScript Databases Computer Security Global Teams Quality Assurance Algorithms and Data Structures Java
+Supply Chain Management Environmental Science Research Attention to Detail Artificial Intelligence Computer Security Global Teams Procurement Analytical Skills
 Apply
 #LI-DNI Normalyze HR Shared Services Intern
 Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
@@ -52,7 +58,7 @@ Similar jobs pay USD 40,000 - 55,000 / year
 Pittsburgh, PA, United States of America Posted <age>
 Security
 10–100 employees
-Organization Skills Artificial Intelligence Shared Services Computer Security Attention to Detail Global Teams Human Resources
+Attention to Detail Artificial Intelligence Shared Services Computer Security Global Teams Human Resources Organization Skills
 Apply
 #LI-DNI Composio Fullstack Engineering Internship, Product Team (Fall 2026 &amp; Winter 2027)
 Always confirm salary details from the job posting.
@@ -61,7 +67,7 @@ San Francisco, California, USA Posted 30+ days ago
 Engineering
 AI
 Series A, 10–100 employees
-TypeScript Tailwind Github Salesforce HubSpot Infrastructure SDK Next.js Amazon Web Services React.js
+React.js HubSpot Salesforce SDK Amazon Web Services TypeScript Tailwind Next.js Github Infrastructure
 Apply
 #LI-DNI Skild AI Founding Brand Design Intern
 Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
@@ -70,34 +76,34 @@ San Mateo, CA Posted 30+ days ago
 Marketing
 AI, Research
 Growth, 10–100 employees
-Figma Adobe Creative Suite Artificial Intelligence Motion Graphics Typography Rendering Modeling Brand Design After Effects Workflow Scheduling
+Workflow Scheduling Modeling Compositing Graphic Design Adobe Creative Suite Brand Design Artificial Intelligence Typography After Effects Motion Graphics
 Apply
 #LI-DNI Periodic Labs Research Intern, Thin Films
 Menlo Park, California, United States Posted 30+ days ago
 Science
 AI, Research
 Seed, 10–100 employees
-Artificial Intelligence Research Photonics Semiconductor Devices SEM Process Flow Documentation Good Lab Practice MEMS Characterization Thin Films
+Characterization Good Lab Practice Semiconductor Devices Process Flow Documentation SEM Research Sputtering Optics Artificial Intelligence MEMS
 Apply
 #LI-DNI Smartex.ai Software Development Intern
 Porto, Portugal Posted 30+ days ago
 Industrial Automation
 Growth, 10–100 employees
-Python Natural Language Processing Artificial Intelligence Language Models Onboarding Quality Assurance Version Control Systems Data Integration Analytical Skills Git
+Language Models REST User Experience Artificial Intelligence AngularJS Version Control Systems Machine Learning Software Development Processes Git Quality Assurance
 Apply
 #LI-DNI k-ID Finance Intern (SG)
 Remote Singapore, Singapore, Singapore Posted 30+ days ago
 Finance &amp; Ops
 Entertainment, Video Games
 Series A, 10–100 employees
-Financial Reporting Process Improvement Python Artificial Intelligence Automation Audit Power BI Data Driven Attention to Detail Finance
+Power BI Data Driven Process Improvement Privacy Artificial Intelligence Attention to Detail Automation Data Visualization Analytics Finance
 Apply
 #LI-DNI Cylake Security Research Intern (2027 Masters/PhD)
 Sunnyvale, California, United States Posted 30+ days ago
 Engineering
 AI, Computer &amp; Network Security
 Seed, 10–100 employees
-Research Threat Hunting Early-Stage Network Security Security Research
+Research Network Security Threat Hunting Security Research Early-Stage
 Apply
 #LI-DNI Airbound Mechanical Engineer - Internship
 Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
@@ -106,34 +112,28 @@ Hoskote, Bangalore, Karnataka , India Posted 30+ days ago
 Research &amp; Development
 Logistics and Supply Chain
 Seed, 10–100 employees
-Goods Tolerance Analysis Hardware Engineering System Design Concept Design Budgeting Robotics Assembly Aerospace Drones
+Goods Sketch App System Design Budgeting Tolerance Analysis Robotics Aerospace Concept Design Assembly Prototyping
 Apply
 #LI-DNI Composio Forward Deployed Engineering Internship (Fall 2026 &amp; Winter 2027)
 San Francisco, California, USA Posted 30+ days ago
 Engineering
 AI
 Series A, 10–100 employees
-Github Salesforce HubSpot Infrastructure Amazon Web Services
+HubSpot Salesforce Amazon Web Services Github Infrastructure
 Apply
 #LI-DNI k-ID Engineering Internship Program
 Remote Singapore, Singapore, Singapore Posted 30+ days ago
 Engineering
 Entertainment, Video Games
 Series A, 10–100 employees
-TypeScript Databases React.js Analytical Skills Web Technologies Privacy
+React.js Privacy Databases Web Technologies TypeScript Analytical Skills
 Apply
 #LI-DNI Airbound Compliance &amp; Legal Intern
 Hoskote, Bangalore, Karnataka , India Posted 30+ days ago
 Compliance &amp; Legal
 Logistics and Supply Chain
 Seed, 10–100 employees
-Goods Commercial Agreements Attention to Detail Corporate Governance Aerospace Drones Compliance Investor Relations Regulatory Compliance Corporate Law
-Apply
-#LI-DNI NextBillion.ai Technical Content Writing Intern/Freelancer (Remote)
-Remote Indianapolis, United States of America Posted 30+ days ago
-AI
-Growth, 10–100 employees
-Research SEO GIS Online Research Content Development Written Communication Skills Content Management English
+Investor Relations Goods Attention to Detail Commercial Agreements Regulatory Compliance Aerospace Drones Compliance Corporate Governance Corporate Law
 Apply
 Show more jobs Back to top
 Share these results

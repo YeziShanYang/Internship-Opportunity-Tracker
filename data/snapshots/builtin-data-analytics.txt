@@ -93,20 +93,9 @@ Analyze machine-learning settings in the RELEX demand planning module, with emph
 Top Skills:
 Data Analytics Machine Learning Excel MS Office Microsoft Powerpoint Programming Relex
 New
-Cut your apply time in half.
-Use our AI Assistant to automatically fill your job applications.
+Track Smarter, Apply Better.
+Ditch the spreadsheets. Organize your job search with our free Application Tracker.
 Use For Free
-Spectrum
-2027 Summer Intern: Associate Billing Solutions Analyst (Customer Operations)
-<age> Saved
-In-Office
-St Louis, MO, USA
-Internship
-Internship
-eCommerce &#x2022; Information Technology &#x2022; Internet of Things &#x2022; Mobile &#x2022; On-Demand &#x2022; Retail &#x2022; Software
-Paid, full-time summer intern supporting billing solutions projects in the telecommunications industry. Responsibilities may include developing agentic AI offer generation, designing and analyzing operational information, communicating findings, and troubleshooting system and data issues in production. The role also includes professional development, networking, mentorship, and cross-functional internship activities.
-Top Skills:
-Agentic Ai Microsoft Access Excel Microsoft Powerpoint Microsoft Word
 TransUnion
 Data Analysis Internship - Summer 2027
 <age> Saved
@@ -155,6 +144,19 @@ Fintech &#x2022; Information Technology &#x2022; Machine Learning &#x2022; Softw
 Analytics interns develop and test lending and verification models, conduct statistical and financial analyses, recommend risk, marketing, and operational strategies, create KPIs with senior management, and present findings to executives. The internship involves collaboration across Analytics teams and requires advanced Python programming, SQL, statistical and machine learning knowledge, and the ability to communicate technical concepts clearly.
 Top Skills:
 Machine Learning Python Relational Databases SQL
+Citadel Securities
+Quantitative Researcher - PhD Intern (US)
+<age> Saved
+In-Office
+2 Locations
+4K-6K Hourly
+Internship
+4K-6K Hourly
+Internship
+Information Technology &#x2022; Software &#x2022; Financial Services &#x2022; Quantitative Trading
+As a PhD intern, you will develop and test trading strategies, perform statistical analysis, and collaborate with senior researchers.
+Top Skills:
+C&#x2B;&#x2B; Python R
 1
 2
 3

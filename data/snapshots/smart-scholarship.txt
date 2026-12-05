@@ -23,15 +23,7 @@ Log in
 Subscribe
 Department of War (DoW)
 Scholarship-for-Service Program
-Application Closes in:
-Days
-<n>
-Hours
-<n>
-Minutes
-<n>
-Seconds
-<n>
+The application will reopen on: August 01, 2027
 Home
 About
 Opportunities
@@ -54,7 +46,6 @@ Scholarship. Stipend. Internship. Career.
 Build Your Future With SMART
 Science, Mathematics, and Research for Transformation (SMART)
 is a DoW Scholarship Program for STEM Students
-APPLY NOW
 SCHOLARSHIP OPPORTUNITIES
 ABOUT SMART
 Explore the SMART Program and Eligibility

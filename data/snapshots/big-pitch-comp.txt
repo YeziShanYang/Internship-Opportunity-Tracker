@@ -12,6 +12,7 @@ Partners
 Team
 Board of Directors
 Executive Team
+Junior Analysts
 Pitches
 Donate
 Login
@@ -33,6 +34,7 @@ Partners
 Team
 Board of Directors
 Executive Team
+Junior Analysts
 Pitches
 Donate
 Login
@@ -58,6 +60,7 @@ Team
 Back
 Board of Directors
 Executive Team
+Junior Analysts
 Pitches
 Donate
 Folder:
