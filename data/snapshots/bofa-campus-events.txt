@@ -15,17 +15,3 @@ Program (Event):Firmwide
 Event description:バンク・オブ・アメリカでは、弊社の業務内容や企業文化、そして実際に働く社員について、学生のみなさんにより深く知っていただくために、当社内にてイベントの開催を予定しております。 詳細が決まり次第メールでお知らせいたしますので、こちらにご登録をお願いいたします。
 Event address / venue details:.
 Event Timezone:Asia/Tokyo
-https://bankcampuscareers.tal.net/vx/mobile-0/brand-4/candidate/so/pm/1/pl/2/opp/15242-Bank-of-America-Early-Insights-Event/en-GB
-Bank of America | Early Insights Event
-<timestamp>
-<timestamp>
-~~DATADICT_OPTGROUP_POSTING_LIST_OPP_ID~~:15242
-Title:Bank of America | Early Insights Event
-Event Date:15 Dec 2026 02:30 PM HKT
-Region:Asia Pacific
-Country:Hong Kong
-Line of Business:FIRMWIDE
-Program (Event):Firmwide
-Event description:Bank of America Early Insights Event Are you a second-year university student interested in exploring career opportunities in the financial services industry? Join Bank of America Early Insights Event for an exclusive campus networking event designed to h
-Event address / venue details:Hong Kong CKC Office. Shortlisted candidates will receive a confirmation email from us.
-Event Timezone:Asia/Hong_Kong
