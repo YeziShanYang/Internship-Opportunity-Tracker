@@ -89,6 +89,16 @@ Who we&rsquo;re looking for : First-year students or sophomores pursuing a quant
 For more info:&nbsp; Analyst Early Experiences - AnalystEE@capitalone.com &nbsp;
 Check out the Students &amp; Grads event page to find info sessions on the programs and connect with the recruiting teams.
 ALL JOBS
+R249927
+Senior Business Analyst - Insights &amp; Analytics (TPRM)
+R1006944
+Cloud Engineer (Multi-Cloud Architecture Patterns) - CORE Technologies
+R1006954
+Distinguished Engineer - AI
+R1006397
+Full-stack Engineer 4 - CORE Technology (Python, DynamoDB)
+R999710
+Senior Business Analyst - Consumer Credit Risk Management, Forecasting &amp; Reporting
 R248338
 Sr. Business Analyst - US Card
 R248340
@@ -99,16 +109,6 @@ R246314
 Senior Principal Payment Tech Development Manager
 R245641
 Senior Sales Development Representative (SDR) - Plano, TX
-R1007038
-Principal Data Analyst
-R1007030
-Sr. Manager, Full-stack Engineer (PL)
-R1006986
-Sr. Manager, Financial Analysis
-R1006609
-Director, Full- Stack Engineering (Security)
-R1005517
-Sr Manager, Strategic Card Partnerships Marketing and Business Development
 View all of our available opportunities
 Related Content
 Explore Capital One Internships
