@@ -21,69 +21,49 @@ Built for ChatGPT Hackathon
 Thu, Dec 10 · 9:00 AM PST
 San Francisco, CA
 The Built for ChatGPT Hackathon will bring developers and product teams together to build plugin experiences, with guidance from OpenAI’s Applied, DX, and Platform leads, design insights, demos, and API credits. Prizes will include $1 million in OpenAI API credits, and finalists will pitch their projects to the OpenAI team and top VCs.
-Dec 5
-Hackallax: Presented by Parallax &amp; Anthropic
-Sat, Dec 5 · 9:00 AM PST LIVE
+Dec 10
+Surreal Dinner Series: Observability, Safety &amp; Mechanistic Interpretability with Goodfire&#x27;s CEO
+Thu, Dec 10 · 5:15 PM PST
 San Francisco, CA
-Parallax and Anthropic will host a hands-on hardware weekend where teams use industrial fabrication tools to build an air-powered motor or create a freestyle machine, with live testing and awards. The program will also feature a fireside chat and demonstrations, with support from Founders Fund, Lux Capital, Diffusion, and Eclipse.
-Dec 5
-Threat Intelligence &amp; Threat Modelling Hackathon - SL5 San Francisco Hub
-Sat, Dec 5 · 10:00 AM PST LIVE
+Surreal will bring gallery dinners together with conversations on AI interpretability, exploring why increasingly capable models make it more important to understand what happens inside them.
+Dec 10
+AWS Partner Showcase Extended
+Thu, Dec 10 · 4:30 PM PST
 San Francisco, CA
-Apart Research and Security Level 5 will host a weekend research sprint focused on using AI to scale threat intelligence and model nation-state risks to frontier AI data centres. Security Level 5 is a nonprofit developing security standards for frontier AI, and participants of all experience levels will build and test defensive approaches alongside a global sprint.
-Dec 5
-MomenTUM Hackathon
-Sat, Dec 5 · 10:00 AM PST LIVE
-144 Townsend St
-TUM.ai’s MomenTUM Hackathon will bring together 130+ builders and AI researchers from TUM, Stanford, and Berkeley to tackle challenges from Cognition, Modal, and others, with $15K+ in prizes. Startup founders, experienced angel investors, and leaders from top startups and VCs will mentor participants and judge their pitches.
-Dec 6
-Above the Fog Salon No. 02 · AI Builders
-Sun, Dec 6 · 10:30 AM PST
+Experts from AWS, Anthropic, Grafana, Supabase, and Miggo will showcase how to build production-ready agentic AI systems, covering the journey from code through deployment.
+Dec 11
+Durable Agents Hack Day: Agents That Won’t Quit
+Fri, Dec 11 · 9:30 AM PST
+AWS Builder Loft
+HackerSquad and Diamond Sponsor Diagrid will host a hack day focused on building resilient agents that can resume after crashes, tool timeouts, or delayed human approvals.
+Dec 12
+Anthropic x Microsoft x Durable Intelligence: Swarm Engineering Hackathon
+Sat, Dec 12 · 9:30 AM PST
 San Francisco, CA
-A curated 45–60-minute coffee salon will bring five AI founders, engineers, researchers, GTM leaders, and investors together for focused conversation without pitches or small talk. It will be hosted by James Huang, an AI engineer with seed-to-Series A experience at two AI startups and a background at FAANG.
-Dec 6
-Accelerando Book Reading Sunday!
-Sun, Dec 6 · 12:00 PM PST
-The Commons
-This upcoming reading and discussion will explore Charles Stross’s 2005 sci-fi novel *Accelerando* and its striking visions of AI, autonomous companies, nonhuman rights, and the singularity. Attendees will have time for quiet reading before discussing the book’s relevance to today’s rapidly changing world.
+Engineers, researchers, and technical founders will build autonomous agent swarms for a live space-enterprise simulation, competing to launch, return safely, and sustain an industry. The hackathon will feature talks from Anthropic, Microsoft, and Durable Intelligence, plus finalist demos judged by experts from all three organizations.
+Dec 14
+Agents in 2027 and Beyond
+Mon, Dec 14 · 9:30 AM PST
+San Francisco, CA
+Judge Demo Day will explore whether AI agents will remain viable tools in 2027 and beyond, featuring startup presentations and a showcase in partnership with Gravitational Ventures and AWS. Vijil AI’s Ray Paik will also present.
+Dec 7
+Beyond the Prompt: Building the Next Wave of Creative Tools
+Mon, Dec 7 · 5:30 PM PST
+San Francisco, CA
+Women in AI will explore emerging creator-economy tools, from AI-powered video and voice generation to autonomous creative workflows and creator-driven commerce.
 Dec 6
 IEEE Humanoids 2026
-Sun, Dec 6 · 12:00 PM PST
+Sun, Dec 6 · 12:00 PM PST LIVE
 Santa Clara Convention Center
 From December 6–9, IEEE Humanoids 2026 will bring leading robotics researchers, engineers, and industry innovators together for talks, demos, workshops, debates, and competitions, including the NIST Humanoid Benchmark Challenge. Keynotes will feature leaders such as RJ Scaringe, CEO of Mind Robotics and Rivian, Disney Robotics Research Director Moritz Bächer, and Zhejiang University professor Rong Xiong.
-Dec 6
-Builders in Valley｜Product Demo #2
-Sun, Dec 6 · 1:00 PM PST
-Mountain View, CA
-AI builders will give five-minute demos of projects at every stage, followed by Q&amp;A and small-group discussions to share lessons, challenges, and fresh user feedback. The free, Chinese-language event will be limited to 20 attendees, with registration subject to review.
-Dec 6
-Free Filipino-Alaskan Film + Meet Filipino Builders &amp; Founders
-Sun, Dec 6 · 1:00 PM PST
-555 Chestnut St
-Kwentuhan Sunday will feature the award-winning documentary *Bridging Our Stories*, followed by a Q&amp;A with director Rafael Bitanga and a showcase of Tayo, an AI life-coaching tool from founder John Carandang. Attendees will also hear from Filipino creators, builders, and founders and connect over merienda.
-Dec 6
-Breaking Models AI Security
-Sun, Dec 6 · 2:30 PM PST
-3200 Patrick Henry Dr suite 260
-This AI security meetup will feature live demos of runaway agents, cumulative cost attacks, and model theft, with a circuit-breaker defense and a brief recap of Part 1. The practical session will cover OWASP LLM06 and welcome beginners.
-Dec 6
-Scaling Robotics: What Comes Next
-Sun, Dec 6 · 3:00 PM PST
-San Francisco, CA
-Researchers and founders will examine what it will take for general-purpose robots to work reliably in the real world, from robot learning and failure recovery to next year’s product opportunities and overlooked challenges. Panelists include Poorvi Hebbar, founding researcher at Skild AI, and Yeok Tatt Cheah, CTO of Caldera.
-Dec 6
-Creating out of Awe in an Age of AI
-Sun, Dec 6 · 3:00 PM PST
-San Jose, CA
-This upcoming gathering will explore how AI, biblical perspectives, and human wonder can shape healthier rhythms for work, design, and ministry. Paul Taylor will lead a talk and workshop, followed by stories from Kingdom-focused builders and a shared meal for reflection and conversation.
 Dec 7
 IEEE Robotics Venture &amp; Manufacturing Summit
-Mon, Dec 7 · 9:00 AM PST
+Mon, Dec 7 · 9:00 AM PST LIVE
 Santa Clara Convention Center
 The Robotics Venture and Manufacturing Summits will bring robotics founders, investors, manufacturing experts, and ecosystem builders together for focused roundtables. The program will cover scaling from prototype to production in the morning and fundraising from pre-seed through Series B and beyond in the afternoon; attendance will be curated and requires an application and paid conference workshop registration.
 Dec 7
 a16z Speedrun x TUM.ai
-Mon, Dec 7 · 12:00 PM PST
+Mon, Dec 7 · 12:00 PM PST LIVE
 1005 Sansome St
 TUM.ai delegates and MomenTUM Hackathon organizers will meet with Troy Kirwin of a16z Speedrun for an office visit and a chance to connect with a startup accelerator professional.
 Dec 7
@@ -97,15 +77,20 @@ Mon, Dec 7 · 5:30 PM PST
 AWS Builder Loft
 Women in AI will host a panel on how AI-powered creative tools, autonomous workflows, and creator commerce will shape the creator economy. Panelist Maggie Sin, Fidelity Investments director, AI startup co-founder whose product grew to 700,000+ users organically, and former Adobe Creative Cloud, Express, and Firefly professional, will share insights alongside additional speakers, followed by Q&amp;A and networking.
 Dec 7
-Unlaunched: Live Demos &amp; Drinks
+AI Healthtech Night: Safety &amp; Governance
 Mon, Dec 7 · 6:00 PM PST
-586 Stevenson St
-An informal evening will feature short, live demos of emerging AI and developer tools, sync engines, unusual databases, homebrew hardware, and works in progress. Builders will share early projects without slides, followed by drinks and conversation.
+San Francisco, CA
+Workato will bring together engineers, founders, and policymakers building AI for healthcare to discuss FHIR integrations, HIPAA compliance, clinical model deployment, and safety and governance. The program will feature talks, demos, a panel, and networking, with attendees sharing hands-on experience in healthcare AI and infrastructure.
 Dec 7
 The Future Of Compilers And Programming Languages Session 3
 Mon, Dec 7 · 6:00 PM PST
 San Francisco, CA
 Session 3 of the Riemann Hypothesis Edition will explore how LLMs are reshaping software engineering, from code and compilers to emerging chip architectures such as photonics, 3D stacking, and quantum technologies. The working group will examine how these shifts can spur innovation, technological progress, and healthy competition.
+Dec 7
+Unlaunched: Live Demos &amp; Drinks
+Mon, Dec 7 · 6:00 PM PST
+586 Stevenson St
+An informal evening will feature short, live demos of emerging AI and developer tools, sync engines, unusual databases, homebrew hardware, and works in progress. Builders will share early projects without slides, followed by drinks and conversation.
 Dec 7
 Degrees of Freedom: Embodied AI Builders Night
 Mon, Dec 7 · 6:00 PM PST
@@ -116,6 +101,46 @@ Building with Jev: Applied AI at EliseAI &amp; TypeSafe AI
 Mon, Dec 7 · 6:00 PM PST
 San Francisco, CA
 EliseAI’s applied research team and TypeSafe AI will examine Jev’s experimental image mode for reading appliance serial plates, comparing it with larger models and discussing accuracy, speed, cost, and model-specific thresholds. The technical panel features EliseAI’s Staff Product Manager Shruti Goli and Head of Applied Research Mario Martone, alongside TypeSafe AI CTO and Co-founder Erik Gafni, followed by Q&amp;A and networking.
+Dec 7
+Builder Socratic Seminar: Open Source, Local, and Private AI
+Mon, Dec 7 · 6:00 PM PST
+San Francisco, CA
+Builder’s monthly gathering will bring developers, designers, product managers, founders, and AI-curious builders together for a Socratic discussion of emerging AI tools, open source, privacy, and decentralization. Attendees will share perspectives, with possible demos and guest presentations showcasing what they’re building.
+Dec 7
+A Priority Queue Became the Backbone of Meta&#x27;s AI Infrastructure, Mon, Dec 7, 2026, 7:00 PM
+Mon, Dec 7 · 7:00 PM PST
+Valley Research Park
+The upcoming hybrid event will be available in person and via Zoom and YouTube, with remote attendees able to submit questions through Zoom Q&amp;A.
+Dec 7
+Consciousness, Other Minds, Machine Minds: San Francisco Philosophy Club x CIMC
+Mon, Dec 7 · 7:00 PM PST
+Gray Area / Grand Theater
+SFPC will launch in collaboration with the California Institute of Machine Consciousness and Grey Area, featuring three half-hour discussion sessions with rotating groups and no experience required. The event will bring together a wide range of perspectives, with time for conversations to continue afterward.
+Dec 8
+Monetize 16
+Tue, Dec 8 · 8:00 AM PST
+Mission Bay Conference Center
+Monetize 16 will bring CFOs, CIOs, finance leaders, investors, and product executives together to examine how AI will reshape finance systems, costs, controls, and pricing. CEOs of established financial software companies, AI-native founders, and customers running their products in production will share practical perspectives on the decisions ahead.
+Dec 8
+Immerse Global Summit - Healthcare Edition AI Track and XR Track
+Tue, Dec 8 · 9:00 AM PST
+360 Spear St
+The Immerse Global Summit Healthcare Edition will connect clinicians, health system leaders, and XR/AI solution providers around deployment-ready case studies, measurable ROI, and real-world care delivery. Produced by the VR/AR Association and Applied AI Association, whose global community includes 80,000+ professionals, the two-day program will feature clinical XR and applied AI tracks.
+Dec 8
+Women Pushing Innovation: Demo Table Request
+Tue, Dec 8 · 10:00 AM PST
+Snowflake
+SUCCESS LOOKS LIKE HER will spotlight 100 nominated women founders, investors, executives, and community leaders shaping innovation, with keynotes from Emmeline Ventures’ Naseem Sayani and Cheryl Edison, a moderated panel, filmed stories, and networking. Hosted by Funding Breakthrough Lab, a no-equity nonprofit pre-accelerator with a community of 25,000+ subscribers, the summit will also feature founder demo tables and prizes.
+Dec 8
+Success Looks Like Her: Women Pushing Innovation Summit
+Tue, Dec 8 · 10:00 AM PST
+135 Constitution Dr
+SUCCESS LOOKS LIKE HER will bring together 100 nominated women founders, investors, executives, and community leaders to share stories, build connections, and spotlight women shaping innovation. The program will feature keynotes from Emmeline Ventures’ Naseem Sayani and Cheryl Edison, a panel moderated by Holly Uber, founder showcases, and filmed interviews; the summit is hosted by Breakthrough Lab, a 501(c)(3) nonprofit pre-accelerator.
+Dec 8
+Building the Agentic Economy: The Black Friday Test for AI Shopping - by FCIB (fka SVB) &amp; Fintechnize
+Tue, Dec 8 · 11:00 AM PST
+San Francisco, CA
+Fintechnize and First Citizens Innovation Banking will examine how AI agents are reshaping commerce and payments, using Black Friday and Cyber Monday as a real-world test before looking at startup opportunities and the Q4 2026 fintech outlook. Speakers will include Tether Capital Partner and Verda Ventures General Partner Alex Witt, and Merit Systems growth leader and AI Assistant Commerce Report author David Pawlan.
 Dec 10
 Built for ChatGPT Hackathon
 Thu, Dec 10 · 9:00 AM PST

@@ -42,17 +42,6 @@ Internship
 Internship
 Artificial Intelligence &#x2022; Fintech &#x2022; Insurance &#x2022; Marketing Tech &#x2022; Software &#x2022; Analytics
 Supports surety underwriters through financial analysis, risk assessment, relationship management, and strategic business decision-making. The 11-week internship includes hands-on underwriting experience, formal training, mentorship, job shadowing, professional development, and exposure to the AFSB curriculum. Interns help evaluate financial strength and business risk while learning how surety bonds support commercial and infrastructure projects.
-Rocket
-Pricing Desk Intern - Summer 2027
-<age> Saved
-In-Office
-Detroit, MI, USA
-Internship
-Internship
-Fintech &#x2022; Real Estate &#x2022; Sales &#x2022; Financial Services
-Participate in meetings, trainings, and team events while supporting the pricing desk through reporting, metric analysis, information summaries, presentation materials, meeting notes, and recaps. The intern will contribute creative ideas, communicate effectively, and help improve business performance using Microsoft Office tools.
-Top Skills:
-Excel MS Office PowerPoint Word
 Coinbase
 Tax Information Reporting Intern
 <age> Saved
@@ -92,10 +81,6 @@ Financial Services
 Supports Corporate Tax professionals with financial analysis, tax return preparation, state apportionment, controlled foreign corporation earnings analysis, and tax reporting. The intern will organize financial data, use Alteryx and Tableau for automation and visualization, collaborate across teams, and assist with special projects. This fixed-term program runs for up to one year, part time during classes and full time during breaks, with an office assignment in Jersey City, Columbus, or Chicago.
 Top Skills:
 Alteryx Excel Microsoft Powerpoint Microsoft Word Tableau
-New
-Cut your apply time in half.
-Use our AI Assistant to automatically fill your job applications.
-Use For Free
 Wipfli
 Audit Internship- Summer 2028
 <age> Saved
@@ -107,6 +92,10 @@ Cloud &#x2022; Fintech &#x2022; Software &#x2022; Business Intelligence &#x2022;
 Audit interns perform audit, review, and compliance testing; prepare financial statements, footnotes, and reports; communicate with engagement leaders and clients; analyze data; identify process improvements; and develop proficiency in GAAP and audit software while supporting client engagements.
 Top Skills:
 Gaap
+New
+Track Smarter, Apply Better.
+Ditch the spreadsheets. Organize your job search with our free Application Tracker.
+Use For Free
 Atlassian
 Financial Data Analyst Intern, 2027 Summer U.S.
 <age> Saved
@@ -149,6 +138,19 @@ Internship
 Internship
 Fintech &#x2022; Financial Services
 Ten-week investment banking summer internship supporting live transactions and client engagements. Responsibilities include financial modeling, company and industry research, valuation, client presentations, due diligence, credit analysis, and advisory execution. Interns work with senior bankers, participate in client interactions, complete analytical training, and network across business lines. The program targets undergraduates graduating in December 2028 or May/June 2029.
+Revantage, a Blackstone Portfolio Company
+Insurance &amp; Alternative Solutions Intern, Summer 2027
+<age> Saved
+Hybrid
+Dallas, TX, USA
+25-25 Hourly
+Internship
+25-25 Hourly
+Internship
+Insurance &#x2022; Professional Services &#x2022; Real Estate &#x2022; Financial Services
+Summer 2027 intern supporting insurance and risk management for Blackstone real estate portfolio companies and joint ventures. Responsibilities include insurance due diligence for transactions, policy and documentation review, coverage queries, risk exposure tracking in an RMIS, reporting, stakeholder education, and governance compliance. The role is based in Dallas with at least three office days weekly and requires current junior undergraduate enrollment.
+Top Skills:
+Excel Microsoft Word Risk Management Information System (Rmis)
 1
 2
 3

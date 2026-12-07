@@ -31,6 +31,17 @@ Save Job Alert
 Save Alert
 Maximum of 25 job preferences reached.
 Top Internship Software Engineer Jobs
+Magna International
+Intern - Engineering Software
+<age> Saved
+Hybrid
+Southfield, MI, USA
+Internship
+Internship
+Automotive &#x2022; Hardware &#x2022; Robotics &#x2022; Software &#x2022; Transportation &#x2022; Manufacturing
+Develop ADAS feature and algorithm building blocks, integrate Simulink models into MATLAB and CarMaker test environments, create test cases, debug and document issues, and perform systems testing on benches and in vehicles. The intern will collaborate with engineering teams to improve manufacturing systems and validate product performance against customer requirements.
+Top Skills:
+Adas Carmaker Matlab Microsoft Office Suite Simulink
 Micron Technology
 Intern - IT Software Engineer
 <age> Saved
@@ -81,6 +92,10 @@ Other &#x2022; Utilities
 Paid 11-week software engineering internship supporting T-Mobile’s Digital Fraud Protection Service. Interns will contribute to fraud-related projects, AI automation, cybersecurity initiatives, vulnerability remediation, testing, operational improvements, and new platform development. Responsibilities span the software lifecycle, including analysis, development, API and microservices testing, deployment, and collaboration with business stakeholders. Mentorship, training, hands-on projects, and relocation assistance are provided for eligible participants.
 Top Skills:
 Ai Automation APIs AWS Docker Grafana Java JavaScript Kafka Kubernetes Microservices Python RabbitMQ Sonarqube Splunk SQL
+New
+Track Smarter, Apply Better.
+Ditch the spreadsheets. Organize your job search with our free Application Tracker.
+Use For Free
 Shield
 2027 Summer Intern - Hardware Test, Software Engineering #6342
 <age> Saved
@@ -94,10 +109,6 @@ Aerospace &#x2022; Artificial Intelligence &#x2022; Machine Learning &#x2022; Ro
 Develop perception software, data-processing tools, tests, and simulation features for autonomous systems. Analyze sensor data, evaluate computer vision and AI/ML models, build testing and visualization tools, investigate quality issues, document results, and collaborate with perception, autonomy, simulation, and test engineers.
 Top Skills:
 Ai/Ml Ardusim Bullet C&#x2B;&#x2B; Computer Vision Gazebo Isaac Sim Jsbsim Physx Python Sensor Fusion Simulation Software Vision-Language Models Vision-Language-Action Systems
-New
-Cut your apply time in half.
-Use our AI Assistant to automatically fill your job applications.
-Use For Free
 Light &amp; Wonder
 Intern Software Engineering
 <age> Saved
@@ -148,19 +159,6 @@ Fintech &#x2022; HR Tech
 Participate in a 12-week software engineering internship embedded within a Gusto engineering team. Design, write, test, and ship maintainable code; collaborate with Product, Design, and engineering partners; contribute to technical specifications, architecture discussions, code reviews, and testing; use AI tools responsibly to accelerate development; and learn software development and testing best practices.
 Top Skills:
 Go GraphQL Java JavaScript Kotlin Python Ruby on Rails React Ruby Swift Typescript
-Domino Data Lab
-Forward Deployed Engineer, Intern - Campus Recruiting 2027
-<age> Saved
-Remote or Hybrid
-New York, NY, USA
-50-55 Annually
-Internship
-50-55 Annually
-Internship
-Artificial Intelligence &#x2022; Machine Learning
-Ten-week Forward Deployed Engineer internship combining software engineering, applied AI development, solution design, and customer-facing collaboration. Interns will write code, build AI systems, support high-stakes customer environments, and gain experience with the Domino platform across regulated industries. Responsibilities involve applying technologies such as RAG pipelines, agentic workflows, model evaluation, containers, and cloud platforms while working closely with customers and internal teams.
-Top Skills:
-Agentic Workflows AWS Azure C C&#x2B;&#x2B; Docker GCP Java Kubernetes Large Language Models Python R Retrieval-Augmented Generation (Rag)
 1
 2
 3

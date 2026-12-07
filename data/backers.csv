@@ -1,164 +1,177 @@
 board,company,backers,first_seen,last_seen
-ashby:adaptivesecurity,,a16z,2026-11-13,2026-11-30
+ashby:adaptivesecurity,,a16z,2026-11-13,2026-12-07
 ashby:agentmail,AgentMail (YC S25),General Catalyst,2026-11-30,2026-11-30
-ashby:airbound,,Lightspeed,2026-11-13,2026-11-30
+ashby:airbound,,Lightspeed,2026-11-13,2026-12-07
 ashby:airbyte,Airbyte,8VC; Accel; Thrive Capital,2026-11-13,2026-11-16
-ashby:aleph,Aleph,Khosla Ventures,2026-11-16,2026-11-30
+ashby:aleph,Aleph,Khosla Ventures,2026-11-16,2026-12-07
 ashby:allium,,Kleiner Perkins,2026-11-13,2026-11-30
 ashby:ambrook,Ambrook,Thrive Capital,2026-11-30,2026-11-30
 ashby:arlo,Arlo,8VC,2026-11-13,2026-11-13
-ashby:armadin,Armadin,GV; Menlo Ventures,2026-11-13,2026-11-30
-ashby:astro-mechanica,,a16z,2026-11-13,2026-11-30
-ashby:atalanta,,Felicis,2026-11-13,2026-11-30
-ashby:axiommath,Axiom Math,Madrona; Menlo Ventures,2026-11-13,2026-11-30
+ashby:armadin,Armadin,GV; Menlo Ventures,2026-11-13,2026-12-07
+ashby:astro-mechanica,,a16z,2026-11-13,2026-12-07
+ashby:atalanta,,Felicis,2026-11-13,2026-12-07
+ashby:automat,Automat,Khosla Ventures,2026-12-07,2026-12-07
+ashby:axiommath,Axiom Math,Madrona; Menlo Ventures,2026-11-13,2026-12-07
 ashby:basiccapital,Basic Capital,Lux Capital,2026-11-13,2026-11-13
 ashby:basis-ai,Basis,Accel; Khosla Ventures,2026-11-23,2026-11-30
-ashby:bedrock-robotics,Bedrock Robotics,8VC,2026-11-13,2026-11-30
+ashby:bedrock-robotics,Bedrock Robotics,8VC,2026-11-13,2026-12-07
 ashby:black-forest-labs,Black Forest Labs,General Catalyst,2026-11-16,2026-11-16
-ashby:bobyard,Bobyard,8VC,2026-11-13,2026-11-30
+ashby:bobyard,Bobyard,8VC,2026-11-13,2026-12-07
 ashby:brellium,Brellium,Menlo Ventures,2026-11-30,2026-11-30
 ashby:campfire,Campfire,Accel,2026-11-13,2026-11-23
 ashby:campus,Campus,8VC,2026-11-16,2026-11-16
 ashby:cartesia,Cartesia,General Catalyst,2026-11-13,2026-11-13
-ashby:chartahealth,Charta Health,Madrona,2026-11-13,2026-11-30
+ashby:chartahealth,Charta Health,Madrona,2026-11-13,2026-12-07
 ashby:clair,Clair,Thrive Capital,2026-11-16,2026-11-16
-ashby:cobot,Cobot,Khosla Ventures,2026-11-13,2026-11-30
-ashby:code-metal,Code Metal,Accel,2026-11-23,2026-11-30
+ashby:cobot,Cobot,Khosla Ventures,2026-11-13,2026-12-07
+ashby:code-metal,Code Metal,Accel,2026-11-23,2026-12-07
 ashby:cointracker,CoinTracker,Accel,2026-11-13,2026-11-30
-ashby:composio,,Lightspeed,2026-11-13,2026-11-30
-ashby:concurrence,Concurrence,Madrona,2026-11-16,2026-11-30
+ashby:composio,,Lightspeed,2026-11-13,2026-12-07
+ashby:concurrence,Concurrence,Madrona,2026-11-16,2026-12-07
 ashby:conductorai,,a16z,2026-11-13,2026-11-16
 ashby:coram-ai,Coram AI,8VC,2026-11-23,2026-11-23
-ashby:cowboyspace,,a16z,2026-11-13,2026-11-23
+ashby:cowboyspace,,a16z,2026-11-13,2026-12-07
 ashby:crogl,Crogl,Menlo Ventures,2026-11-13,2026-11-30
 ashby:cuspai,,Lightspeed,2026-11-13,2026-11-16
-ashby:cylake-inc,,Lightspeed,2026-11-13,2026-11-30
+ashby:cylake-inc,,Lightspeed,2026-11-13,2026-12-07
 ashby:daydream,DayDream,8VC,2026-11-30,2026-11-30
 ashby:deepjudge,,Felicis,2026-11-13,2026-11-16
-ashby:dryft,Dryft,General Catalyst,2026-11-13,2026-11-30
-ashby:dualentry,Dualentry,Khosla Ventures,2026-11-16,2026-11-16
+ashby:distyl,distylai,Khosla Ventures,2026-12-07,2026-12-07
+ashby:dryft,Dryft,General Catalyst,2026-11-13,2026-12-07
+ashby:dualentry,Dualentry,Khosla Ventures,2026-11-16,2026-12-07
+ashby:ellipsis-health,Ellipsis Health,Khosla Ventures,2026-12-07,2026-12-07
 ashby:ello,Ello,Khosla Ventures,2026-11-16,2026-11-30
-ashby:ema,Ema Unlimited,Accel,2026-11-13,2026-11-30
+ashby:ema,Ema Unlimited,Accel,2026-11-13,2026-12-07
 ashby:finni-health,Finni Health,General Catalyst,2026-11-13,2026-11-23
 ashby:flint,Flint,Accel,2026-11-13,2026-11-30
 ashby:formal,Formal,Thrive Capital,2026-11-16,2026-11-16
 ashby:formulary,Formulary Financial,Khosla Ventures,2026-11-13,2026-11-30
-ashby:fsh,,Contrary,2026-11-13,2026-11-30
+ashby:fsh,,Contrary,2026-11-13,2026-12-07
 ashby:gallatin,Gallatin,8VC,2026-11-13,2026-11-23
-ashby:generalintuition-medal,General Intuition,Khosla Ventures,2026-11-13,2026-11-30
+ashby:gamma,Gamma,Accel,2026-12-07,2026-12-07
+ashby:generalintuition-medal,General Intuition,Khosla Ventures,2026-11-13,2026-12-07
 ashby:generalist,Generalist,8VC,2026-11-30,2026-11-30
 ashby:genesis,Genesis,Khosla Ventures,2026-11-16,2026-11-30
-ashby:genesis-molecular-ai,Genesis Therapeutics,Menlo Ventures; a16z,2026-11-13,2026-11-30
+ashby:genesis-molecular-ai,Genesis Therapeutics,Menlo Ventures; a16z,2026-11-13,2026-12-07
 ashby:gray,Gray Swan Ai,Madrona,2026-11-13,2026-11-16
 ashby:hellohera,Hera,Accel,2026-11-13,2026-11-13
 ashby:hellopatient,Hello Patient,8VC,2026-11-13,2026-11-13
-ashby:heron-power,,a16z,2026-11-13,2026-11-30
-ashby:higgsfieldai,Higgsfield AI,Accel; Menlo Ventures,2026-11-30,2026-11-30
-ashby:hookmusic,Hook,Khosla Ventures,2026-11-13,2026-11-30
-ashby:inertia,,Bessemer Venture Partners; GV,2026-11-13,2026-11-30
-ashby:k-id,,Lightspeed,2026-11-13,2026-11-30
-ashby:kaizenlabs,Kaizen Labs,Accel,2026-11-13,2026-11-13
-ashby:kognitos,Kognitos,Khosla Ventures,2026-11-13,2026-11-30
-ashby:langchain,LangChain,Lux Capital,2026-11-13,2026-11-30
+ashby:heron-power,,a16z,2026-11-13,2026-12-07
+ashby:higgsfieldai,Higgsfield AI,Accel; Menlo Ventures,2026-11-30,2026-12-07
+ashby:hookmusic,Hook,Khosla Ventures,2026-11-13,2026-12-07
+ashby:inertia,,Bessemer Venture Partners; GV,2026-11-13,2026-12-07
+ashby:k-id,,Lightspeed,2026-11-13,2026-12-07
+ashby:kaizenlabs,Kaizen Labs,Accel,2026-11-13,2026-12-07
+ashby:kognitos,Kognitos,Khosla Ventures,2026-11-13,2026-12-07
+ashby:langchain,LangChain,Lux Capital,2026-11-13,2026-12-07
 ashby:latchbio,LatchBio,Lux Capital,2026-11-13,2026-11-13
 ashby:leadbank,Lead Bank,Khosla Ventures,2026-11-16,2026-11-23
-ashby:manifest-os,Manifest o.s.,Menlo Ventures,2026-11-16,2026-11-30
-ashby:marianaminerals,Mariana Minerals,Khosla Ventures,2026-11-13,2026-11-30
-ashby:maticrobots,Matician,8VC,2026-11-13,2026-11-30
-ashby:medraai,Medra,Menlo Ventures,2026-11-13,2026-11-30
-ashby:merge,Merge,Accel,2026-11-13,2026-11-13
+ashby:manifest-os,Manifest o.s.,Menlo Ventures,2026-11-16,2026-12-07
+ashby:marianaminerals,Mariana Minerals,Khosla Ventures,2026-11-13,2026-12-07
+ashby:maticrobots,Matician,8VC,2026-11-13,2026-12-07
+ashby:medraai,Medra,Menlo Ventures,2026-11-13,2026-12-07
+ashby:merge,Merge,Accel,2026-11-13,2026-12-07
 ashby:mimica,Mimica Automation,Khosla Ventures,2026-11-16,2026-11-16
 ashby:minerva,Minerva,8VC,2026-11-13,2026-11-13
-ashby:nautilus,Nautilus Biotechnology,Madrona,2026-11-13,2026-11-30
-ashby:nectar,Nectar Social,Menlo Ventures,2026-11-13,2026-11-30
+ashby:nautilus,Nautilus Biotechnology,Madrona,2026-11-13,2026-12-07
+ashby:nectar,Nectar Social,Menlo Ventures,2026-11-13,2026-12-07
 ashby:nory,Nory AI,Accel,2026-11-30,2026-11-30
+ashby:nudge,Nudge,Thrive Capital,2026-12-07,2026-12-07
 ashby:numeric,Numeric,8VC,2026-11-23,2026-11-23
-ashby:observable-space,Observable Space,Lux Capital,2026-11-13,2026-11-23
-ashby:odysseyml,,GV,2026-11-13,2026-11-30
-ashby:onebrief,Onebrief,General Catalyst,2026-11-13,2026-11-23
-ashby:onerobot,One Robot (YC W26),Accel,2026-11-13,2026-11-30
+ashby:observable-space,Observable Space,Lux Capital,2026-11-13,2026-12-07
+ashby:odysseyml,,GV,2026-11-13,2026-12-07
+ashby:onebrief,Onebrief,General Catalyst,2026-11-13,2026-12-07
+ashby:onerobot,One Robot (YC W26),Accel,2026-11-13,2026-12-07
+ashby:orchard,Orchard Robotics,General Catalyst,2026-12-07,2026-12-07
 ashby:outset,Outset,8VC,2026-11-23,2026-11-23
+ashby:pangramlabs,,a16z,2026-12-07,2026-12-07
 ashby:parabola-io,Parabola,Thrive Capital,2026-11-13,2026-11-23
 ashby:paradigm-health,Paradigm,General Catalyst; Lux Capital,2026-11-13,2026-11-30
-ashby:parallel,Parallel Web Systems,Khosla Ventures,2026-11-16,2026-11-30
+ashby:parallel,Parallel Web Systems,Khosla Ventures,2026-11-16,2026-12-07
 ashby:perchwell,Perchwell,Lux Capital,2026-11-30,2026-11-30
-ashby:periodic-labs,Periodic Labs,Accel; Felicis; Lightspeed,2026-11-13,2026-11-30
+ashby:periodic-labs,Periodic Labs,Accel; Felicis; Lightspeed,2026-11-13,2026-12-07
 ashby:permitflow,PermitFlow,Accel,2026-11-23,2026-11-30
+ashby:phonic,Phonic,Lux Capital,2026-12-07,2026-12-07
 ashby:pointone,PointOne,8VC,2026-11-16,2026-11-16
 ashby:primeintellect,Prime Intellect,Menlo Ventures,2026-11-13,2026-11-16
 ashby:promise,Promise,8VC,2026-11-13,2026-11-23
-ashby:prowork.ai,Parabola,Thrive Capital,2026-11-30,2026-11-30
+ashby:prowork.ai,Parabola,Thrive Capital,2026-11-30,2026-12-07
 ashby:radixark,RadixArk,Accel,2026-11-13,2026-11-13
-ashby:read-ai,Read AI,Madrona,2026-11-16,2026-11-30
-ashby:reflect-orbital,Reflect Orbital,Lux Capital; Sequoia Capital,2026-11-13,2026-11-30
+ashby:read-ai,Read AI,Madrona,2026-11-16,2026-12-07
+ashby:reflect-orbital,Reflect Orbital,Lux Capital; Sequoia Capital,2026-11-13,2026-12-07
 ashby:revel,Revel,Felicis; Thrive Capital,2026-11-13,2026-11-30
 ashby:rox-data-corp,Rox,General Catalyst,2026-11-13,2026-11-13
 ashby:runlayer,Runlayer,Khosla Ventures,2026-11-16,2026-11-23
-ashby:runsybil-jobs,Runsybil,Khosla Ventures,2026-11-23,2026-11-30
+ashby:runsybil-jobs,Runsybil,Khosla Ventures,2026-11-23,2026-12-07
 ashby:sapiom,Sapiom,Accel,2026-11-13,2026-11-13
 ashby:serval,Serval,General Catalyst,2026-11-23,2026-11-23
-ashby:simular,,Felicis,2026-11-13,2026-11-30
+ashby:simular,,Felicis,2026-11-13,2026-12-07
 ashby:skyflow,Skyflow,Khosla Ventures,2026-11-23,2026-11-23
-ashby:solcoa,,Felicis,2026-11-16,2026-11-30
+ashby:solcoa,,Felicis,2026-11-16,2026-12-07
 ashby:sprig,Sprig,Accel,2026-11-13,2026-11-23
 ashby:squint.ai,Squint,Menlo Ventures,2026-11-23,2026-11-30
 ashby:stuut-ai,Stuut,Khosla Ventures,2026-11-16,2026-11-30
-ashby:swarmaero,Swarm Aero,Khosla Ventures,2026-11-13,2026-11-30
-ashby:town,Town.com,Menlo Ventures,2026-11-13,2026-11-16
-ashby:traba,Traba,Khosla Ventures,2026-11-23,2026-11-30
+ashby:swarmaero,Swarm Aero,Khosla Ventures,2026-11-13,2026-12-07
+ashby:town,Town.com,Menlo Ventures,2026-11-13,2026-12-07
+ashby:traba,Traba,Khosla Ventures,2026-11-23,2026-12-07
 ashby:tracebit,Tracebit,Accel,2026-11-30,2026-11-30
 ashby:twenty,Twenty,Accel,2026-11-23,2026-11-23
 ashby:unify,Unify,Thrive Capital,2026-11-23,2026-11-23
 ashby:usekernel,Kernel,Accel,2026-11-16,2026-11-23
-ashby:vals-ai,Vals AI,8VC,2026-11-13,2026-11-13
+ashby:vals-ai,Vals AI,8VC,2026-11-13,2026-12-07
 ashby:veho-tech-inc,Veho,General Catalyst,2026-11-16,2026-11-30
-ashby:vital-lyfe,Vital Lyfe,General Catalyst,2026-11-13,2026-11-30
+ashby:vinci,Vinci4D.ai,Khosla Ventures,2026-12-07,2026-12-07
+ashby:vital-lyfe,Vital Lyfe,General Catalyst,2026-11-13,2026-12-07
 ashby:welltheory,WellTheory,Accel,2026-11-13,2026-11-30
-ashby:wisdom-ai,WisdomAI,Madrona,2026-11-13,2026-11-30
-ashby:wispr-flow,Wispr Flow,Menlo Ventures,2026-11-13,2026-11-23
-ashby:withpace,Pace,Thrive Capital,2026-11-23,2026-11-30
+ashby:wisdom-ai,WisdomAI,Madrona,2026-11-13,2026-12-07
+ashby:wispr-flow,Wispr Flow,8VC; Menlo Ventures,2026-11-13,2026-12-07
+ashby:withpace,Pace,Thrive Capital,2026-11-23,2026-12-07
 ashby:zania,Zania,Menlo Ventures,2026-11-13,2026-11-13
 greenhouse:aalphabio,A-Alpha Bio,Madrona,2026-11-13,2026-11-16
+greenhouse:acryldata,DataHub,8VC,2026-12-07,2026-12-07
 greenhouse:altoslabs,Altos Labs,8VC,2026-11-23,2026-11-23
-greenhouse:amaehealth,Amae Health,8VC,2026-11-13,2026-11-23
-greenhouse:amca,Amca,Lightspeed; Lux Capital; a16z,2026-11-13,2026-11-30
-greenhouse:armada,Armada,Lux Capital,2026-11-23,2026-11-30
-greenhouse:chime,Chime,Menlo Ventures,2026-11-13,2026-11-30
-greenhouse:coast,Coast,Accel,2026-11-23,2026-11-30
-greenhouse:eve,Eve,Menlo Ventures,2026-11-13,2026-11-16
-greenhouse:generalcatalyst,,General Catalyst,2026-11-13,2026-11-30
-greenhouse:generalmatter,General Matter,8VC; Thrive Capital,2026-11-13,2026-11-30
-greenhouse:gigfinesse,,Bessemer Venture Partners,2026-11-13,2026-11-30
-greenhouse:gofundme,GoFundMe,Accel,2026-11-13,2026-11-30
-greenhouse:gusto,Gusto,8VC; General Catalyst,2026-11-13,2026-11-30
-greenhouse:heygen,HeyGen,Thrive Capital,2026-11-30,2026-11-30
+greenhouse:amaehealth,Amae Health,8VC,2026-11-13,2026-12-07
+greenhouse:amca,Amca,Lightspeed; Lux Capital; a16z,2026-11-13,2026-12-07
+greenhouse:armada,Armada,Lux Capital,2026-11-23,2026-12-07
+greenhouse:chime,Chime,Menlo Ventures,2026-11-13,2026-12-07
+greenhouse:coast,Coast,Accel,2026-11-23,2026-12-07
+greenhouse:eve,Eve,Menlo Ventures,2026-11-13,2026-12-07
+greenhouse:generalcatalyst,,General Catalyst,2026-11-13,2026-12-07
+greenhouse:generalmatter,General Matter,8VC; Thrive Capital,2026-11-13,2026-12-07
+greenhouse:gigfinesse,,Bessemer Venture Partners,2026-11-13,2026-12-07
+greenhouse:gofundme,GoFundMe,Accel,2026-11-13,2026-12-07
+greenhouse:gusto,Gusto,8VC; General Catalyst,2026-11-13,2026-12-07
+greenhouse:heygen,HeyGen,Thrive Capital,2026-11-30,2026-12-07
 greenhouse:hillhousehome,Hill House Home,8VC,2026-11-23,2026-11-30
 greenhouse:houserx,House Rx,Khosla Ventures,2026-11-16,2026-11-16
+greenhouse:isomorphiclabs,Isomorphic Labs,Thrive Capital,2026-12-07,2026-12-07
 greenhouse:lilasciences,Lila Sciences,General Catalyst,2026-11-13,2026-11-23
+greenhouse:mendaerainc,"Mendaera, Inc.",Lux Capital,2026-12-07,2026-12-07
+greenhouse:nitricity,Nitricity,Khosla Ventures,2026-12-07,2026-12-07
 greenhouse:nuitee,Nuitée | Enabling All Companies to Build Travel Solutions,Accel,2026-11-16,2026-11-16
-greenhouse:octantbio,Octant Bio,8VC; Lux Capital,2026-11-13,2026-11-30
+greenhouse:octantbio,Octant Bio,8VC; Lux Capital,2026-11-13,2026-12-07
 greenhouse:ohalogenetics,Ohalo Genetics,Khosla Ventures,2026-11-16,2026-11-30
 greenhouse:openteams,OpenTeams,8VC,2026-11-23,2026-11-23
 greenhouse:ophelia,Ophelia,Menlo Ventures,2026-11-13,2026-11-13
-greenhouse:oulahealth,Oula Health,8VC,2026-11-13,2026-11-23
-greenhouse:pacificfusion,Pacific Fusion,General Catalyst,2026-11-23,2026-11-30
+greenhouse:oulahealth,Oula Health,8VC,2026-11-13,2026-12-07
+greenhouse:pacificfusion,Pacific Fusion,General Catalyst,2026-11-23,2026-12-07
 greenhouse:qualio,Qualio,Menlo Ventures,2026-11-23,2026-11-30
 greenhouse:seenhealth,Seen Health,8VC,2026-11-13,2026-11-16
-greenhouse:senrasystems,Senra Systems,8VC; General Catalyst; a16z,2026-11-23,2026-11-30
-greenhouse:skildai-careers,,Felicis; Lightspeed,2026-11-13,2026-11-30
+greenhouse:senrasystems,Senra Systems,8VC; General Catalyst; a16z,2026-11-23,2026-12-07
+greenhouse:skildai-careers,,Felicis; Lightspeed,2026-11-13,2026-12-07
 greenhouse:stacklok,Stacklok,Madrona,2026-11-13,2026-11-13
-greenhouse:studsinc,Studs,Thrive Capital,2026-11-13,2026-11-30
+greenhouse:studsinc,Studs,Thrive Capital,2026-11-13,2026-12-07
 greenhouse:superpayments,Super Payments,Accel,2026-11-30,2026-11-30
 greenhouse:workithealth,Workit Health,Lux Capital,2026-11-23,2026-11-30
-greenhouse:xairatherapeutics,Xaira Therapeutics,Menlo Ventures,2026-11-13,2026-11-30
-greenhouse:yoodliinc,Yoodli,Madrona,2026-11-23,2026-11-30
+greenhouse:xairatherapeutics,Xaira Therapeutics,Menlo Ventures,2026-11-13,2026-12-07
+greenhouse:yoodliinc,Yoodli,Madrona,2026-11-23,2026-12-07
 lever:atavistik-bio,Atavistik Bio,Lux Capital,2026-11-30,2026-11-30
 lever:circadiahealth,Circadia Health,Khosla Ventures,2026-11-16,2026-11-23
-lever:clozd,Clozd,Madrona,2026-11-13,2026-11-30
-lever:exowatt,,Felicis; a16z,2026-11-13,2026-11-30
-lever:layup,Layup Parts,Lux Capital,2026-11-23,2026-11-23
-lever:multiplylabs,Multiply Labs,Lux Capital,2026-11-13,2026-11-30
-lever:neighbor,,a16z,2026-11-13,2026-11-30
-lever:sprinto,Sprinto,Accel,2026-11-13,2026-11-30
+lever:clozd,Clozd,Madrona,2026-11-13,2026-12-07
+lever:exowatt,,Felicis; a16z,2026-11-13,2026-12-07
+lever:layup,Layup Parts,Lux Capital,2026-11-23,2026-12-07
+lever:multiplylabs,Multiply Labs,Lux Capital,2026-11-13,2026-12-07
+lever:neighbor,,a16z,2026-11-13,2026-12-07
+lever:sprinto,Sprinto,Accel,2026-11-13,2026-12-07
 lever:triallibrary,Trial Library,Lux Capital,2026-11-13,2026-11-23
 lever:until,Until,Lux Capital,2026-11-30,2026-11-30
