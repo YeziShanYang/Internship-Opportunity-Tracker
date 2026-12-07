@@ -218,12 +218,6 @@ https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl
 <timestamp>
 ID:1903
 Title:2027 Investment Banking Summer Associate Program – Charlotte, Aerospace, Defense &amp; Government Group
-https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/1904-2027-Investment-Banking-Summer-Associate-Program-Charlotte-Consumer-Retail-Group/en-GB
-2027 Investment Banking Summer Associate Program – Charlotte, Consumer &amp; Retail Group
-<timestamp>
-<timestamp>
-ID:1904
-Title:2027 Investment Banking Summer Associate Program – Charlotte, Consumer &amp; Retail Group
 https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/1905-2027-Investment-Banking-Summer-Associate-Program-Charlotte-or-New-York-Real-Estate-Gaming-Lodging-Group/en-GB
 2027 Investment Banking Summer Associate Program – Charlotte or New York, Real Estate, Gaming &amp; Lodging Group
 <timestamp>

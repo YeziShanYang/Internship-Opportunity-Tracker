@@ -89,29 +89,28 @@ Who we&rsquo;re looking for : First-year students or sophomores pursuing a quant
 For more info:&nbsp; Analyst Early Experiences - AnalystEE@capitalone.com &nbsp;
 Check out the Students &amp; Grads event page to find info sessions on the programs and connect with the recruiting teams.
 ALL JOBS
-R249927
-Senior Business Analyst - Insights &amp; Analytics (TPRM)
-R1006944
-Cloud Engineer (Multi-Cloud Architecture Patterns) - CORE Technologies
-R1006954
-Distinguished Engineer - AI
-R1006397
-Full-stack Engineer 4 - CORE Technology (Python, DynamoDB)
-R999710
-Senior Business Analyst - Consumer Credit Risk Management, Forecasting &amp; Reporting
-R248338
-Sr. Business Analyst - US Card
-R248340
-Business Manager - US Card
-R246715
-Dining Specialist, Associate - Velocity Black (Remote)
-R246314
-Senior Principal Payment Tech Development Manager
-R245641
-Senior Sales Development Representative (SDR) - Plano, TX
+R1006973
+Manager, Counsel - Commercial Real Estate Lending
+R1007104
+Senior Staff Full-stack Engineer
+R1007024
+Full-stack Engineer 4 (Vue, Node)
+R1007040
+Senior Director, Card Accounting and Reconciliations
+R1007041
+Director, Strategic Financial Management &amp; Analysis- Capital One Auto
+R1007103
+Manager, Project Management, Design Operations
+R1007095
+Business Analysis, Manager
+R1006895
+Hybrid - Senior Accounting Associate- Close &amp; Consolidations
+R1007021
+Caf&#xE9; Ambassador - Downtown Austin
+R1006897
+Hybrid - Manager, Accounting - Close &amp; Consolidations
 View all of our available opportunities
 Related Content
-Explore Capital One Internships
 Find your match with our development programs
 Copyright &copy; 2026
 Opinions are those of the individual author. Statements are deemed accurate at the time of posting. Unless otherwise noted, Capital One is not affiliated with, or endorsed by, any company mentioned. All trademarks and intellectual property used or displayed are the property of their respective owners.&nbsp;

@@ -220,6 +220,7 @@ CEA-TEC/Technical Editing and Communications
 Center For Integrated Nanotechnologies
 Center For Integrated Nanotechnologies/MPA-CINT
 Chemistry
+Chemistry &amp; Waste Facilities/CWF-RLUOB
 Chief Information Office (CIO)
 C-IIAC / Inorganic Isotope &amp; Actinide Chem
 CIO / Chief Information Officer
@@ -263,6 +264,7 @@ E-1 / Mechanical &amp; Thermal Engineering
 E-1/Mechanical &amp; Thermal Engineering
 E-11/Weapons Product Definition
 E-11/Weapons Product Design
+E-13 / Advanced Engineering Analysis
 E-13/Advanced Engineering Analysis
 E-2 / Mission Concepts
 E-2/Mission Concepts
@@ -320,6 +322,7 @@ Financial Operations and Reporting (CNTL-AFR)
 Foreign Immigration, Visits &amp; Analysis (OCI-FVA)
 GS-IET/Intelligence &amp; Emerging Threats Program Office
 Health Physics Measurements
+HPC-DES/ HPC Design
 HPC-DO/ High Performance Computing
 HPC-DO/ High Performance Computing Division
 HPC-DO/High Performance Computing
@@ -621,6 +624,7 @@ Q-18/Advanced Systems Development
 Q-20/W93 Systems Development and Realization
 Q-20-QTE/W93 Systems Development and Realization Group
 Q-20-SE/W93 Systems Engineering
+Q-20-UK/Q-20 W93 US/UK A21/Mk7
 Q-20-UK/W93 US/UK A21/Mk7
 Q-5/High Explosives and Technology
 Q-5/High Explosives Science &amp; Technology
@@ -899,6 +903,7 @@ CEA-TEC/Technical Editing and Communications
 Center For Integrated Nanotechnologies
 Center For Integrated Nanotechnologies/MPA-CINT
 Chemistry
+Chemistry &amp; Waste Facilities/CWF-RLUOB
 Chief Information Office (CIO)
 C-IIAC / Inorganic Isotope &amp; Actinide Chem
 CIO / Chief Information Officer
@@ -942,6 +947,7 @@ E-1 / Mechanical &amp; Thermal Engineering
 E-1/Mechanical &amp; Thermal Engineering
 E-11/Weapons Product Definition
 E-11/Weapons Product Design
+E-13 / Advanced Engineering Analysis
 E-13/Advanced Engineering Analysis
 E-2 / Mission Concepts
 E-2/Mission Concepts
@@ -999,6 +1005,7 @@ Financial Operations and Reporting (CNTL-AFR)
 Foreign Immigration, Visits &amp; Analysis (OCI-FVA)
 GS-IET/Intelligence &amp; Emerging Threats Program Office
 Health Physics Measurements
+HPC-DES/ HPC Design
 HPC-DO/ High Performance Computing
 HPC-DO/ High Performance Computing Division
 HPC-DO/High Performance Computing
@@ -1300,6 +1307,7 @@ Q-18/Advanced Systems Development
 Q-20/W93 Systems Development and Realization
 Q-20-QTE/W93 Systems Development and Realization Group
 Q-20-SE/W93 Systems Engineering
+Q-20-UK/Q-20 W93 US/UK A21/Mk7
 Q-20-UK/W93 US/UK A21/Mk7
 Q-5/High Explosives and Technology
 Q-5/High Explosives Science &amp; Technology
@@ -1506,13 +1514,14 @@ Filter Jobs
 Join Our Talent Network
 Talent Network
 ×
-Showing 12 out of 31
+Showing 12 out of 32
 Job Title
 Job Number
 Organization
 City, State
-Natural Resources Internship (Environmental Monitoring) Undergraduate Student Position IRC147412 EPC-ES / Environmental Stewardship Los Alamos, NM
+Undergraduate Student Intern - Engineering IRC147430 E-13 / Advanced Engineering Analysis Los Alamos, NM
 Natural Resources Internship (Wildlife Biologist) Undergraduate Student Position IRC147410 EPC-ES / Environmental Stewardship Los Alamos, NM
+Natural Resources Internship (Environmental Monitoring) Undergraduate Student Position IRC147412 EPC-ES / Environmental Stewardship Los Alamos, NM
 Student Design and Drafting Assistant IRC147225 ES-UI / Facility System Engineering Util &amp; Infrastructure Los Alamos, NM
 Undergraduate Student Internship IRC147160 MST-8 / Structure/Property Relations Los Alamos, NM
 RFID Undergraduate Student [Hardware Engineer, Software Engineer, Systems Analyst, Business Liaison] IRC147169 NEN-1 / Safeguards Science and Techno Los Alamos, NM
@@ -1522,9 +1531,8 @@ ESH&amp;Q Undergraduate Student IRC147045 ALDESHQ / Associate Laboratory Directo
 LANL LAESF Scholars Technical Internship Program IRC147038 PAT / Production Analysis and Transformation Los Alamos, NM
 A-4 Undergraduate Student IRC147019 A-4 / Advanced Research in Cyber Systems Los Alamos, NM
 LANL LAESF Scholars Administrative Internship Program IRC147039 PAT / Production Analysis and Transformation Los Alamos, NM
-Plasma Physics Undergraduate Students IRC146637 T-5/ Applied Mathematics And Plasma Physics Los Alamos, NM
 Load more jobs Load more jobs
-Showing 12 out of 31
+Showing 12 out of 32
 Los Alamos National Laboratory
 P.O. Box 1663
 Los Alamos, NM 87545

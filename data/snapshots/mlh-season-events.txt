@@ -6,12 +6,6 @@ Find, compete, and earn points at the largest, most diverse hacker events in the
 Filter events This Month Next Month Diversity Focused Region Sort: Date
 Sponsored
 Upcoming Events
-2026
-Manhattan , Kansas
-Hack Cats
-DEC 04 - 06
-Manhattan, Kansas, US
-In-Person
 2027
 Toronto , Ontario
 Hack Canada 2027
@@ -37,7 +31,7 @@ Rajpura , Punjab
 Techacks 5.0
 JAN 15 - 16
 Rajpura, Punjab, IN
-In-Person Hardware
+In-Person
 Toronto , Ontario
 UofTHacks
 JAN 15 - 17
@@ -49,11 +43,10 @@ JAN 15 - 17
 Ottawa, Ontario , CA
 In-Person
 La Jolla , California
-D
 DataHacks
 JAN 16 - 17
 La Jolla, California, US
-In-Person Hardware
+In-Person
 Montreal , Quebec
 McHacks 14
 JAN 16 - 17
@@ -129,6 +122,11 @@ Code for Change
 JAN 30 - 31
 Gainesville, Florida, US
 In-Person Diversity Hardware
+Providence , RI
+Hack@Brown 2027
+FEB 05 - 07
+Providence, RI, US
+In-Person
 24 upcoming and 24 past events shown
 Location data © OpenStreetMap contributors
 Footer
