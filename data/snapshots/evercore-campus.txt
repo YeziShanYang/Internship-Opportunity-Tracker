@@ -2,6 +2,12 @@ https://evercore.tal.net/vx/mobile-0/appcentre-1/brand-6/candidate/jobboard/vaca
 Students and Graduates
 Evercore
 <timestamp>
+https://evercore.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/3546-Q1-2028-Internship-Programme-Frankfurt/en-GB
+Q1 2028 Internship Programme (Frankfurt)
+<timestamp>
+<timestamp>
+Title:Q1 2028 Internship Programme (Frankfurt)
+Application Deadline:26 Feb 2027 12:00 PM GMT
 https://evercore.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/3528-EMEA-2027-Off-Cycle-Intern-Communications-Digital-Infrastructure-Team-Paris-July-Start/en-GB
 EMEA 2027 Off-Cycle Intern, Communications &amp; Digital Infrastructure Team, Paris (July Start)
 <timestamp>

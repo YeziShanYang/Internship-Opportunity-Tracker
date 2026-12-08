@@ -31,6 +31,17 @@ Save Job Alert
 Save Alert
 Maximum of 25 job preferences reached.
 Top Internship Software Engineer Jobs
+Ericsson
+Integration Engineer Intern
+<age> Saved
+In-Office
+Plano, TX, USA
+Internship
+Internship
+Cloud &#x2022; Information Technology &#x2022; Internet of Things &#x2022; Machine Learning &#x2022; Software &#x2022; Cybersecurity &#x2022; Infrastructure as a Service (IaaS)
+Supports configuration, integration, migration, testing, and verification of network, system, and software solutions. Develops Python-based automation and data-processing scripts, explores AI/ML and generative AI use cases, and builds AI agents using APIs, tools, RAG, prompt design, evaluation, and safeguards. Collaborates with engineers, documents solutions, troubleshoots issues, and contributes to pre-sales and post-project activities.
+Top Skills:
+Agent Evaluation Ai Agents Ai/Ml APIs Automated Testing Cloud Services Data Pipelines Generative Ai Git Guardrails Java JavaScript Large Language Models Prompt Design Python Retrieval-Augmented Generation (Rag) Software Automation Structured Outputs Tool Calling
 Magna International
 Intern - Engineering Software
 <age> Saved
@@ -79,6 +90,10 @@ Artificial Intelligence &#x2022; Blockchain &#x2022; Fintech &#x2022; Financial 
 Build and ship internal HR applications, integrations, and AI-powered workflows during a 12-week internship. Own a scoped project end to end, from stakeholder discovery and technical design through testing and production delivery. Automate manual HR processes, make decisions across data modeling, APIs, application logic, and user interfaces, and measure impact through user feedback, time savings, error reduction, and adoption. Apply responsible AI practices, including output validation, sensitive-data protection, and human oversight.
 Top Skills:
 Api Integrations Generative Ai Large Language Models (Llms)
+New
+Cut your apply time in half.
+Use our AI Assistant to automatically fill your job applications.
+Use For Free
 T-Mobile
 Summer 2027 Software Engineering Internship
 <age> Saved
@@ -92,10 +107,6 @@ Other &#x2022; Utilities
 Paid 11-week software engineering internship supporting T-Mobile’s Digital Fraud Protection Service. Interns will contribute to fraud-related projects, AI automation, cybersecurity initiatives, vulnerability remediation, testing, operational improvements, and new platform development. Responsibilities span the software lifecycle, including analysis, development, API and microservices testing, deployment, and collaboration with business stakeholders. Mentorship, training, hands-on projects, and relocation assistance are provided for eligible participants.
 Top Skills:
 Ai Automation APIs AWS Docker Grafana Java JavaScript Kafka Kubernetes Microservices Python RabbitMQ Sonarqube Splunk SQL
-New
-Track Smarter, Apply Better.
-Ditch the spreadsheets. Organize your job search with our free Application Tracker.
-Use For Free
 Shield
 2027 Summer Intern - Hardware Test, Software Engineering #6342
 <age> Saved
@@ -120,17 +131,6 @@ Gaming
 Supports a global engineering team by maintaining and improving build, packaging, deployment, testing, and software supply-chain automation. Completes development and scripting tasks, troubleshoots internal tools, supports technical operations, researches technologies, collaborates with engineers, and documents work. The role offers hands-on exposure to DevOps tools, version control, databases, virtual environments, and software development while working five days per week in the office.
 Top Skills:
 Asp.Net Awk Bash C# C&#x2B;&#x2B; Chocolatey Docker Git HTML JavaScript Jenkins Lua Ms Sql Server Packer Perforce Perl Powershell Python Vbscript Virtual Environments
-Ericsson
-AI and Automation Engineer Intern
-<age> Saved
-In-Office
-Plano, TX, USA
-Internship
-Internship
-Cloud &#x2022; Information Technology &#x2022; Internet of Things &#x2022; Machine Learning &#x2022; Software &#x2022; Cybersecurity &#x2022; Infrastructure as a Service (IaaS)
-Supports technology operations and AI automation for cellular networking workflows. Identifies manual processes, documents requirements, develops scripts, applications, dashboards, integrations, and automation frameworks, and prototypes AI-assisted solutions. Cleans and validates operational data, performs testing, documents solutions, monitors deployments, and resolves issues. Collaborates with RAN engineering, construction, field operations, project management, and business teams while following cybersecurity, privacy, access-control, confidentiality, and responsible-AI requirements.
-Top Skills:
-APIs Artificial Intelligence Automation Frameworks Dashboards Data Visualization Databases Python Ran Architecture Rf Technology Scripting Spreadsheets
 Blacksmith
 Software Engineering Intern
 <age> Saved
@@ -144,21 +144,19 @@ Information Technology &#x2022; Software
 Engineering interns build and ship production systems across infrastructure, AI agent sandboxes, and product engineering. Responsibilities include designing projects, writing and debugging code, optimizing bare-metal systems, orchestrating Firecracker microVMs, improving agent tooling, investigating customer issues, and measuring impact. Interns work closely with experienced engineers, interact with customers, and use AI tools throughout their workflow.
 Top Skills:
 C C&#x2B;&#x2B; Ceph Firecracker Github Actions Go Python Rust Typescript
-Gusto
-Software Engineer Internship (Summer 2027)
+Domino Data Lab
+Forward Deployed Engineer, Intern - Campus Recruiting 2027
 <age> Saved
-Easy Apply
-Hybrid
-2 Locations
-Easy Apply
-59-64 Hourly
+Remote or Hybrid
+New York, NY, USA
+50-55 Annually
 Internship
-59-64 Hourly
+50-55 Annually
 Internship
-Fintech &#x2022; HR Tech
-Participate in a 12-week software engineering internship embedded within a Gusto engineering team. Design, write, test, and ship maintainable code; collaborate with Product, Design, and engineering partners; contribute to technical specifications, architecture discussions, code reviews, and testing; use AI tools responsibly to accelerate development; and learn software development and testing best practices.
+Artificial Intelligence &#x2022; Machine Learning
+Ten-week Forward Deployed Engineer internship combining software engineering, applied AI development, solution design, and customer-facing collaboration. Interns will write code, build AI systems, support high-stakes customer environments, and gain experience with the Domino platform across regulated industries. Responsibilities involve applying technologies such as RAG pipelines, agentic workflows, model evaluation, containers, and cloud platforms while working closely with customers and internal teams.
 Top Skills:
-Go GraphQL Java JavaScript Kotlin Python Ruby on Rails React Ruby Swift Typescript
+Agentic Workflows AWS Azure C C&#x2B;&#x2B; Docker GCP Java Kubernetes Large Language Models Python R Retrieval-Augmented Generation (Rag)
 1
 2
 3
