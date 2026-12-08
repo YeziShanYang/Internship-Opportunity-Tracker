@@ -31,7 +31,7 @@ Rajpura , Punjab
 Techacks 5.0
 JAN 15 - 16
 Rajpura, Punjab, IN
-In-Person
+In-Person Beginner AI
 Toronto , Ontario
 UofTHacks
 JAN 15 - 17
@@ -66,7 +66,7 @@ Alexandria , Virginia
 HackBI X
 JAN 16 - 17
 Alexandria, Virginia, US
-In-Person High school
+In-Person High School
 Washington , DC
 Hoya Hacks
 JAN 22 - 24
@@ -81,17 +81,12 @@ Waterloo , Ontario
 TechNova
 JAN 22 - 24
 Waterloo, Ontario, CA
-In-Person Diversity Hardware
-Oakville , Ontario
-Hackville 2027
-JAN 23 - 24
-Oakville, Ontario, CA
-In-Person Hardware
-Toronto , Ontario
+In-Person Hardware Diversity Beginner +1 : AI
+North York , Ontario
 ElleHacks
 JAN 29 - 31
-Toronto, Ontario, CA
-In-Person Diversity
+North York, Ontario, CA
+In-Person Diversity Beginner
 Kingston , Ontario
 QHacks
 JAN 29 - 31
@@ -106,7 +101,7 @@ Patiala , Punjab
 Makeathon 9.0
 JAN 30 - 31
 Patiala, Punjab, IN
-In-Person Hardware
+In-Person Hardware Beginner AI
 Vestal , NY
 HackBU
 JAN 30 - 31
@@ -121,11 +116,16 @@ Gainesville , Florida
 Code for Change
 JAN 30 - 31
 Gainesville, Florida, US
-In-Person Diversity Hardware
+In-Person Hardware Diversity
 Providence , RI
 Hack@Brown 2027
 FEB 05 - 07
 Providence, RI, US
+In-Person
+Thrissur , Kerala
+BeachHack Season 8
+FEB 05 - 07
+Thrissur, Kerala, IN
 In-Person
 24 upcoming and 24 past events shown
 Location data © OpenStreetMap contributors

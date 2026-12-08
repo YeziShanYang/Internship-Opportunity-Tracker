@@ -89,26 +89,26 @@ Who we&rsquo;re looking for : First-year students or sophomores pursuing a quant
 For more info:&nbsp; Analyst Early Experiences - AnalystEE@capitalone.com &nbsp;
 Check out the Students &amp; Grads event page to find info sessions on the programs and connect with the recruiting teams.
 ALL JOBS
-R1006973
-Manager, Counsel - Commercial Real Estate Lending
-R1007104
-Senior Staff Full-stack Engineer
-R1007024
-Full-stack Engineer 4 (Vue, Node)
-R1007040
-Senior Director, Card Accounting and Reconciliations
-R1007041
-Director, Strategic Financial Management &amp; Analysis- Capital One Auto
-R1007103
-Manager, Project Management, Design Operations
-R1007095
-Business Analysis, Manager
-R1006895
-Hybrid - Senior Accounting Associate- Close &amp; Consolidations
-R1007021
-Caf&#xE9; Ambassador - Downtown Austin
-R1006897
-Hybrid - Manager, Accounting - Close &amp; Consolidations
+R249445
+Director, HR Business Partner - Tech
+R247703
+Accounting, Audit and Tax Manager
+R246430
+Senior Manager, Product Management- Customer Core &amp; Idenitity
+R1004670
+Principal Associate, Project Manager for Product Solutions - Process Automation Analyst
+R1007214
+Director, Project Management - AX Lead (Business Cards &amp; Payments)
+R1006118
+Senior Associate, Data Scientist -Gen AI (Business Cards &amp; Payments)
+R1007140
+Manager, Product Manager - Retail Bank Data
+R1007198
+Sr. Process Manager (Senior Associate) - AML Content Developer
+R1007156
+Senior Auditor - Global Payment Network
+R1007086
+Full Stack Engineer 4 (Global Payment Network)
 View all of our available opportunities
 Related Content
 Find your match with our development programs

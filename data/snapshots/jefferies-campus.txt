@@ -44,42 +44,6 @@ https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl
 <timestamp>
 ID:1858
 Title:2027 Investment Banking Analyst - Houston, Energy Group (February Start)
-https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/2045-2028-Investment-Banking-Summer-Analyst-Program-Charlotte-Technology-Media-Telecom-Group/en-GB
-2028 Investment Banking Summer Analyst Program – Charlotte, Technology, Media &amp; Telecom Group
-<timestamp>
-<timestamp>
-ID:2045
-Title:2028 Investment Banking Summer Analyst Program – Charlotte, Technology, Media &amp; Telecom Group
-https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/2047-2028-Investment-Banking-Summer-Analyst-Program-Charlotte-Aerospace-Defense-Government-Group/en-GB
-2028 Investment Banking Summer Analyst Program – Charlotte, Aerospace, Defense &amp; Government Group
-<timestamp>
-<timestamp>
-ID:2047
-Title:2028 Investment Banking Summer Analyst Program – Charlotte, Aerospace, Defense &amp; Government Group
-https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/2048-2028-Investment-Banking-Summer-Analyst-Program-Charlotte-Consumer-Retail-Group/en-GB
-2028 Investment Banking Summer Analyst Program – Charlotte, Consumer &amp; Retail Group
-<timestamp>
-<timestamp>
-ID:2048
-Title:2028 Investment Banking Summer Analyst Program – Charlotte, Consumer &amp; Retail Group
-https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/2050-2028-Investment-Banking-Summer-Analyst-Program-New-York-Private-Fund-Advisory-Group/en-GB
-2028 Investment Banking Summer Analyst Program – New York, Private Fund Advisory Group
-<timestamp>
-<timestamp>
-ID:2050
-Title:2028 Investment Banking Summer Analyst Program – New York, Private Fund Advisory Group
-https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/2044-2028-Investment-Banking-Summer-Analyst-Program-Chicago-Mergers-Acquisitions-Group/en-GB
-2028 Investment Banking Summer Analyst Program – Chicago, Mergers &amp; Acquisitions Group
-<timestamp>
-<timestamp>
-ID:2044
-Title:2028 Investment Banking Summer Analyst Program – Chicago, Mergers &amp; Acquisitions Group
-https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/2041-2028-Investment-Banking-Summer-Analyst-Program-Calgary-Energy-Group/en-GB
-2028 Investment Banking Summer Analyst Program – Calgary, Energy Group
-<timestamp>
-<timestamp>
-ID:2041
-Title:2028 Investment Banking Summer Analyst Program – Calgary, Energy Group
 https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/2026-2026-Human-Resources-Analyst-New-York-Campus-Recruiting/en-GB
 2026 Human Resources Analyst - New York, Campus Recruiting
 <timestamp>
@@ -206,60 +170,6 @@ https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl
 <timestamp>
 ID:2017
 Title:2027 Investment Banking Off-Cycle Internship – Zurich (Q4)
-https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/1910-2027-Investment-Banking-Summer-Associate-Program-New-York-Financial-Institutions-Group-FIG/en-GB
-2027 Investment Banking Summer Associate Program – New York, Financial Institutions Group (FIG)
-<timestamp>
-<timestamp>
-ID:1910
-Title:2027 Investment Banking Summer Associate Program – New York, Financial Institutions Group (FIG)
-https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/1903-2027-Investment-Banking-Summer-Associate-Program-Charlotte-Aerospace-Defense-Government-Group/en-GB
-2027 Investment Banking Summer Associate Program – Charlotte, Aerospace, Defense &amp; Government Group
-<timestamp>
-<timestamp>
-ID:1903
-Title:2027 Investment Banking Summer Associate Program – Charlotte, Aerospace, Defense &amp; Government Group
-https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/1905-2027-Investment-Banking-Summer-Associate-Program-Charlotte-or-New-York-Real-Estate-Gaming-Lodging-Group/en-GB
-2027 Investment Banking Summer Associate Program – Charlotte or New York, Real Estate, Gaming &amp; Lodging Group
-<timestamp>
-<timestamp>
-ID:1905
-Title:2027 Investment Banking Summer Associate Program – Charlotte or New York, Real Estate, Gaming &amp; Lodging Group
-https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/1906-2027-Investment-Banking-Summer-Associate-Program-Charlotte-Technology-Media-Telecom-Group/en-GB
-2027 Investment Banking Summer Associate Program – Charlotte, Technology, Media &amp; Telecom Group
-<timestamp>
-<timestamp>
-ID:1906
-Title:2027 Investment Banking Summer Associate Program – Charlotte, Technology, Media &amp; Telecom Group
-https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/1907-2027-Investment-Banking-Summer-Associate-Program-Houston-Energy-Group/en-GB
-2027 Investment Banking Summer Associate Program – Houston, Energy Group
-<timestamp>
-<timestamp>
-ID:1907
-Title:2027 Investment Banking Summer Associate Program – Houston, Energy Group
-https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/1908-2027-Investment-Banking-Summer-Associate-Program-Houston-Energy-Transition-Group/en-GB
-2027 Investment Banking Summer Associate Program – Houston, Energy Transition Group
-<timestamp>
-<timestamp>
-ID:1908
-Title:2027 Investment Banking Summer Associate Program – Houston, Energy Transition Group
-https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/1911-2027-Investment-Banking-Summer-Associate-Program-San-Francisco-Technology-Media-Telecom-Group/en-GB
-2027 Investment Banking Summer Associate Program – San Francisco, Technology, Media &amp; Telecom Group
-<timestamp>
-<timestamp>
-ID:1911
-Title:2027 Investment Banking Summer Associate Program – San Francisco, Technology, Media &amp; Telecom Group
-https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/1912-2027-Investment-Banking-Summer-Associate-Program-New-York-Generalist/en-GB
-2027 Investment Banking Summer Associate Program – New York, Generalist
-<timestamp>
-<timestamp>
-ID:1912
-Title:2027 Investment Banking Summer Associate Program – New York, Generalist
-https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/1914-2027-Investment-Banking-Summer-Associate-Program-Chicago-or-New-York-Industrials-Group/en-GB
-2027 Investment Banking Summer Associate Program – Chicago or New York, Industrials Group
-<timestamp>
-<timestamp>
-ID:1914
-Title:2027 Investment Banking Summer Associate Program – Chicago or New York, Industrials Group
 https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/1769-2027-Investment-Banking-Off-Cycle-Internship-Stockholm-Q1/en-GB
 2027 Investment Banking Off-Cycle Internship - Stockholm (Q1)
 <timestamp>

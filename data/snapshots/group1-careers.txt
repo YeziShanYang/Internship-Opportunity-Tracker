@@ -40,7 +40,6 @@ Principal Data Engineer
 Project Manager
 Quantitative Researcher
 Senior Data Engineer
-Software Developer Intern
 Senior Software Engineer
 Senior Quantitative Developer
 Trading Analyst Intern
