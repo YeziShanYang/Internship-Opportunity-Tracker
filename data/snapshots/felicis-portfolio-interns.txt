@@ -35,7 +35,13 @@ Washington, District of Columbia, United States Posted <age>
 Design
 AI
 10–100 employees
-Decision-Making Artificial Intelligence Swift Human Computer Interaction
+Swift Human Computer Interaction Artificial Intelligence Decision-Making
+Apply
+#LI-DNI Exowatt Software &amp; AI Spring Intern (Austin, TX)
+Austin, TX Posted <age>
+Energy, Renewables &amp; Environment
+Series A, 10–100 employees
+Solar Energy Spring Marketing Strategy Finance Microsoft Certified Professional Frontend Web Development Infrastructure Human Resources Artificial Intelligence Renewable Energy
 Apply
 #LI-DNI Exowatt Mechanical Engineering Spring Intern (Miami, FL)
 Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
@@ -43,7 +49,7 @@ Similar jobs pay USD 40,000 - 85,000 / year
 Miami, FL Posted <age>
 Energy, Renewables &amp; Environment
 Series A, 10–100 employees
-Quality Assurance Fusion Sketch App PTC Creo 3D CAD Finite Element Analysis Assembly Solar Energy Spreadsheets Prototyping
+Solar Energy Prototyping Assembly Finite Element Analysis Quality Assurance Sketch App Spreadsheets SolidWorks Robotics CAD
 Apply
 #LI-DNI Exowatt Mechanical Engineering Spring Intern (Austin, TX)
 Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
@@ -51,13 +57,7 @@ Similar jobs pay USD 40,000 - 85,000 / year
 Austin, TX Posted <age>
 Energy, Renewables &amp; Environment
 Series A, 10–100 employees
-Quality Assurance Fusion Sketch App PTC Creo 3D CAD Finite Element Analysis Assembly Solar Energy Spreadsheets Prototyping
-Apply
-#LI-DNI Exowatt Software &amp; AI Spring Intern (Austin, TX)
-Austin, TX Posted <age>
-Energy, Renewables &amp; Environment
-Series A, 10–100 employees
-Finance Marketing Strategy Solar Energy Microsoft Certified Professional Renewable Energy Spring Artificial Intelligence Infrastructure Human Resources Frontend Web Development
+Solar Energy Prototyping Assembly Finite Element Analysis Quality Assurance Sketch App Spreadsheets SolidWorks Robotics CAD
 Apply
 #LI-DNI Atalanta Forward Deployed Engineer Intern
 Always confirm salary details from the job posting.
@@ -66,13 +66,13 @@ Washington, District of Columbia, United States Posted <age>
 Engineering
 AI
 10–100 employees
-Clearance Decision-Making Open Source Software Research Artificial Intelligence Scalable Architecture
+Research Clearance Open Source Software Artificial Intelligence Decision-Making Scalable Architecture
 Apply
 #LI-DNI Exowatt Robotics &amp; Physical AI Spring Intern (Miami)
 Miami, FL Posted <age>
 Energy, Renewables &amp; Environment
 Series A, 10–100 employees
-Computer Vision Act-On PCB design 3D Printing REST SLAM ROS Path Planning Solar Energy Infrastructure
+Solar Energy Path Planning Computer Vision Act-On Sensors REST OpenCV Python Robotics ROS
 Apply
 #LI-DNI Atalanta Software Engineer Intern
 Always confirm salary details from the job posting.
@@ -81,7 +81,7 @@ Washington, District of Columbia, United States Posted <age>
 Software Engineering
 AI
 10–100 employees
-Clearance Decision-Making Open Source Software Research Artificial Intelligence Scalable Architecture
+Research Clearance Open Source Software Artificial Intelligence Decision-Making Scalable Architecture
 Apply
 #LI-DNI Solcoa Industries Mechanical Engineering Intern
 Always confirm salary details from the job posting.
@@ -90,7 +90,7 @@ San Francisco Bay Area, California, United States Posted 30+ days ago
 Engineering
 Energy Transition
 1–10 employees
-Fusion Chemistry Attention to Detail Quality Assurance Follow through 3D Printing Data Center CAD SolidWorks
+Attention to Detail SolidWorks Follow through CAD Data Center 3D Printing Chemistry Quality Assurance Fusion
 Apply
 #LI-DNI Deep Infra Software Engineer Intern (US)
 Always confirm salary details from the job posting.
@@ -99,7 +99,7 @@ Palo Alto Posted 30+ days ago
 Engineering
 AI
 Seed, 10–100 employees
-NumPy SciPy Pandas Machine Learning TensorFlow PyTorch Version Control Systems Git Artificial Intelligence Algorithms and Data Structures
+Pandas Git Machine Learning Cross-functional Team Leadership Version Control Systems SciPy Design Patterns NumPy PyTorch Algorithms and Data Structures
 Apply
 #LI-DNI Atalanta Software Understanding Researcher (PhD Internship)
 Always confirm salary details from the job posting.
@@ -108,7 +108,7 @@ Washington, District of Columbia, United States Posted 30+ days ago
 Internships
 AI
 10–100 employees
-Computer Security Strategic Partnerships Decision-Making Inform Reinforcement Learning Machine Learning Formal Verification Research Technical Communication Artificial Intelligence
+Strategic Partnerships Reinforcement Learning Machine Learning Research Formal Verification Technical Communication Program Analysis Algorithms Computer Security Artificial Intelligence
 Apply
 #LI-DNI Skild AI Founding Brand Design Intern
 Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
@@ -117,14 +117,14 @@ San Mateo, CA Posted 30+ days ago
 Marketing
 AI, Research
 Growth, 10–100 employees
-Graphic Design 3D Motion Graphics After Effects Compositing Rendering Typography Workflow Scheduling Blender Adobe Creative Suite
+3D After Effects Rendering Motion Graphics Typography Adobe Creative Suite Graphic Design Blender Workflow Scheduling Figma
 Apply
 #LI-DNI Periodic Labs Research Intern, Thin Films
 Menlo Park, California, United States Posted 30+ days ago
 Science
 AI, Research
 Seed, 10–100 employees
-MEMS Process Flow Documentation Sputtering Nanofabrication Optics Semiconductor Devices Photolithography Characterization Research Photonics
+Good Lab Practice Nanofabrication Research Optoelectronics Optics SEM Characterization Photonics Sputtering Thin Films
 Apply
 #LI-DNI Simular GTM Intern, Content &amp; Distribution
 Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
@@ -133,14 +133,14 @@ Remote Palo Alto, California, United States Posted 30+ days ago
 Go-to-Market
 AI
 Series A, 10–100 employees
-Motion Graphics Marketing Strategy Organizing Newsletters Artificial Intelligence Video Editing
+Organizing Motion Graphics Newsletters Video Editing Marketing Strategy Artificial Intelligence
 Apply
 #LI-DNI Deep Infra Software Engineer Intern (Europe)
 Remote Posted 30+ days ago
 Engineering
 AI
 Seed, 10–100 employees
-NumPy SciPy Pandas Machine Learning TensorFlow PyTorch Version Control Systems Git Artificial Intelligence Algorithms and Data Structures
+Pandas Git Machine Learning Cross-functional Team Leadership Version Control Systems SciPy Design Patterns NumPy PyTorch Algorithms and Data Structures
 Apply
 #LI-DNI Singularity Defense Mechanical Engineer - Co-op
 Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
@@ -149,7 +149,7 @@ Gardena, CA Posted 30+ days ago
 Mechanical
 Defense &amp; Space, Manufacturing
 Series A, 10–100 employees
-PTC Creo NX Prototyping Aerospace CAD SolidWorks
+Prototyping Aerospace NX SolidWorks PTC Creo CAD
 Apply
 Show more jobs Back to top
 Share these results

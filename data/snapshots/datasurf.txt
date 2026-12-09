@@ -61,7 +61,7 @@ DataSURF Projects: Summer 2026
 Independent Research Project as Capstone
 Main content start
 Data Science Undergraduate Research Focus
-Data Science Undergraduate Research Focus (DataSURF) is a 10-week, in-person summer program that connects undergraduate students with faculty across campus conducting research involving data science. The 2026 program will run from June 22 to August 28, offering hands-on experience in applying data-driven methods to real-world projects.&nbsp;
+Data Science Undergraduate Research Focus (DataSURF) is a 10-week, in-person summer program that connects undergraduate students with faculty across campus who are conducting research involving data science. The 2027 program will run from June 21 to August 27, offering hands-on experience in applying data-driven methods to real-world projects.&nbsp;
 Please note: DataSURF was previously known as the Summer Undergraduate Research Program through the Statistics Department (SURP-Stats). The new name reflects our expanded project areas and audience across the data science community.
 [DataSURF] is a summer program where undergraduates work with faculty mentors on research in data science or statistics. I’d recommend it to students curious about any kind of quantitative research in general. It’s a great way to gain hands-on experience, learn new methods, and build connections with faculty and peers.
 2024 Participant

@@ -102,6 +102,11 @@ Makeathon 9.0
 JAN 30 - 31
 Patiala, Punjab, IN
 In-Person Hardware Beginner AI
+College Station , TX
+TAMUhack 2027
+JAN 30 - 31
+College Station, TX, US
+In-Person
 Vestal , NY
 HackBU
 JAN 30 - 31
@@ -121,11 +126,6 @@ Providence , RI
 Hack@Brown 2027
 FEB 05 - 07
 Providence, RI, US
-In-Person
-Thrissur , Kerala
-BeachHack Season 8
-FEB 05 - 07
-Thrissur, Kerala, IN
 In-Person
 24 upcoming and 24 past events shown
 Location data © OpenStreetMap contributors

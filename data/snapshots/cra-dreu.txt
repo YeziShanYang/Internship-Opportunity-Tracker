@@ -1,4 +1,4 @@
-Distributed Research Experiences for Undergraduates (DREU) - CRA-WP
+U.S. National Science Foundation Distributed Research Experiences for Undergraduates (NSF DREU) - CRA-WP
 Widening participation and improving access, opportunities, and positive experiences for all individuals in computing research and education. Link to Facebook
 Link to LinkedIn
 Link to Mail
@@ -50,9 +50,9 @@ Volunteer
 Search
 Menu
 Menu
-CRA-WP Distributed Research Experiences for Undergraduates (DREU)
+U.S. National Science Foundation Distributed Research Experiences for Undergraduates (NSF DREU)
 Interested in DREU for Summer 2027?
-Student and mentor applications are expected to open in late fall or winter.
+Student and mentor applications are expected to open soon.
 Complete our interest form to receive an email when applications go live.
 Get Notified When Applications Open
 RESOURCES +
@@ -66,60 +66,89 @@ Students
 Mentors
 Student Milestones
 Mentor Milestones
-The CRA-WP Distributed Research Experiences for Undergraduates (DREU) program offers a unique opportunity for undergraduate students to immerse themselves in computing research and gain firsthand experience working with faculty mentors at institutions across the U.S. This 10-week summer program helps students explore what graduate school is like, while mentors support the next generation of researchers within the computing field.
+The U.S. National Science Foundation Distributed Research Experiences for Undergraduates (NSF DREU) program connects undergraduate students with experienced computing researchers for paid, 10-week summer research experiences.
+Students work on meaningful research projects, receive guidance from experienced mentors, and join a national community of undergraduate researchers. Through hands-on research, professional development, and collaboration, participants develop new skills and explore opportunities for graduate study and careers in computing research.
+No prior research experience is required.
+Implementation Instructions: Retain the Students, Mentors, Student Milestones, and Mentor Milestones navigation buttons in their existing locations.
 Program Mission
-CRA-WP DREU provides research experiences for undergraduate students early in their academic careers, supporting their interest in advanced study and careers in computing research, and education. The program connects students with mentors to develop research skills and gain valuable experience in the field.
-DREU participants are encouraged to develop their skills, explore potential career paths, and form meaningful relationships with faculty and graduate students.
-In 2026, DREU expands to include coordinated research opportunities in Artificial Intelligence (AI) and Quantum Information Science (QIS) , building on the program’s distributed model with shared cohort experiences and specialized programming.
-AI & Quantum Opportunities in DREU
-In 2026, the CRA-WP DREU program expands to include coordinated research opportunities in two emerging areas: Artificial Intelligence (AI) and Quantum Information Science (QIS).
-These opportunities build on the core DREU model—placing students in full-time, mentored research experiences—while adding a centrally coordinated national cohort experience that connects participants across institutions.
+NSF DREU expands access to undergraduate computing research and helps prepare the next generation of computing researchers.
+By connecting students with research mentors at institutions across the United States, the program provides opportunities that students may not otherwise have access to at their home institutions.
+With anticipated new NSF funding, NSF DREU plans to expand in 2027 to support 200 undergraduate researchers, including a goal of engaging 40–60 community college students. This planned expansion will help strengthen the nation&#8217;s computing research workforce in areas of national importance.
+Research Opportunities in Computing
+Research Opportunities in Computing
+For summer 2027, NSF DREU plans to offer opportunities to explore research in areas of national importance to computing science and engineering.
 Artificial Intelligence (AI)
-DREU opportunities in Artificial Intelligence combine immersive research placements with a shared cohort experience designed to support students exploring research in areas such as machine learning, trustworthy AI, and AI systems.
+Explore research in areas such as machine learning, trustworthy AI, and AI systems.
 Quantum Information Science (QIS)
-DREU opportunities in Quantum Information Science combine immersive research placements with a shared cohort experience designed to support students exploring research in areas such as quantum algorithms, systems, and hybrid quantum-classical approaches.
-Additional opportunity:
-Travel support to attend IEEE Quantum Week (September 13–18, 2026)
-Engagement with the broader quantum research community
-How this fits within DREU
-All students—whether participating in AI, Quantum, or other DREU placements—engage in full-time research with faculty mentors.
-AI and Quantum opportunities offer an additional layer of coordination and community through shared cohort experiences, while maintaining the core strengths of the DREU program.
+Explore research in areas such as quantum algorithms, quantum computing systems, and hybrid quantum-classical approaches.
+Other Computing Research Areas
+Explore opportunities in cybersecurity, next-generation networks, and other priority areas of the NSF Directorate for Computer and Information Science and Engineering (CISE).
+Students are matched with research mentors based on their interests, academic preparation, and available research opportunities. All participants benefit from hands-on research, structured mentorship, and a national cohort experience.
 Who Can Participate?
 Who Can Participate?
-Undergraduate Students:
-Open to students from U.S. institutions (priority given to those in computer science, computer engineering, or related fields).
-Open to U.S. citizens, permanent residents, and nationals.
-Students do not need prior research experience to apply.
-Faculty Mentors:
-Eligible mentors come from a broad range of institutions, including PhD-granting universities, liberal arts colleges, and minority-serving institutions.
-Mentors collaborate with students on research projects and help them build confidence and skills for future academic pursuits.
-What is an undergraduate student?
-An undergraduate student is a student who is enrolled in a degree program (part-time or full-time) leading to a baccalaureate or associate degree. Students who are transferring from one college or university to another and are enrolled at neither institution during the intervening summer may participate. High school graduates who have been accepted at an undergraduate institution but who have not yet started their undergraduate study are also eligible to participate. Students who have received their bachelor&#8217;s degrees and are no longer enrolled as undergraduates are generally not eligible to participate.
+Undergraduate Students
+Students pursuing undergraduate degrees at community colleges, four-year colleges, and universities in the United States and its territories.
+U.S. citizens, permanent residents, and nationals.
+Students with or without prior research experience.
+Community college students and students attending institutions with limited research opportunities are especially encouraged to apply.
+Learn more about student eligibility and application requirements.
+Research Mentors
+Faculty and researchers at U.S. universities and national laboratories conducting research in AI, QIS, cybersecurity, networking, or related computing research areas.
+Mentors who can provide a supportive, active research environment for undergraduate students.
+Learn more about mentor eligibility and participation requirements.
+Implementation Instructions:
+Retain the existing formal definition of an undergraduate student below this section, subject to the eligibility confirmation in the prelaunch checklist.
+Detailed eligibility requirements, including the research group staffing requirement for mentors, will appear on the dedicated Students and Mentors pages.
 Program Benefits and Key Features
 Program Benefits and Key Features
-Stipend and Support:
-Students earn $9,000 for 10 weeks of research.
-Additional support covers relocation expenses to the mentor&#8217;s institution.
-Collaborative Experience:
-Participants work alongside faculty mentors and graduate students, gaining a deeper understanding of academic research and networking with the research community.
-Opportunities to participate in coordinated, cohort-based research experiences in emerging areas such as AI and quantum computing.
-What to Expect from CRA-WP DREU
-What to Expect from CRA-WP DREU
-This program provides:
-A chance for students to explore computing research and discover if graduate school is the right path for them.
-An opportunity for faculty mentors to develop future researchers and promote diversity in the field.
-Valuable connections that students can leverage as they pursue graduate admissions, fellowships, and other career goals.
-Some students will also participate in cohort-based experiences in AI or Quantum Information Science, connecting them with peers and programming across institutions.
+Anticipated Financial Support
+A $9,000 stipend for 10 weeks of full-time summer research.
+Up to $1,000 in additional support for eligible relocation and conference travel expenses.
+Hands-On Research
+Contribute to an active computing research project.
+Develop technical, problem-solving, collaboration, and communication skills.
+Gain experience with the research process, from exploring questions to analyzing and presenting results.
+Structured Mentorship
+Receive guidance from an experienced research mentor.
+Participate in research group meetings and collaborate with graduate students and other researchers.
+Build relationships that can support your future academic and professional development.
+National Research Community
+Connect with undergraduate researchers across the United States.
+Participate in weekly research skills and research discussion sessions.
+Explore graduate school and computing research career pathways.
+Share your research at a culminating virtual symposium.
+What to Expect from NSF DREU
+What to Expect from NSF DREU
+Research is a process of asking questions, exploring ideas, testing approaches, and learning from results. You don&#8217;t need to arrive knowing all the answers.
+During your 10-week research experience, you&#8217;ll work alongside experienced researchers who will help you develop your skills, navigate challenges, and contribute to a research project.
+You&#8217;ll also connect with a national community of undergraduate researchers, sharing experiences and learning about computing research beyond your own project.
+Whether you&#8217;re considering graduate school, exploring a career in computing research, or simply curious about what research involves, NSF DREU offers an opportunity to discover what&#8217;s possible.
+Student Spotlights
+Explore the NSF DREU Experience
+What is it like to spend a summer doing computing research?
+Hear directly from past participants about their research projects, the challenges they encountered, the mentorship they received, and how their experiences helped shape their academic and career interests.
+Finding Her Path to Research: Summer Malik’s DREU Experience
+Exploring quantum computing and discovering a path toward graduate school.
+Charting a New Course in Quantum Computing: Vincent Sanchez’s DREU Experience
+Developing research skills and contributing to an academic paper.
+The Power of Mentorship: Isabella Morgan’s DREU Experience
+Discovering the impact of supportive research mentorship.
 Program History and Support
 Program History and Support
-CRA-WP DREU is led by the CRA-Widening Participation (CRA-WP) committee and funded by the U.S. National Science Foundation.
-With nearly 30 years of experience, DREU has connected thousands of students with meaningful research opportunities.
+Established in 1994, the program has connected undergraduate students with computing research mentors for more than three decades.
+Since its inception, the program has supported 1,190 undergraduate students from more than 350 institutions and engaged 437 research mentors.
+The 2027 NSF DREU program is being developed through a partnership between Trivium Consulting and the Computing Research Association&#8217;s Committee on Widening Participation (CRA-WP), with anticipated funding from the U.S. National Science Foundation.
 Learn More
 Learn More
-Ready to dive deeper into the details? Visit our dedicated pages:
-For Students : Learn more about eligibility, application tips, and what to expect from the experience.
-For Mentors: Explore mentoring opportunities and learn how to get involved in this impactful program.
-For further questions, contact us at dreu@cra.org .
+Interested in participating as a student?
+Explore eligibility requirements, application instructions, and what to expect from your summer research experience.
+Learn More for Students
+Interested in becoming a research mentor? Save
+Learn about mentor eligibility, participation expectations, and how to apply.
+Learn More for Mentors
+For questions, contact dreu@cra.org.
+NSF Funding Status
+Summer 2027 research placements and associated student financial support are contingent upon anticipated funding from the U.S. National Science Foundation.
 Past Participants
 2026
 DREU-AI

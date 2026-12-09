@@ -52,95 +52,90 @@ Sun, Dec 6 · 12:00 PM PST LIVE
 Santa Clara Convention Center
 From December 6–9, IEEE Humanoids 2026 will bring leading robotics researchers, engineers, and industry innovators together for talks, demos, workshops, debates, and competitions, including the NIST Humanoid Benchmark Challenge. Keynotes will feature leaders such as RJ Scaringe, CEO of Mind Robotics and Rivian, Disney Robotics Research Director Moritz Bächer, and Zhejiang University professor Rong Xiong.
 Dec 8
-Monetize 16
-Tue, Dec 8 · 8:00 AM PST LIVE
-Mission Bay Conference Center
-Monetize 16 will bring CFOs, CIOs, finance leaders, investors, and product executives together to examine how AI will reshape finance systems, costs, controls, and pricing. CEOs of established financial software companies, AI-native founders, and customers running their products in production will share practical perspectives on the decisions ahead.
-Dec 8
 Immerse Global Summit - Healthcare Edition AI Track and XR Track
 Tue, Dec 8 · 9:00 AM PST LIVE
 360 Spear St
 The Immerse Global Summit Healthcare Edition will connect clinicians, health system leaders, and XR/AI solution providers around deployment-ready case studies, measurable ROI, and real-world care delivery. Produced by the VR/AR Association and Applied AI Association, whose global community includes 80,000+ professionals, the two-day program will feature clinical XR and applied AI tracks.
-Dec 8
-Women Pushing Innovation: Demo Table Request
-Tue, Dec 8 · 10:00 AM PST LIVE
-Snowflake
-SUCCESS LOOKS LIKE HER will spotlight 100 nominated women founders, investors, executives, and community leaders shaping innovation, with keynotes from Emmeline Ventures’ Naseem Sayani and Cheryl Edison, a moderated panel, filmed stories, and networking. Hosted by Funding Breakthrough Lab, a no-equity nonprofit pre-accelerator with a community of 25,000+ subscribers, the summit will also feature founder demo tables and prizes.
-Dec 8
-Success Looks Like Her: Women Pushing Innovation Summit
-Tue, Dec 8 · 10:00 AM PST LIVE
-135 Constitution Dr
-SUCCESS LOOKS LIKE HER will bring together 100 nominated women founders, investors, executives, and community leaders to share stories, build connections, and spotlight women shaping innovation. The program will feature keynotes from Emmeline Ventures’ Naseem Sayani and Cheryl Edison, a panel moderated by Holly Uber, founder showcases, and filmed interviews; the summit is hosted by Breakthrough Lab, a 501(c)(3) nonprofit pre-accelerator.
-Dec 8
-Building the Agentic Economy: The Black Friday Test for AI Shopping - by FCIB (fka SVB) &amp; Fintechnize
-Tue, Dec 8 · 11:00 AM PST LIVE
+Dec 9
+NeurIPS 2026 - The Fortieth Annual Conference on Neural Information Processing Systems
+Wed, Dec 9 · 6:00 AM PST LIVE
+NeurIPS Conference Venue
+The Fortieth Annual Conference on Neural Information Processing Systems will bring together leading researchers and practitioners to discuss cutting-edge advances in deep learning, machine learning, and AI. Top-tier academics and industry experts will showcase groundbreaking work spanning neural architectures, optimization, and real-world applications.
+Dec 9
+AI INFRA SUMMIT
+Wed, Dec 9 · 8:00 AM PST LIVE
+The Midway
+Ignite GTM will organize an AI infrastructure event, promoted in collaboration with our meetup group; registration will be required to attend.
+Dec 9
+AI INFRA SUMMIT 6
+Wed, Dec 9 · 8:30 AM PST LIVE
 San Francisco, CA
-Fintechnize and First Citizens Innovation Banking will examine how AI agents are reshaping commerce and payments, using Black Friday and Cyber Monday as a real-world test before looking at startup opportunities and the Q4 2026 fintech outlook. Speakers will include Tether Capital Partner and Verda Ventures General Partner Alex Witt, and Merit Systems growth leader and AI Assistant Commerce Report author David Pawlan.
-Dec 8
-Congress Deep Dive
-Tue, Dec 8 · 2:00 PM PST
-421 Tehama St
-POPVOX founder Marci Harris, a former congressional staffer who works to strengthen Congress’s technological capacity, will offer an insider’s perspective on the 120th Congress and how major legislation takes shape. In a talk and fireside chat moderated by Aviv Ovadya, founder and CEO of the AI &amp; Democracy Foundation, the discussion will explore how technology builders and AI policy experts can engage effectively.
-Dec 8
-SPC Post Training Forum: Fireside w/ Harvey CRO, Adam Sadovsky
-Tue, Dec 8 · 2:30 PM PST
+AI INFRA SUMMIT 6 will bring enterprise leaders alongside neocloud and inference operators, silicon and systems experts, and builders across networking, storage, power, and data centers to tackle the path from AI pilots to production. Sessions will explore agent-ready infrastructure, inference economics, security and governance, ROI, and the organizational changes needed to make AI deliver value.
+Dec 9
+AI Builder Tour with Bluehost, $30000 awards
+Wed, Dec 9 · 9:00 AM PST LIVE
 San Francisco, CA
-Harvey Chief Research Officer Adam Sadovsky will discuss how to advance legal AI beyond benchmark performance, covering lawyer-workflow data, high-stakes evaluation, and post-training strategies. A former Microsoft AI CVP and Google DeepMind distinguished software engineer, he’ll be in conversation with Whitney AI CTO Nick Mecklenburg.
-Dec 8
-Canva Demo Day
-Tue, Dec 8 · 3:00 PM PST
-Corgi Cafe
-Canva co-founder and Chief Product Officer Cameron Adams will demo Canva’s newly rebuilt AI experience, followed by hands-on experimentation and office hours for founders, designers, marketers, and creators. Attendees will also receive three free months of Canva Pro and can enjoy complimentary drinks, pastries, and exclusive Canva x Corgi merch.
-Dec 8
-eWEAR Seminar: AI-XR Co-Scientist
-Tue, Dec 8 · 3:00 PM PST
-Spilker
-Professor Mengdi Wang of Princeton will present LabOS, an AI co-scientist that combines multimodal AI, smart glasses, and robotics to support scientists during real-world experiments. Drawing on her expertise in machine learning, reinforcement learning, and AI for science, she will highlight applications in cancer immunotherapy, stem-cell engineering, and materials science.
-Dec 8
-Berkeley Haas VC Speaker Series | Session 6: Founder &amp; Funder: Building Physical AI and Investing in the New Economy
-Tue, Dec 8 · 4:00 PM PST
-Chou Hall
-Foundry Robotics CEO Adarsh Kulkarni, an ex-Scale AI founder whose company recently raised an oversubscribed $100M Series A, will discuss fundraising, investor partnerships, and the future of physical AI. LEAP Global Partners founder and managing partner Roman Leal, a CFA charterholder with experience at PayPal and Goldman Sachs, will share how he evaluates fintech investments and built his fund; both sessions will include audience Q&amp;A.
-Dec 8
-Why Private AI? ~ Networking Event
-Tue, Dec 8 · 4:00 PM PST
-NetApp
-A private AI panel will explore how enterprises can place AI workloads across cloud and on-premises environments, manage costs and sensitive data, and build AI factories that deliver measurable results. The discussion will bring together industry professionals to examine the roles of compute, networking, storage, software, and data governance.
-Dec 8
-CITRIS Tech Policy Conversation: Governing AI Safety, Catastrophic Risk, and Public Harms
-Tue, Dec 8 · 4:00 PM PST
-Sutardja Dai Hall
-CITRIS’s Tech Policy Conversation will bring California State CIO Chris Given, CITRIS Executive Director Camille Crittenden, and experts from government, industry, labor, civil society, and academia together to examine AI safety and accountability, from frontier AI legislation to algorithmic bias and children’s online safety. The program will also feature university tech-policy lightning talks and a student research poster showcase.
-Dec 8
-Agentic AI Year in Review
-Tue, Dec 8 · 5:00 PM PST
-GitHub
-The Agentic AI year-in-review will explore the leading trends of 2026 and predictions for 2027. Perspectives will come from Shruti Merchant, Partner at Pear VC; Tabish Gilani, Product Growth Partner at a16z Speedrun; and Tracy Rubin, Partner at Cooley LLP.
-Dec 8
-Beyond Words: Building Voice AI People Can Trust
-Tue, Dec 8 · 5:00 PM PST
+AI builders, entrepreneurs, developers, and creators will explore real-world showcases, hands-on workshops, and expert discussions on building, hosting, and scaling AI projects. Bluehost leaders Salim Ali, Antonis Papatsaras, and Vishwa Shroff, alongside Build First’s Ana Ramdas, will share insights as attendees compete for a share of $30,000 in awards.
+Dec 9
+Small Business AI Builder Event
+Wed, Dec 9 · 9:00 AM PST LIVE
+The Avalon
+Small businesses and AI builders will turn ideas into actionable plans through live demos, hands-on workshops, expert feedback, and networking.
+Dec 9
+GEO Conference San Francisco
+Wed, Dec 9 · 9:30 AM PST LIVE
+KOHO
+The Official GEO Conference will focus on Generative Engine Optimization and the labs shaping how AI search works. On December 9, 2026, it will bring attention to the strategies and technologies influencing the field.
+Dec 9
+SF Cowork + Vibecode with Base44
+Wed, Dec 9 · 12:00 PM PST LIVE
+San Francisco, CA
+AI Snack Club and Base44 will host a coworking day for female founders, builders, and operators, featuring focused work time, optional hands-on AI workshops, lunch, and peer connection. Attendees will include women shipping products, raising rounds, and exploring practical AI skills.
+Dec 9
+INFERENCE: DECEMBER // Cowork &amp; Chill
+Wed, Dec 9 · 2:00 PM PST LIVE
+8 California St floor 2
+Every second Wednesday, Inference will host a relaxed afternoon of coworking, conversation, and community activities, with desks, Wi‑Fi, drinks, coffee, and ping pong available. The event is hosted by the team behind an API platform that helps developers run and route open-source AI models in production.
+Dec 9
+AI robotics open house at Intrinsic
+Wed, Dec 9 · 3:00 PM PST
+Mountain View, CA
+Intrinsic, Google’s AI robotics group, and Trinity Automation will host CNC shop owners, operators, and manufacturing leaders for live demos and expert insights on making high-mix production automation practical. Attendees will explore AI-powered CNC machine tending and electronics assembly, hear customer experiences, and connect with industry experts.
+Dec 9
+Climate x AI
+Wed, Dec 9 · 4:00 PM PST
+San Francisco, CA
+The Climate x AI gathering will feature a fireside chat with Pyka CEO Michael Norcia on AI perception and vision, drawing on Pyka’s work developing autonomous electric aircraft for crop protection and cargo transport. Climate investors Climate Capital, Resilient Systems Capital, and Prelude Ventures, alongside global law firm Goodwin, will bring founders, investors, and industry leaders together for discussion and networking.
+Dec 9
+Personal AI Agents Builders Meetup # 6
+Wed, Dec 9 · 4:00 PM PST
+San Francisco, CA
+A selective meetup for personal AI agent builders will offer a chance to exchange insights and explore the field’s latest ideas. Attendees must be 21 or older and bring valid ID.
+Dec 9
+Claude x Sim Hackathon
+Wed, Dec 9 · 4:00 PM PST
+80 Langton St
+Builders will spend a day creating AI agents and workflows with Claude API credits, competing for prizes judged by founders and engineers from Sim and Anthropic. The hackathon is backed by Sim, a Y Combinator company used by 100,000+ builders, and Anthropic, the AI safety and research company behind Claude.
+Dec 9
+Design Chat with John Bai, SpaceXSI
+Wed, Dec 9 · 4:30 PM PST
+San Francisco, CA
+South Park Commons’ Design Chat will feature John Bai, a SpaceXSI product designer shaping AI-native experiences across Grok Bot, X, and Cursor, with a decade of experience at Plaid, Lyft, and Dropbox. A RISD graduate, he’ll discuss how emerging tools are changing product design’s craft and process.
+Dec 9
+People, Pinot &amp; AI: For People Leaders
+Wed, Dec 9 · 5:00 PM PST
+San Francisco, CA
+People and Talent leaders and founders from companies with 50+ employees will gather for wine, light bites, and candid conversations about building hiring trust in the age of AI. Talent AI Lounge will host alongside sponsors Certn, Rollcall.work, and Alliant/Nava Benefits, with community partners Givelink and Founders Foundry.
+Dec 9
+SF Tech Holiday Party: AI, Physical AI, Robotics - Angel Launch Partner
+Wed, Dec 9 · 5:00 PM PST
 Tesla San Francisco - Van Ness
-Modulate Voice AI will bring founders, engineers, and product leaders together for networking and a panel on building voice AI that understands real conversations, responds in real time, and keeps people safe. The discussion will focus on the trust this next generation of voice technology needs to earn.
-Dec 8
-Agentic AI in the Wild: Software Factory Engineering
-Tue, Dec 8 · 5:00 PM PST
-Bright Data
-Engineering leaders from OpenAI, GitHub Next, Qodo, and the MCP community will explore how to build and measure software factories powered by coding agents, from background-agent trust and code verification to open models, security, and observability. The evening will feature a technical panel, audience Q&amp;A, and live demos of agentic code review and quality gates.
-Dec 8
-Foundry Live Year in Review
-Tue, Dec 8 · 5:00 PM PST
-GitHub
-Foundry Live’s year-in-review will explore the top Agentic AI trends of 2026 and predictions for 2027, with a panel, networking, and opportunities to demo. Speakers will be announced.
-Dec 8
-HackwithBay 5.0
-Tue, Dec 8 · 5:00 PM PST
-San Francisco, CA
-HackwithBay 5.0 will bring developers, designers, and idea-makers together for an eight-hour hackathon focused on building thoughtful productivity agents, with expert mentorship, prizes, and demos from the top five teams. Attendees must be 18 or older and bring a physical government-issued photo ID.
-Dec 8
-Mahjong Party for AI Builders
-Tue, Dec 8 · 5:00 PM PST
-San Francisco, CA
-AI builders will explore mahjong through tutorials and open play, share bites, and connect over emerging AI ideas. The evening is hosted by Workato, an Enterprise MCP company with a decade of integration expertise across 14,000+ applications.
+The Founder &amp; Investor Holiday Networking Event will bring together startup founders, VCs, angel investors, and technology executives for holiday fare, conversations on robots and physical AI, a VC fireside chat, and a founder panel. Speakers will include Vine Ventures Founder and Managing Partner Evelyn Y.K. Lee, Cisco’s Preethy Padmanabhan, and founders from ASAN, NuPort Robotics, and RocketPlan.
+Dec 9
+Amplify Holiday Mixer: What&#x27;s Cooking for 2027?
+Wed, Dec 9 · 5:00 PM PST
+Capgemini AIE - San Francisco
+The Amplify network of startups, venture capitalists, clients, and ecosystem partners will ring in the new year with a culinary-themed mixer featuring discussions on agents in 2027. The evening will also include themed food and drinks, Amplify swag, and DJs.
 Dec 10
 Built for ChatGPT Hackathon
 Thu, Dec 10 · 9:00 AM PST

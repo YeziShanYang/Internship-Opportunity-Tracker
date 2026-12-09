@@ -91,8 +91,8 @@ Internship
 Big Data &#x2022; Fintech &#x2022; Information Technology &#x2022; Business Intelligence &#x2022; Financial Services &#x2022; Cybersecurity &#x2022; Big Data Analytics
 Paid 12-week internship reviewing and normalizing driving violation data, researching state and local statutes, classifying DMV values, and updating coverage information in the system of record. The intern will support data accuracy for insurance products through research, basic data querying, and collaboration with data, technology, sales, and acquisition teams. This is a hybrid role requiring at least two days per week in a TransUnion office.
 New
-Cut your apply time in half.
-Use our AI Assistant to automatically fill your job applications.
+Track Smarter, Apply Better.
+Ditch the spreadsheets. Organize your job search with our free Application Tracker.
 Use For Free
 BAE Systems, Inc.
 Customer Analyst Intern - Summer 2027
@@ -146,19 +146,17 @@ Information Technology &#x2022; Software &#x2022; Financial Services &#x2022; Qu
 As a PhD intern, you will develop and test trading strategies, perform statistical analysis, and collaborate with senior researchers.
 Top Skills:
 C&#x2B;&#x2B; Python R
-CrowdStrike
-Sales Data Analytics Explorer Intern
+IDeaS
+Marketing Analytics Intern
 One Month Ago Saved
 Hybrid
-2 Locations
-20-25 Hourly
+Bloomington, MN, USA
 Internship
-20-25 Hourly
 Internship
-Cloud &#x2022; Computer Vision &#x2022; Information Technology &#x2022; Sales &#x2022; Security &#x2022; Cybersecurity
-Supports Sales Excellence through data analysis, reporting, CRM data quality, dashboard maintenance, and business intelligence. Partners with sales leaders to define key metrics, standardize datasets, identify discrepancies, and develop Tableau dashboards. Handles ad hoc analytics requests and transforms sales data into actionable insights. The internship requires strong analytical, communication, organizational, and collaboration skills, along with proficiency in office productivity tools and a willingness to use AI technologies.
+Software &#x2022; Analytics &#x2022; Hospitality
+Supports cross-channel marketing attribution and influence modeling by documenting data sources, defining business rules, mapping and normalizing interaction data, testing reporting prototypes, and recommending implementation steps. The intern also assists with AWS marketing data organization, segmentation research, data hygiene, process documentation, and stakeholder communications. The role requires analytical thinking, thorough documentation, clear communication, and collaboration across marketing and technical teams.
 Top Skills:
-Artificial Intelligence Business Intelligence Clari CRM Domo Google Apps Google Sheets Excel Microsoft Office Suite Power BI Salesforce SQL Tableau
+AWS Data Modeling Data Visualization Hubspot Marketing Automation Salesforce Spreadsheets SQL
 1
 2
 3
@@ -166,7 +164,7 @@ Artificial Intelligence Business Intelligence Clari CRM Domo Google Apps Google 
 5
 ...
 ...
-42
+43
 Let Your Resume Do The Work
 Upload your resume to be matched with jobs you're a great fit for.
 All Filters
