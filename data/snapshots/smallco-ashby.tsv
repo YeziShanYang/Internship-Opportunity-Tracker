@@ -51,7 +51,6 @@ gritt
 hadrian-automation
 helion
 heliux
-human-computer-lab
 ibotta
 kognitos
 kos.ai
@@ -223,6 +222,7 @@ base-power	Deployments Engineering Intern @ Austin, TX	Type=Intern; URL=https://
 base-power	Deployments Operations Intern @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/base-power/7be0dc29-e42c-4a1f-8512-fd94c13aabf2
 base-power	Design Intern @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/base-power/5edd4bd5-ed18-4bb6-bad4-ab67d95f00bd
 base-power	Electrical Engineering Intern @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/base-power/7284737d-7e04-43e0-af1f-858103f64e97
+base-power	Embedded Software Engineering Intern @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/base-power/a8ee9a66-e90b-42c2-a4a2-28d997c3e8c7
 base-power	Finance & Business Operations, MBA Intern @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/base-power/35b85c17-d6bc-4645-83f0-782049febce7
 base-power	Growth Intern @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/base-power/21470d4f-c3bd-4e04-a15a-2b45f8fe7b64
 base-power	Hardware Engineering Intern @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/base-power/f22cee0e-55d9-42cd-806e-1c1fc7217770
@@ -234,11 +234,12 @@ base-power	Manufacturing Engineering Intern @ Austin, TX	Type=Intern; URL=https:
 base-power	Manufacturing Test Engineering Intern @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/base-power/0594dd17-1291-4802-90fb-14e0d775d2d6
 base-power	Material Planning Intern @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/base-power/8546526d-e545-48b4-8537-0bc85e986f93
 base-power	Mechanical Engineering Intern @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/base-power/717274d7-09dc-4176-b307-07301074b87f
-base-power	Member Experience (New Grad) @ Austin, TX	Type=FullTime; URL=https://jobs.ashbyhq.com/base-power/92fa7a4e-cf9f-47f6-834b-037d047d376a
 base-power	Member Experience Intern @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/base-power/bef96e47-d08d-4717-a2be-28975b367a89
 base-power	Organic Social Content Intern @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/base-power/c52ee85f-368f-4fdf-ad6d-b44b5c4a9977
 base-power	Power Systems Engineering Intern @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/base-power/8397f115-7806-4911-a12b-6231852c3443
+base-power	Quantitative Developer Intern @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/base-power/b6b2332e-1226-4575-b2c9-9e5258f2540e
 base-power	Sales Intern @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/base-power/fe71e011-a23a-4651-8f8a-9c0fcb5f1f22
+base-power	Software Engineering Intern @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/base-power/5353ea33-57d4-46fa-9a96-e392a3f841bc
 base-power	Supplier Industrialization Engineering Intern @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/base-power/aaf3b9dc-e691-44db-9281-fd9ddcbd07e9
 base-power	Supply Chain Intern - Procurement @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/base-power/61f6d0de-3a8e-4c53-90bc-eb5a9f890de9
 base-power	Supply Chain Tooling Engineer Intern @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/base-power/7fce3b16-c132-453b-a836-a3bcbd21abd2
@@ -339,13 +340,6 @@ helion	Electrical Engineering Summer 2027 Intern @ Everett, WA	Type=Intern; URL=
 helion	Plasma Diagnostics Summer 2027 Intern @ Everett, WA	Type=Intern; URL=https://jobs.ashbyhq.com/helion/fdf8229e-34e4-45f2-b97e-57d056f46a31
 heliux	Software Engineer (Internship, Spring 2027) @ San Francisco, CA (HQ)	Type=Intern; URL=https://jobs.ashbyhq.com/heliux/c71c0650-b6f7-491f-b291-6b280f58ee9c
 heliux	Software Engineer (Internship, Summer 2027) @ San Francisco, CA (HQ)	Type=Intern; URL=https://jobs.ashbyhq.com/heliux/ff2b6f4b-00d0-4afe-b4f5-2dbf443409ef
-human-computer-lab	Chief of Staff Intern @ San Francisco	Type=FullTime; URL=https://jobs.ashbyhq.com/human-computer-lab/3c90a785-f886-4b51-9546-f10da1d21445
-human-computer-lab	Growth @ San Francisco	Type=Intern; URL=https://jobs.ashbyhq.com/human-computer-lab/d00556eb-3be0-4b51-be43-4a4084e505a1
-human-computer-lab	Intern - Controls Engineer @ San Francisco	Type=Intern; URL=https://jobs.ashbyhq.com/human-computer-lab/3ceb956a-f231-4238-bb2e-365515b930a7
-human-computer-lab	Intern - Electrical Engineer @ San Francisco	Type=Intern; URL=https://jobs.ashbyhq.com/human-computer-lab/004ff3a2-7e38-4959-8bd7-48489cbc78f4
-human-computer-lab	Intern - Industrial Designer @ San Francisco	Type=Intern; URL=https://jobs.ashbyhq.com/human-computer-lab/9aa0a361-9807-404b-a87e-1460699a296d
-human-computer-lab	Intern - Mechanical Engineer @ San Francisco	Type=Intern; URL=https://jobs.ashbyhq.com/human-computer-lab/63a06836-54f4-4475-9e03-007ce5afc04c
-human-computer-lab	Intern - Software/ML Engineer @ San Francisco	Type=Intern; URL=https://jobs.ashbyhq.com/human-computer-lab/7d13ae27-1f02-4d9b-8d39-e3d9d67df705
 ibotta	Accounting Intern @ Hybrid - Denver	Type=FullTime; URL=https://jobs.ashbyhq.com/ibotta/f8880452-62af-4b0d-96ab-6e0943dd4fbf
 ibotta	Business Development Intern @ Hybrid - Denver	Type=FullTime; URL=https://jobs.ashbyhq.com/ibotta/380e4faa-7142-48b8-a926-83f52632b6e4
 ibotta	Business Intelligence Intern @ Hybrid - Denver	Type=FullTime; URL=https://jobs.ashbyhq.com/ibotta/3a27a6fc-5d2c-4b88-8b19-8f9f7094f899
@@ -384,7 +378,13 @@ periodic-labs	Research Intern, Thin Films @ Menlo Park, CA	Type=Intern; URL=http
 perplexity	Internship - Search Backend Infra Engineer @ Belgrade	Type=FullTime; URL=https://jobs.ashbyhq.com/Perplexity/be94e89b-89d5-4f2a-a58b-7929c8d97f92
 perplexity	Internship - Search Machine Learning Engineer @ Belgrade	Type=FullTime; URL=https://jobs.ashbyhq.com/Perplexity/9246cf02-26fd-4ae8-90c5-639c6e85e9e2
 perplexity	Member of Technical Staff (New Grad) @ San Francisco	Type=FullTime; URL=https://jobs.ashbyhq.com/Perplexity/5a4cec8b-5688-497c-a5ec-884f75d09511
-persona.ai	Intern, Manipulation Engineer @ Houston, TX	Type=FullTime; URL=https://jobs.ashbyhq.com/persona.ai/1e8d195c-e28e-423d-a06a-9eeb401ed4fc
+persona.ai	Intern, Data Collection Engineer @ Houston, TX	Type=Intern; URL=https://jobs.ashbyhq.com/persona.ai/bc92ddf0-dbdf-4a4f-af0b-6f321005eff5
+persona.ai	Intern, Electrical Engineer @ Pensacola, FL or Houston, TX	Type=Intern; URL=https://jobs.ashbyhq.com/persona.ai/a68c0823-0b61-4741-9fbc-a1f6d701e4ed
+persona.ai	Intern, Machine Learning Engineer @ Houston, TX	Type=Intern; URL=https://jobs.ashbyhq.com/persona.ai/ed9a7425-9798-471e-b46a-fefd59570630
+persona.ai	Intern, Manipulation Engineer @ Houston, TX	Type=Intern; URL=https://jobs.ashbyhq.com/persona.ai/1e8d195c-e28e-423d-a06a-9eeb401ed4fc
+persona.ai	Intern, Mechanical Engineer @ Pensacola, FL or Houston, TX	Type=Intern; URL=https://jobs.ashbyhq.com/persona.ai/c371a67f-7d0e-4249-9ed0-4beb47088369
+persona.ai	Intern, Perception Engineer @ Pensacola, FL or Houston, TX	Type=Intern; URL=https://jobs.ashbyhq.com/persona.ai/6ba25521-d9d2-481a-bb68-5385f1939f38
+persona.ai	Intern, Reinforcement Learning Engineer @ Pensacola, FL	Type=Intern; URL=https://jobs.ashbyhq.com/persona.ai/2a136483-0d0c-4de3-a433-d4878b75dfcb
 persona.ai	Intern, Software Engineer @ Pensacola, FL or Houston, TX	Type=Intern; URL=https://jobs.ashbyhq.com/persona.ai/8a866ae6-613e-4d46-af2d-7dc13eb926bb
 persona.ai	Intern, Welding Applications @ Houston, TX	Type=Intern; URL=https://jobs.ashbyhq.com/persona.ai/c90ced37-6823-406b-9dc3-f255075d1661
 phoebe-work	Software Engineering Intern @ New York City	Type=Temporary; URL=https://jobs.ashbyhq.com/phoebe-work/1ffe3e63-2163-447e-a8b0-1fff8b87e0ca
@@ -507,6 +507,5 @@ vital-lyfe	Software Engineering Internship - Spring 2027 @ Los Angeles - Greater
 vital-lyfe	Software Engineering Internship - Summer 2027 @ Los Angeles - Greater Area	Type=FullTime; URL=https://jobs.ashbyhq.com/vital-lyfe/5b5e7e6d-d59e-410b-9a7f-619717c3c942
 vital-lyfe	Supply Chain Engineer Internship - Summer 2027 @ Los Angeles - Greater Area	Type=FullTime; URL=https://jobs.ashbyhq.com/vital-lyfe/0a604bb1-8230-45fa-8f65-5101e5774a8c
 wincent	Engineering Incubator for Final-Year Students and Fresh Graduates @ Bratislava	Type=Intern; URL=https://jobs.ashbyhq.com/wincent/c5b4a974-5cbb-498b-bd9e-3fd6cfbe357b
-wincent	Quantitative Research Internship - Quant Research/Trading - starting Summer 2027 @ Bratislava	Type=FullTime; URL=https://jobs.ashbyhq.com/wincent/84911913-45bc-4263-aa01-9035ed87a3a6
-wincent	Quantitative Research Internship - Quant Research/Trading - starting Summer 2027 @ Bratislava #2	Type=FullTime; URL=https://jobs.ashbyhq.com/wincent/984bf12c-8d80-431f-9789-04a9739cfc99
+wincent	Quantitative Research Internship - Quant Research/Trading - Starting Summer 2027 @ Bratislava	Type=FullTime; URL=https://jobs.ashbyhq.com/wincent/84911913-45bc-4263-aa01-9035ed87a3a6
 yotta	Research Engineer Intern - AI Systems @ United States	Type=Intern; URL=https://jobs.ashbyhq.com/yotta/09821a51-fbe6-42a7-a566-0d2b5d40fae3

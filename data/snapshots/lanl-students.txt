@@ -155,9 +155,11 @@ ALDPI/LIP-DD Decontamination &amp; Decommissioning
 ALDPI/Strategic Planning
 ALDPI/The Line Item Project-Early Installs (LIP-EI)
 ALDPI/The Line-Item Projects - Early Installs (LIP-EI)
+ALDPI-FPM/FUNCTIONAL PERFORMANCE MONITORING
 ALDPS / Associate Laboratory Directorate for Physical Sciences
 ALDPS/Associate Laboratory Directorate for Physical Sciences
 ALDW-DAQ/Design Agency Quality
+ALDW-PIO/ ALDW Program Integration Office
 ALDW-PIO-M/Mission Integration and Special Projects
 ALDW-PIO-MISP/ALDW Program Integration - Mission Integration &amp; Special Projects
 ALDWP-SPM / Stockpile Production Management
@@ -402,6 +404,7 @@ LOG-HERG/ LOGISTICS HEAVY EQUIPMENT ROADS &amp; GROUNDS
 LOG-MM/Logistics - Materials Mangement
 LOG-MM/Materials Management
 LOG-MSM/Modernization, Systems, and Subcontract Management
+LOG-PT/Packaging and Transporation
 LOG-PT/Packaging and Transportation
 LOG-PT/Packing and Transportation
 LOG-SUP/Logisitics Superintendent Field Work Execution
@@ -590,6 +593,7 @@ Product Realization &amp; Reliability Office
 Product Realization and Reliability Office (PRRO)
 Production Assurance (PA-DO)
 Production Assurance Engineering (PA-1)
+PROG/RADIATION PROTECTION PROGRAMS (RPP-PROG)
 Project Controls Division (PC-DO)
 Project to Operations Integration Office (PPI-3)
 PRRO - Product Realization and Reliability Office
@@ -769,6 +773,7 @@ WFO-OS/Operations Support
 WIPO (Weapons Infrastructure Program Office)
 WMS-1/New Employee Training &amp; Workforce Development
 WMS-2/Facility Training &amp; Compliance
+WMS-4/Operational Performance Assurance
 W-MSO/Military &amp; Stockpile Operations Office
 WRS-NSRC MS/NSRC Mission Support
 WRS-NSRCMS / NSRC Mission Support
@@ -838,9 +843,11 @@ ALDPI/LIP-DD Decontamination &amp; Decommissioning
 ALDPI/Strategic Planning
 ALDPI/The Line Item Project-Early Installs (LIP-EI)
 ALDPI/The Line-Item Projects - Early Installs (LIP-EI)
+ALDPI-FPM/FUNCTIONAL PERFORMANCE MONITORING
 ALDPS / Associate Laboratory Directorate for Physical Sciences
 ALDPS/Associate Laboratory Directorate for Physical Sciences
 ALDW-DAQ/Design Agency Quality
+ALDW-PIO/ ALDW Program Integration Office
 ALDW-PIO-M/Mission Integration and Special Projects
 ALDW-PIO-MISP/ALDW Program Integration - Mission Integration &amp; Special Projects
 ALDWP-SPM / Stockpile Production Management
@@ -1085,6 +1092,7 @@ LOG-HERG/ LOGISTICS HEAVY EQUIPMENT ROADS &amp; GROUNDS
 LOG-MM/Logistics - Materials Mangement
 LOG-MM/Materials Management
 LOG-MSM/Modernization, Systems, and Subcontract Management
+LOG-PT/Packaging and Transporation
 LOG-PT/Packaging and Transportation
 LOG-PT/Packing and Transportation
 LOG-SUP/Logisitics Superintendent Field Work Execution
@@ -1273,6 +1281,7 @@ Product Realization &amp; Reliability Office
 Product Realization and Reliability Office (PRRO)
 Production Assurance (PA-DO)
 Production Assurance Engineering (PA-1)
+PROG/RADIATION PROTECTION PROGRAMS (RPP-PROG)
 Project Controls Division (PC-DO)
 Project to Operations Integration Office (PPI-3)
 PRRO - Product Realization and Reliability Office
@@ -1452,6 +1461,7 @@ WFO-OS/Operations Support
 WIPO (Weapons Infrastructure Program Office)
 WMS-1/New Employee Training &amp; Workforce Development
 WMS-2/Facility Training &amp; Compliance
+WMS-4/Operational Performance Assurance
 W-MSO/Military &amp; Stockpile Operations Office
 WRS-NSRC MS/NSRC Mission Support
 WRS-NSRCMS / NSRC Mission Support
@@ -1529,8 +1539,8 @@ PSS-4 Undergraduate Student-Computer Science IRC147090 PSS-4 / Factory Operation
 PSS-4 Data, Insight, and Visualization Undergraduate Student IRC147075 PSS-4 / Factory Operations &amp; Industrial Engineering Los Alamos, NM
 ESH&amp;Q Undergraduate Student IRC147045 ALDESHQ / Associate Laboratory Directorate Environment, Safety, Health, and Quality Los Alamos, NM
 LANL LAESF Scholars Technical Internship Program IRC147038 PAT / Production Analysis and Transformation Los Alamos, NM
-LANL LAESF Scholars Administrative Internship Program IRC147039 PAT / Production Analysis and Transformation Los Alamos, NM
 A-4 Undergraduate Student IRC147019 A-4 / Advanced Research in Cyber Systems Los Alamos, NM
+LANL LAESF Scholars Administrative Internship Program IRC147039 PAT / Production Analysis and Transformation Los Alamos, NM
 Load more jobs Load more jobs
 Showing 12 out of 32
 Los Alamos National Laboratory

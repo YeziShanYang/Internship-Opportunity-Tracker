@@ -89,26 +89,26 @@ Who we&rsquo;re looking for : First-year students or sophomores pursuing a quant
 For more info:&nbsp; Analyst Early Experiences - AnalystEE@capitalone.com &nbsp;
 Check out the Students &amp; Grads event page to find info sessions on the programs and connect with the recruiting teams.
 ALL JOBS
-R249445
-Director, HR Business Partner - Tech
-R247703
-Accounting, Audit and Tax Manager
-R246430
-Senior Manager, Product Management- Customer Core &amp; Idenitity
-R1004670
-Principal Associate, Project Manager for Product Solutions - Process Automation Analyst
-R1007214
-Director, Project Management - AX Lead (Business Cards &amp; Payments)
-R1006118
-Senior Associate, Data Scientist -Gen AI (Business Cards &amp; Payments)
-R1007140
-Manager, Product Manager - Retail Bank Data
-R1007198
-Sr. Process Manager (Senior Associate) - AML Content Developer
-R1007156
-Senior Auditor - Global Payment Network
-R1007086
-Full Stack Engineer 4 (Global Payment Network)
+R999295
+Principal Associate, Financial Analysis
+R247960
+Senior Administrative Assistant (Administrative Support Assistant III) - Legal, Litigation
+R247779
+Senior Manager, Product Management - Governance, Risk, and Compliance
+R247704
+Senior Associate, Accounting
+R1007289
+Part Time Branch Ambassador - Rego Park
+R1007332
+Full Stack Engineer 4 (Enterprise Technology) - AWS, Java, Python, React, Agentic AI
+R1007307
+Director, Tech Audit - Global Payment Network (Hybrid)
+R1007063
+Senior Associate, Global HR Global M&amp;A Project Management
+R1007065
+Senior Manager, HR Global M&amp;A Project Management
+R1007292
+Part Time Branch Ambassador - Northern &amp; Bell
 View all of our available opportunities
 Related Content
 Find your match with our development programs
