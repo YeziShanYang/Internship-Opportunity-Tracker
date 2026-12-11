@@ -22,7 +22,6 @@ Click on the following 'A' to 'Z' links to list only employers whose names start
 American Mathematical Society, AMS Prizes and Awards
 [ JPBM27 ] JPBM Communications Award &nbsp; (deadline 2026/09/15 11:59PM * )
 [ JPBM28 ] JPBM Communications Award &nbsp; Nominate
-[ LIE27 ] George Lusztig Thesis Prize in Lie Theory &nbsp; (deadline 2026/07/31 11:59PM * )
 [ THESISALGEBRA27 ] George Lusztig Thesis Prize in Algebra &nbsp; (deadline 2026/07/31 11:59PM * )
 American Mathematical Society, Associate Treasurer Search
 [ ASSOCTREAS ] Associate Treasurer of the American Mathematical Society &nbsp; Apply
@@ -37,6 +36,7 @@ American Mathematical Society, Programs and Travel Grants
 Association for Women in Mathematics
 [ ESSAY27 ] 2027 AWM/MfA Essay Contest &nbsp; Apply
 Baruch College (CUNY), Mathematics
+[ POLYMATHU ] Polymath Jr - Undergraduate Participant &nbsp; Apply
 [ REU ] NYC Discrete Math REU 2027 &nbsp; Apply
 Carnegie Mellon University, Mathematical Sciences
 [ ANTIRAMSEY ] Workshop on Anti-Ramsey Problems &nbsp; Apply

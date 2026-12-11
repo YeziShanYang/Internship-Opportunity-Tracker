@@ -624,8 +624,10 @@ PT-3/Plutonium Assembly &amp; Welding
 PT-7/Plutonium NDE &amp; Inspection
 PT-8/Plutonium Tooling
 PT-DO/Pit Technologies
+Q-18 / Advanced Systems Development
 Q-18/Advanced Systems Development
 Q-20/W93 Systems Development and Realization
+Q-20-QTE/W93 Qualification, Test, and Evaluation
 Q-20-QTE/W93 Systems Development and Realization Group
 Q-20-SE/W93 Systems Engineering
 Q-20-UK/Q-20 W93 US/UK A21/Mk7
@@ -638,6 +640,7 @@ Q-6/ Detonation Science and Technology
 Q-6/Detonation Science and Technology
 Q-7/Gas Transfer Systems
 Rad Liquid Waste Facilities/CWF-RLWF
+Radiation Protection - Programs (RPP-PROG)
 Radiation Protection - Programs (RP-PROG)
 Radiation Protection Division (RP)
 Radiation Protection Field Support (RP-FS)
@@ -647,6 +650,7 @@ Radiation Protection Mission and Deployed Support Division (RPS-DO)
 Radiation Protection Programs (RP-PROG) Health Physics Operations
 Radiation Protection Services Group
 Radiation Protection TA55 Support (RP-TA55)
+Radiation Protection-Programs (RPP-PROG)
 Radiation Protection-Programs (RP-PROG)
 Raditaion Protection - Division Office
 Rapid Response Team (PFE-RRT)
@@ -1312,8 +1316,10 @@ PT-3/Plutonium Assembly &amp; Welding
 PT-7/Plutonium NDE &amp; Inspection
 PT-8/Plutonium Tooling
 PT-DO/Pit Technologies
+Q-18 / Advanced Systems Development
 Q-18/Advanced Systems Development
 Q-20/W93 Systems Development and Realization
+Q-20-QTE/W93 Qualification, Test, and Evaluation
 Q-20-QTE/W93 Systems Development and Realization Group
 Q-20-SE/W93 Systems Engineering
 Q-20-UK/Q-20 W93 US/UK A21/Mk7
@@ -1326,6 +1332,7 @@ Q-6/ Detonation Science and Technology
 Q-6/Detonation Science and Technology
 Q-7/Gas Transfer Systems
 Rad Liquid Waste Facilities/CWF-RLWF
+Radiation Protection - Programs (RPP-PROG)
 Radiation Protection - Programs (RP-PROG)
 Radiation Protection Division (RP)
 Radiation Protection Field Support (RP-FS)
@@ -1335,6 +1342,7 @@ Radiation Protection Mission and Deployed Support Division (RPS-DO)
 Radiation Protection Programs (RP-PROG) Health Physics Operations
 Radiation Protection Services Group
 Radiation Protection TA55 Support (RP-TA55)
+Radiation Protection-Programs (RPP-PROG)
 Radiation Protection-Programs (RP-PROG)
 Raditaion Protection - Division Office
 Rapid Response Team (PFE-RRT)
@@ -1524,11 +1532,12 @@ Filter Jobs
 Join Our Talent Network
 Talent Network
 ×
-Showing 12 out of 32
+Showing 12 out of 33
 Job Title
 Job Number
 Organization
 City, State
+Undergraduate Information Technology Internship IRC147476 CIO / Chief Information Officer Los Alamos, NM
 Undergraduate Student Intern - Engineering IRC147430 E-13 / Advanced Engineering Analysis Los Alamos, NM
 Natural Resources Internship (Environmental Monitoring) Undergraduate Student Position IRC147412 EPC-ES / Environmental Stewardship Los Alamos, NM
 Natural Resources Internship (Wildlife Biologist) Undergraduate Student Position IRC147410 EPC-ES / Environmental Stewardship Los Alamos, NM
@@ -1538,11 +1547,10 @@ RFID Undergraduate Student [Hardware Engineer, Software Engineer, Systems Analys
 PSS-4 Undergraduate Student-Computer Science IRC147090 PSS-4 / Factory Operations &amp; Industrial Engineering Los Alamos, NM
 PSS-4 Data, Insight, and Visualization Undergraduate Student IRC147075 PSS-4 / Factory Operations &amp; Industrial Engineering Los Alamos, NM
 ESH&amp;Q Undergraduate Student IRC147045 ALDESHQ / Associate Laboratory Directorate Environment, Safety, Health, and Quality Los Alamos, NM
-LANL LAESF Scholars Technical Internship Program IRC147038 PAT / Production Analysis and Transformation Los Alamos, NM
 A-4 Undergraduate Student IRC147019 A-4 / Advanced Research in Cyber Systems Los Alamos, NM
-LANL LAESF Scholars Administrative Internship Program IRC147039 PAT / Production Analysis and Transformation Los Alamos, NM
+LANL LAESF Scholars Technical Internship Program IRC147038 PAT / Production Analysis and Transformation Los Alamos, NM
 Load more jobs Load more jobs
-Showing 12 out of 32
+Showing 12 out of 33
 Los Alamos National Laboratory
 P.O. Box 1663
 Los Alamos, NM 87545

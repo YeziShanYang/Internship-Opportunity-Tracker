@@ -38,6 +38,7 @@ FAQ: Transition from MCS to Data Science
 Research &amp; Impact Get Involved in Research
 DataSURF Summer Program
 Toggle DataSURF Summer Program
+DataSURF Projects: Summer 2027
 DataSURF Projects: Summer 2026
 Independent Research Project as Capstone
 Our Community Program Directors
@@ -57,6 +58,7 @@ Research &amp; Impact
 Get Involved in Research
 DataSURF Summer Program
 Toggle DataSURF Summer Program
+DataSURF Projects: Summer 2027
 DataSURF Projects: Summer 2026
 Independent Research Project as Capstone
 Main content start
@@ -73,7 +75,7 @@ Stanford undergraduate students from any department who meet the prerequisites a
 Students should have taken some coursework in math, probability, statistics, data science, and/or computer science. Some course examples include: DATASCI 112, 120, 154, 156, STATS 32, 60, 117, 118, 141, 191, 195, 200, 202, 217, 229, MATH 51-53, 104, 113, 151, CS 106A/B, 103, 107, 109, MS&amp;E 120, 125, 226.
 More specific prerequisite classes or skills are listed for each project.
 Projects
-Explore the projects for DataSURF 2026!
+Explore the projects for DataSURF 2027!
 Faculty mentors will select which students are a good match to join their project.
 Program Expectations
 Students should expect to do the following:
@@ -84,9 +86,9 @@ Prepare a poster and lightning talk, and present at a final poster session durin
 Stipend
 Students will receive a stipend of $8,500, with a needs-based supplement (of up to $1,500) for eligible students.
 How to Apply
-Apply Now for DataSURF 2026
+2027 application coming soon!
 Students must be logged in through their Stanford account to access the application.
-Applications for DataSURF 2026 are due by February 8, 2026 at 11:59pm (PST).
+Applications for DataSURF 2027 are due by February 7, 2027 at 11:59pm (PST).
 Questions about DataSURF may be directed to datasciencemajor-inquiries [at] lists.stanford.edu ( datasciencemajor-inquiries[at]lists[dot]stanford[dot]edu ) .
 What are students saying about DataSURF?
 We surveyed participants from the summer 2023, 2024, and 2025 cohorts -- when the program was still known as SURP-Stats. Each year,&nbsp; all &nbsp;respondents reported that their research experience was intellectually interesting, meaningful, and beneficial, and they&nbsp; all&nbsp; said they would recommend SURP-Stats to a friend.
