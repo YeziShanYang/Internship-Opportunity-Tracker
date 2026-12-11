@@ -34,7 +34,6 @@ creatify
 ctgt
 cylake-inc
 cyvl
-dandy
 droyd
 dryft
 dyna-robotics
@@ -105,24 +104,22 @@ vendelux
 vital-lyfe
 wincent
 yotta
+zuru
 # rows
 AfterQuery	AI/ML Research Intern @ San Francisco	Type=Intern; URL=https://jobs.ashbyhq.com/AfterQuery/00cd591f-6894-4259-83b6-36c999351dde
 AfterQuery	Research – NeurIPS 2026 @ San Francisco	Type=FullTime; URL=https://jobs.ashbyhq.com/AfterQuery/38cf9df4-93d0-4b2d-bd01-76e86b53d274
 AfterQuery	Software Engineering Intern @ San Francisco	Type=Intern; URL=https://jobs.ashbyhq.com/AfterQuery/83ca470d-b1f7-41d6-935f-c1f2b8243e4b
-Applied	Build & Release Engineer - New Grad (2027) @ Sunnyvale	Type=FullTime; URL=https://jobs.ashbyhq.com/applied/9534b49a-9feb-4063-ac33-a9c4d94a1352
 Applied	Cybersecurity Software Engineer - New Grad (2027) @ Sunnyvale	Type=FullTime; URL=https://jobs.ashbyhq.com/applied/a561fff8-aa38-4a5d-8b29-66c191f7328e
 Applied	Embedded Software Engineer - New Grad (2027) @ Sunnyvale	Type=FullTime; URL=https://jobs.ashbyhq.com/applied/6971d533-1536-448b-96b8-544ad5383f44
-Applied	Embedded Test Engineer - New Grad (2027) @ Sunnyvale	Type=FullTime; URL=https://jobs.ashbyhq.com/applied/0695a5b7-6823-4da5-b918-3b580d49662c
 Applied	Forward Deployed Engineer - New Grad (2027) @ Sunnyvale	Type=FullTime; URL=https://jobs.ashbyhq.com/applied/31140958-d768-452c-8498-0b1c7f403943
 Applied	Hardware Integration Engineer - New Grad (2027) @ Sunnyvale	Type=FullTime; URL=https://jobs.ashbyhq.com/applied/4c3cd892-2ef0-40b6-877a-39540a224a5c
-Applied	OTA/Cloud Validation Engineer - New Grad (2027) @ Sunnyvale	Type=FullTime; URL=https://jobs.ashbyhq.com/applied/e5ec6599-5ae4-4f0f-b0fd-cd6f4cad8d95
 Applied	Software Engineer - New Grad (2027) @ Sunnyvale	Type=FullTime; URL=https://jobs.ashbyhq.com/applied/a837cbd6-9fe4-4d74-a2dc-84f602c40694
 Applied	Software Integration Engineer - New Grad (2027) @ Sunnyvale	Type=FullTime; URL=https://jobs.ashbyhq.com/applied/250080bd-10a8-4e5f-82b8-506029292d19
-Applied	UX Test Engineer - New Grad (2027) @ Sunnyvale	Type=FullTime; URL=https://jobs.ashbyhq.com/applied/c222bb2f-893d-455b-8dd2-f585205632e4
 Etched	Chip Simulation Software Intern @ San Jose	Type=Intern; URL=https://jobs.ashbyhq.com/Etched/27e5bd6b-9357-45f0-9e79-cfa2bf4eeba8
 Etched	Core Engineering Intern @ San Jose	Type=Intern; URL=https://jobs.ashbyhq.com/Etched/494546ec-de37-46a2-b450-692c23b7b0c8
 Etched	DFT Intern @ San Jose	Type=Intern; URL=https://jobs.ashbyhq.com/Etched/5f1f5739-3b58-467c-b351-ff183c94d96d
 Etched	DV Intern @ San Jose	Type=Intern; URL=https://jobs.ashbyhq.com/Etched/dacedaca-c4ca-4964-85a7-8df1738005bb
+Etched	Datapath Architecture Intern @ San Jose	Type=FullTime; URL=https://jobs.ashbyhq.com/Etched/953b6f2c-2c63-41d4-8d4b-0bffe36fb187
 Etched	Electrical Platform Intern @ San Jose	Type=Intern; URL=https://jobs.ashbyhq.com/Etched/904ddf46-55fc-4a8f-8b49-f32cfe88116a
 Etched	Firmware Intern @ San Jose	Type=Intern; URL=https://jobs.ashbyhq.com/Etched/699f3ab2-07e4-466c-9d76-3d4a3abb4ebc
 Etched	Growth Ops Intern @ San Jose	Type=Intern; URL=https://jobs.ashbyhq.com/Etched/639fe410-56a4-44aa-ac93-8ee7c10c7d75
@@ -155,7 +152,6 @@ afterquery	AI/ML Research Intern @ San Francisco	Type=Intern; URL=https://jobs.a
 afterquery	Research – NeurIPS 2026 @ San Francisco	Type=FullTime; URL=https://jobs.ashbyhq.com/AfterQuery/38cf9df4-93d0-4b2d-bd01-76e86b53d274
 afterquery	Software Engineering Intern @ San Francisco	Type=Intern; URL=https://jobs.ashbyhq.com/AfterQuery/83ca470d-b1f7-41d6-935f-c1f2b8243e4b
 allen-control-systems	Computer Vision/Machine Learning Intern, 2027 @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/allen-control-systems/a7831fef-7125-4c03-b828-5f0472989037
-allen-control-systems	Electrical Engineering Intern, 2027 @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/allen-control-systems/cc1618f1-e4b8-4dcb-88fd-9771da972220
 allen-control-systems	Systems Engineering Intern, 2027 @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/allen-control-systems/9945f76d-6d03-45f0-b431-fc69d31f5476
 allen-control-systems	Technical Design Artist, Intern 2027 @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/allen-control-systems/476bf9ef-17f2-41fd-ae07-ba1090668677
 antares	Electrical Engineering Intern - Summer 2027 @ Los Angeles	Type=Intern; URL=https://jobs.ashbyhq.com/Antares/3061297c-a666-47be-a58a-b62881bf183d
@@ -174,16 +170,12 @@ apex-technology-inc	Software Engineer, Test Automation Internship (Summer 2027) 
 apex-technology-inc	Software Engineering Internship, Embedded Systems (Spring or Summer 2027) @ Los Angeles	Type=Intern; URL=https://jobs.ashbyhq.com/apex-technology-inc/4203604c-2330-4c89-8432-37af718a6bda
 apex-technology-inc	Software Engineering Internship, Test & Automation (Summer 2027) @ Los Angeles	Type=Intern; URL=https://jobs.ashbyhq.com/apex-technology-inc/692bb497-59ba-44df-bacf-fffd2f7c6344
 apex-technology-inc	Software Engineering, Operating Systems Internship (Summer 2027) @ Los Angeles	Type=Intern; URL=https://jobs.ashbyhq.com/apex-technology-inc/3ce65300-2818-4601-9ee4-34a3c012d915
-applied	Build & Release Engineer - New Grad (2027) @ Sunnyvale	Type=FullTime; URL=https://jobs.ashbyhq.com/applied/9534b49a-9feb-4063-ac33-a9c4d94a1352
 applied	Cybersecurity Software Engineer - New Grad (2027) @ Sunnyvale	Type=FullTime; URL=https://jobs.ashbyhq.com/applied/a561fff8-aa38-4a5d-8b29-66c191f7328e
 applied	Embedded Software Engineer - New Grad (2027) @ Sunnyvale	Type=FullTime; URL=https://jobs.ashbyhq.com/applied/6971d533-1536-448b-96b8-544ad5383f44
-applied	Embedded Test Engineer - New Grad (2027) @ Sunnyvale	Type=FullTime; URL=https://jobs.ashbyhq.com/applied/0695a5b7-6823-4da5-b918-3b580d49662c
 applied	Forward Deployed Engineer - New Grad (2027) @ Sunnyvale	Type=FullTime; URL=https://jobs.ashbyhq.com/applied/31140958-d768-452c-8498-0b1c7f403943
 applied	Hardware Integration Engineer - New Grad (2027) @ Sunnyvale	Type=FullTime; URL=https://jobs.ashbyhq.com/applied/4c3cd892-2ef0-40b6-877a-39540a224a5c
-applied	OTA/Cloud Validation Engineer - New Grad (2027) @ Sunnyvale	Type=FullTime; URL=https://jobs.ashbyhq.com/applied/e5ec6599-5ae4-4f0f-b0fd-cd6f4cad8d95
 applied	Software Engineer - New Grad (2027) @ Sunnyvale	Type=FullTime; URL=https://jobs.ashbyhq.com/applied/a837cbd6-9fe4-4d74-a2dc-84f602c40694
 applied	Software Integration Engineer - New Grad (2027) @ Sunnyvale	Type=FullTime; URL=https://jobs.ashbyhq.com/applied/250080bd-10a8-4e5f-82b8-506029292d19
-applied	UX Test Engineer - New Grad (2027) @ Sunnyvale	Type=FullTime; URL=https://jobs.ashbyhq.com/applied/c222bb2f-893d-455b-8dd2-f585205632e4
 architect	Member of Technical Staff - Research Intern @ Palo Alto	Type=FullTime; URL=https://jobs.ashbyhq.com/architect/1999377b-b23b-461f-b79a-d4edce0d46b1
 astera	Robotics Systems Intern @ Emeryville HQ	Type=Intern; URL=https://jobs.ashbyhq.com/astera/59578b73-571f-462d-a3d2-5f19b1ee6ed8
 auctor	Software Engineering Intern @ New York	Type=FullTime; URL=https://jobs.ashbyhq.com/auctor/9d67c881-3ca7-4616-a059-e94c03e19607
@@ -234,6 +226,7 @@ base-power	Manufacturing Engineering Intern @ Austin, TX	Type=Intern; URL=https:
 base-power	Manufacturing Test Engineering Intern @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/base-power/0594dd17-1291-4802-90fb-14e0d775d2d6
 base-power	Material Planning Intern @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/base-power/8546526d-e545-48b4-8537-0bc85e986f93
 base-power	Mechanical Engineering Intern @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/base-power/717274d7-09dc-4176-b307-07301074b87f
+base-power	Member Experience (New Grad) @ Austin, TX	Type=FullTime; URL=https://jobs.ashbyhq.com/base-power/92fa7a4e-cf9f-47f6-834b-037d047d376a
 base-power	Member Experience Intern @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/base-power/bef96e47-d08d-4717-a2be-28975b367a89
 base-power	Organic Social Content Intern @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/base-power/c52ee85f-368f-4fdf-ad6d-b44b5c4a9977
 base-power	Power Systems Engineering Intern @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/base-power/8397f115-7806-4911-a12b-6231852c3443
@@ -277,7 +270,6 @@ cylake-inc	Security Research Intern (2027 Masters/PhD) @ Sunnyvale	Type=FullTime
 cylake-inc	Software Engineer (2027 University Grad) @ Sunnyvale	Type=FullTime; URL=https://jobs.ashbyhq.com/cylake-inc/1d1ac42e-299c-42af-bd7c-b8c5fb07f735
 cyvl	Data Operations Intern (Summer 2027) @ Boston, Massachusetts	Type=Intern; URL=https://jobs.ashbyhq.com/cyvl/f44bb1cf-7100-46f7-b3c2-6d2a566d4b0d
 cyvl	Software Engineering Intern - SWE/ML (Summer 2027) @ Boston, Massachusetts	Type=Intern; URL=https://jobs.ashbyhq.com/cyvl/8bfc4116-b0bb-47f8-bca1-7069a37db328
-dandy	Summer 2027 Internship - Software Engineering Intern @ USA - New York NY	Type=FullTime; URL=https://jobs.ashbyhq.com/dandy/d43558e9-8e51-4980-b00d-39275063f099
 droyd	Machine Learning Intern @ San Francisco, CA	Type=Intern; URL=https://jobs.ashbyhq.com/droyd/fd533fd8-65a7-41eb-bdf0-e75f02e739e9
 droyd	Mechanical Engineer Intern @ San Francisco, CA	Type=FullTime; URL=https://jobs.ashbyhq.com/droyd/d5a416f2-3d96-44d4-8b48-dc80dcea7f33
 droyd	Software Engineering Intern @ San Francisco, CA	Type=Intern; URL=https://jobs.ashbyhq.com/droyd/8d46ed05-1b38-4c68-938e-f10b4c7d4694
@@ -289,6 +281,7 @@ etched	Chip Simulation Software Intern @ San Jose	Type=Intern; URL=https://jobs.
 etched	Core Engineering Intern @ San Jose	Type=Intern; URL=https://jobs.ashbyhq.com/Etched/494546ec-de37-46a2-b450-692c23b7b0c8
 etched	DFT Intern @ San Jose	Type=Intern; URL=https://jobs.ashbyhq.com/Etched/5f1f5739-3b58-467c-b351-ff183c94d96d
 etched	DV Intern @ San Jose	Type=Intern; URL=https://jobs.ashbyhq.com/Etched/dacedaca-c4ca-4964-85a7-8df1738005bb
+etched	Datapath Architecture Intern @ San Jose	Type=FullTime; URL=https://jobs.ashbyhq.com/Etched/953b6f2c-2c63-41d4-8d4b-0bffe36fb187
 etched	Electrical Platform Intern @ San Jose	Type=Intern; URL=https://jobs.ashbyhq.com/Etched/904ddf46-55fc-4a8f-8b49-f32cfe88116a
 etched	Firmware Intern @ San Jose	Type=Intern; URL=https://jobs.ashbyhq.com/Etched/699f3ab2-07e4-466c-9d76-3d4a3abb4ebc
 etched	Growth Ops Intern @ San Jose	Type=Intern; URL=https://jobs.ashbyhq.com/Etched/639fe410-56a4-44aa-ac93-8ee7c10c7d75
@@ -373,6 +366,7 @@ notion	Software Engineering Intern, iOS (Summer 2027) @ New York, New York	Type=
 odysseyml	Research Internship @ Palo Alto	Type=Intern; URL=https://jobs.ashbyhq.com/odysseyml/85dc0f84-8a0a-45b2-ba70-30364750b5be
 opusclip	AI Product Management Intern @ Mountain View	Type=FullTime; URL=https://jobs.ashbyhq.com/opusclip/501d374d-7d4f-4889-bc53-0a1fd16253ea
 opusclip	AI Research Intern @ Mountain View	Type=FullTime; URL=https://jobs.ashbyhq.com/opusclip/1966160d-8b4a-40f8-96c5-39a6d81122c2
+opusclip	Chief of Staff Intern @ Mountain View	Type=Intern; URL=https://jobs.ashbyhq.com/opusclip/1f7e202a-9558-4ea1-a135-e3d4e1f02f9c
 opusclip	Customer Experience Test Automation Intern @ Burnaby	Type=FullTime; URL=https://jobs.ashbyhq.com/opusclip/6906926b-eb37-4b68-ad17-5383fbda7818
 periodic-labs	Research Intern, Thin Films @ Menlo Park, CA	Type=Intern; URL=https://jobs.ashbyhq.com/periodic-labs/2cfb099d-42f1-4dff-93f4-1862b13f914a
 perplexity	Internship - Search Backend Infra Engineer @ Belgrade	Type=FullTime; URL=https://jobs.ashbyhq.com/Perplexity/be94e89b-89d5-4f2a-a58b-7929c8d97f92
@@ -500,12 +494,11 @@ uplane	AI Marketing Strategist Intern @ San Francisco	Type=FullTime; URL=https:/
 valstad	Robotics Software Intern, Manipulation & Simulation @ Austin	Type=FullTime; URL=https://jobs.ashbyhq.com/valstad/8478558b-c5b5-43d2-b9c0-eae7a1fb30d8
 valstad	Software Engineering Intern, 3D & Manufacturing Applications @ Austin	Type=FullTime; URL=https://jobs.ashbyhq.com/valstad/7ff6d452-969f-43a6-9127-d153025e6aea
 vendelux	Data Intern @ New York, NY	Type=FullTime; URL=https://jobs.ashbyhq.com/Vendelux/ec44a794-9622-444e-a789-491fa12726dd
-vital-lyfe	Electrical Engineering Internship - Spring 2027 @ Los Angeles - Greater Area	Type=FullTime; URL=https://jobs.ashbyhq.com/vital-lyfe/784ef608-4307-4719-b83e-678a9d9f5590
 vital-lyfe	Electrical Engineering Internship - Summer 2027 @ Los Angeles - Greater Area	Type=FullTime; URL=https://jobs.ashbyhq.com/vital-lyfe/e18ed2cd-2172-4971-8de0-c52a875b9fd0
 vital-lyfe	Marketing Intern - Summer 2027 @ Los Angeles - Greater Area	Type=FullTime; URL=https://jobs.ashbyhq.com/vital-lyfe/a3cb1fe6-d67b-4742-a7c1-a416eb021003
-vital-lyfe	Software Engineering Internship - Spring 2027 @ Los Angeles - Greater Area	Type=FullTime; URL=https://jobs.ashbyhq.com/vital-lyfe/c39b72aa-9ad5-43e7-a3fd-8ef2e152ee4b
 vital-lyfe	Software Engineering Internship - Summer 2027 @ Los Angeles - Greater Area	Type=FullTime; URL=https://jobs.ashbyhq.com/vital-lyfe/5b5e7e6d-d59e-410b-9a7f-619717c3c942
 vital-lyfe	Supply Chain Engineer Internship - Summer 2027 @ Los Angeles - Greater Area	Type=FullTime; URL=https://jobs.ashbyhq.com/vital-lyfe/0a604bb1-8230-45fa-8f65-5101e5774a8c
 wincent	Engineering Incubator for Final-Year Students and Fresh Graduates @ Bratislava	Type=Intern; URL=https://jobs.ashbyhq.com/wincent/c5b4a974-5cbb-498b-bd9e-3fd6cfbe357b
 wincent	Quantitative Research Internship - Quant Research/Trading - Starting Summer 2027 @ Bratislava	Type=FullTime; URL=https://jobs.ashbyhq.com/wincent/84911913-45bc-4263-aa01-9035ed87a3a6
 yotta	Research Engineer Intern - AI Systems @ United States	Type=Intern; URL=https://jobs.ashbyhq.com/yotta/09821a51-fbe6-42a7-a566-0d2b5d40fae3
+zuru	Toys | Sales Intern @ Bentonville | United States	Type=Intern; URL=https://jobs.ashbyhq.com/zuru/ce131172-be1c-4ae4-959a-6d7a3c04c7da

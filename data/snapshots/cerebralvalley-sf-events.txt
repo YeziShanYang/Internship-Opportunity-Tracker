@@ -18,9 +18,9 @@ Featured Previous slide
 Next slide
 Dec 10
 Built for ChatGPT Hackathon
-Thu, Dec 10 · 9:00 AM PST
+Thu, Dec 10 · 9:00 AM PST LIVE
 San Francisco, CA
-The Built for ChatGPT Hackathon will bring developers and product teams together to build plugin experiences, with guidance from OpenAI’s Applied, DX, and Platform leads, design insights, demos, and API credits. Prizes will include $1 million in OpenAI API credits, and finalists will pitch their projects to the OpenAI team and top VCs.
+The Built for ChatGPT Hackathon will bring developers and product teams together to build plugin experiences, with guidance from OpenAI Applied, DX, and Platform leads, demos, and API credits. Prizes will include $1 million in OpenAI API credits, and finalists will pitch to the OpenAI team and top VCs.
 Dec 14
 Agents in 2027 and Beyond
 Mon, Dec 14 · 9:30 AM PST
@@ -39,105 +39,110 @@ HackerSquad and Diamond Sponsor Diagrid will host a hack day focused on building
 Dec 12
 Anthropic x Microsoft x Durable Intelligence: Swarm Engineering Hackathon
 Sat, Dec 12 · 9:30 AM PST
-San Francisco, CA
+Mountain View, CA
 Engineers, researchers, and technical founders will build autonomous agent swarms for a live space-enterprise simulation, competing to launch, return safely, and sustain an industry. The hackathon will feature talks from Anthropic, Microsoft, and Durable Intelligence, plus finalist demos judged by experts from all three organizations.
 Dec 10
 AWS Partner Showcase Extended
 Thu, Dec 10 · 4:30 PM PST
 San Francisco, CA
 Experts from AWS, Anthropic, Grafana, Supabase, and Miggo will showcase how to build production-ready agentic AI systems, covering the journey from code through deployment.
-Dec 6
-IEEE Humanoids 2026
-Sun, Dec 6 · 12:00 PM PST LIVE
-Santa Clara Convention Center
-From December 6–9, IEEE Humanoids 2026 will bring leading robotics researchers, engineers, and industry innovators together for talks, demos, workshops, debates, and competitions, including the NIST Humanoid Benchmark Challenge. Keynotes will feature leaders such as RJ Scaringe, CEO of Mind Robotics and Rivian, Disney Robotics Research Director Moritz Bächer, and Zhejiang University professor Rong Xiong.
-Dec 8
-Immerse Global Summit - Healthcare Edition AI Track and XR Track
-Tue, Dec 8 · 9:00 AM PST LIVE
-360 Spear St
-The Immerse Global Summit Healthcare Edition will connect clinicians, health system leaders, and XR/AI solution providers around deployment-ready case studies, measurable ROI, and real-world care delivery. Produced by the VR/AR Association and Applied AI Association, whose global community includes 80,000+ professionals, the two-day program will feature clinical XR and applied AI tracks.
 Dec 9
 NeurIPS 2026 - The Fortieth Annual Conference on Neural Information Processing Systems
 Wed, Dec 9 · 6:00 AM PST LIVE
 NeurIPS Conference Venue
 The Fortieth Annual Conference on Neural Information Processing Systems will bring together leading researchers and practitioners to discuss cutting-edge advances in deep learning, machine learning, and AI. Top-tier academics and industry experts will showcase groundbreaking work spanning neural architectures, optimization, and real-world applications.
-Dec 9
-AI INFRA SUMMIT
-Wed, Dec 9 · 8:00 AM PST LIVE
-The Midway
-Ignite GTM will organize an AI infrastructure event, promoted in collaboration with our meetup group; registration will be required to attend.
-Dec 9
-AI INFRA SUMMIT 6
-Wed, Dec 9 · 8:30 AM PST LIVE
-San Francisco, CA
-AI INFRA SUMMIT 6 will bring enterprise leaders alongside neocloud and inference operators, silicon and systems experts, and builders across networking, storage, power, and data centers to tackle the path from AI pilots to production. Sessions will explore agent-ready infrastructure, inference economics, security and governance, ROI, and the organizational changes needed to make AI deliver value.
-Dec 9
-AI Builder Tour with Bluehost, $30000 awards
-Wed, Dec 9 · 9:00 AM PST LIVE
-San Francisco, CA
-AI builders, entrepreneurs, developers, and creators will explore real-world showcases, hands-on workshops, and expert discussions on building, hosting, and scaling AI projects. Bluehost leaders Salim Ali, Antonis Papatsaras, and Vishwa Shroff, alongside Build First’s Ana Ramdas, will share insights as attendees compete for a share of $30,000 in awards.
-Dec 9
-Small Business AI Builder Event
-Wed, Dec 9 · 9:00 AM PST LIVE
-The Avalon
-Small businesses and AI builders will turn ideas into actionable plans through live demos, hands-on workshops, expert feedback, and networking.
-Dec 9
-GEO Conference San Francisco
-Wed, Dec 9 · 9:30 AM PST LIVE
-KOHO
-The Official GEO Conference will focus on Generative Engine Optimization and the labs shaping how AI search works. On December 9, 2026, it will bring attention to the strategies and technologies influencing the field.
-Dec 9
-SF Cowork + Vibecode with Base44
-Wed, Dec 9 · 12:00 PM PST LIVE
-San Francisco, CA
-AI Snack Club and Base44 will host a coworking day for female founders, builders, and operators, featuring focused work time, optional hands-on AI workshops, lunch, and peer connection. Attendees will include women shipping products, raising rounds, and exploring practical AI skills.
-Dec 9
-INFERENCE: DECEMBER // Cowork &amp; Chill
-Wed, Dec 9 · 2:00 PM PST LIVE
-8 California St floor 2
-Every second Wednesday, Inference will host a relaxed afternoon of coworking, conversation, and community activities, with desks, Wi‑Fi, drinks, coffee, and ping pong available. The event is hosted by the team behind an API platform that helps developers run and route open-source AI models in production.
-Dec 9
-AI robotics open house at Intrinsic
-Wed, Dec 9 · 3:00 PM PST
-Mountain View, CA
-Intrinsic, Google’s AI robotics group, and Trinity Automation will host CNC shop owners, operators, and manufacturing leaders for live demos and expert insights on making high-mix production automation practical. Attendees will explore AI-powered CNC machine tending and electronics assembly, hear customer experiences, and connect with industry experts.
-Dec 9
-Climate x AI
-Wed, Dec 9 · 4:00 PM PST
-San Francisco, CA
-The Climate x AI gathering will feature a fireside chat with Pyka CEO Michael Norcia on AI perception and vision, drawing on Pyka’s work developing autonomous electric aircraft for crop protection and cargo transport. Climate investors Climate Capital, Resilient Systems Capital, and Prelude Ventures, alongside global law firm Goodwin, will bring founders, investors, and industry leaders together for discussion and networking.
-Dec 9
-Personal AI Agents Builders Meetup # 6
-Wed, Dec 9 · 4:00 PM PST
-San Francisco, CA
-A selective meetup for personal AI agent builders will offer a chance to exchange insights and explore the field’s latest ideas. Attendees must be 21 or older and bring valid ID.
-Dec 9
-Claude x Sim Hackathon
-Wed, Dec 9 · 4:00 PM PST
-80 Langton St
-Builders will spend a day creating AI agents and workflows with Claude API credits, competing for prizes judged by founders and engineers from Sim and Anthropic. The hackathon is backed by Sim, a Y Combinator company used by 100,000+ builders, and Anthropic, the AI safety and research company behind Claude.
-Dec 9
-Design Chat with John Bai, SpaceXSI
-Wed, Dec 9 · 4:30 PM PST
-San Francisco, CA
-South Park Commons’ Design Chat will feature John Bai, a SpaceXSI product designer shaping AI-native experiences across Grok Bot, X, and Cursor, with a decade of experience at Plaid, Lyft, and Dropbox. A RISD graduate, he’ll discuss how emerging tools are changing product design’s craft and process.
-Dec 9
-People, Pinot &amp; AI: For People Leaders
-Wed, Dec 9 · 5:00 PM PST
-San Francisco, CA
-People and Talent leaders and founders from companies with 50+ employees will gather for wine, light bites, and candid conversations about building hiring trust in the age of AI. Talent AI Lounge will host alongside sponsors Certn, Rollcall.work, and Alliant/Nava Benefits, with community partners Givelink and Founders Foundry.
-Dec 9
-SF Tech Holiday Party: AI, Physical AI, Robotics - Angel Launch Partner
-Wed, Dec 9 · 5:00 PM PST
-Tesla San Francisco - Van Ness
-The Founder &amp; Investor Holiday Networking Event will bring together startup founders, VCs, angel investors, and technology executives for holiday fare, conversations on robots and physical AI, a VC fireside chat, and a founder panel. Speakers will include Vine Ventures Founder and Managing Partner Evelyn Y.K. Lee, Cisco’s Preethy Padmanabhan, and founders from ASAN, NuPort Robotics, and RocketPlan.
-Dec 9
-Amplify Holiday Mixer: What&#x27;s Cooking for 2027?
-Wed, Dec 9 · 5:00 PM PST
-Capgemini AIE - San Francisco
-The Amplify network of startups, venture capitalists, clients, and ecosystem partners will ring in the new year with a culinary-themed mixer featuring discussions on agents in 2027. The evening will also include themed food and drinks, Amplify swag, and DJs.
 Dec 10
 Built for ChatGPT Hackathon
-Thu, Dec 10 · 9:00 AM PST
+Thu, Dec 10 · 9:00 AM PST LIVE
 San Francisco, CA
-The Built for ChatGPT Hackathon will bring developers and product teams together to build plugin experiences, with guidance from OpenAI’s Applied, DX, and Platform leads, design insights, demos, and API credits. Prizes will include $1 million in OpenAI API credits, and finalists will pitch their projects to the OpenAI team and top VCs.
+The Built for ChatGPT Hackathon will bring developers and product teams together to build plugin experiences, with guidance from OpenAI Applied, DX, and Platform leads, demos, and API credits. Prizes will include $1 million in OpenAI API credits, and finalists will pitch to the OpenAI team and top VCs.
+Dec 10
+Agent Fabric Field Hub Day - SFO
+Thu, Dec 10 · 9:00 AM PST LIVE
+Salesforce Tower
+DataSkate, MuleSoft’s Agent Fabric Early Partner Champion and a GSA-approved partner eligible for Jumpstart, Catalyst, and SIP funding, will host a sales-focused Hub Day featuring a live Customer Zero demo, reusable customer wins, and candid deal conversations. Attendees will work toward discovery-to-SOW in under three hours, with a focus on closing Q4 Agent Fabric and MuleSoft opportunities and building Q1 FY28 pipeline.
+Dec 10
+SciCon 2026: Advancing the Scientific Enterprise
+Thu, Dec 10 · 9:30 AM PST LIVE
+Salesforce Tower
+SciCon 2026 will bring roughly 100 leaders across science, philanthropy, government, biotech, and AI together to examine how research is funded, evaluated, replicated, and transformed by automation. Keynote speaker NIH Director Jay Bhattacharya, MD, PhD, will be joined by accomplished founders and research leaders, including Ginkgo Bioworks CEO Jason Kelly, PhD, and Arcadia Science co-founder Prachee Avasthi, PhD.
+Dec 10
+Super Intelligence Creators Circle San Francisco
+Thu, Dec 10 · 3:00 PM PST LIVE
+San Francisco Main Public Library
+AI creators will share video, film, game, image, music, app, and robotics projects, explore new tools and workflows, and discuss collaboration and AI’s future. Hosted by AI expert and former Deloitte consultant Ilai Bachrach, with influential guests from the AI world, this free live online meetup will feature creator show-and-tell and open discussion.
+Dec 10
+Can your AI be talked into giving unlawful advice? Drinks with Alinia AI
+Thu, Dec 10 · 4:00 PM PST
+San Francisco, CA
+Fintech builders, investors, board members, and senior leaders will discuss Alinia’s red-teaming findings on how frontier AI can breach financial regulations, and what regulators, bank partners, and diligence teams will expect from AI governance. The informal drinks session will bring together technical leaders fresh from a hands-on workshop testing AI compliance judges.
+Dec 10
+AWS Partner Showcase Extended
+Thu, Dec 10 · 4:30 PM PST
+San Francisco, CA
+Experts from AWS, Anthropic, Grafana, Supabase, and Miggo will showcase how to build production-ready agentic AI systems, covering the journey from code through deployment.
+Dec 10
+Agentic AI x RL: Research Talk and Demo Night
+Thu, Dec 10 · 4:30 PM PST
+Stanford, CA
+Agentic AI × RL will feature eight research talks and product demos exploring how agents can improve through real-world use, with topics spanning online learning, personalization, user feedback, and reward hacking. Presenters include founders and researchers from Frisson Labs, Avenir, Surface, and ORO AI, alongside a curated gathering of about 80 founders, engineers, researchers, and investors.
+Dec 10
+Bell AI Demo Day and Winter Celebration
+Thu, Dec 10 · 4:30 PM PST
+1409 Sutter St
+On December 10, Bell AI Fellowship fellows will present hands-on AI demos, share insights from two seminars on technology and society, and unveil the 2027 program. AI industry veterans, emerging talent, and professionals across fields will bring a range of perspectives to the conversation on building judgment and taste in the age of AI.
+Dec 10
+Reliable AI Meetup - Building a Database for AI Agents - DenaliDB Launch
+Thu, Dec 10 · 4:30 PM PST
+San Jose, CA
+The Oodle DenaliDB launch party will explore how to build fast, serverless, S3-backed databases for AI agents, including lessons from 9+ PB of telemetry and 1.8B+ agent spans per quarter. Oodle’s database builders will share what changes when agents become the heaviest query users, with practical takeaways for AI infrastructure, platform, and SRE engineers, founders, and CTOs.
+Dec 10
+GTM AI Roundtable: Year in Review and What’s Next
+Thu, Dec 10 · 4:30 PM PST
+355 Bryant St suite 403
+Zime AI will host a closed-door roundtable where GTM AI builders and revenue executives will compare which agents and copilots reps adopt, where rollouts stall, and what to keep, cut, or rebuild for 2027. Hosted by CEO Sanchit Garg and Chief Growth Officer Shekhar Gupta, the discussion will focus on linking leadership strategy to rep behavior and measurable outcomes.
+Dec 10
+Holidaymaxxing Over Drinks
+Thu, Dec 10 · 5:00 PM PST
+San Francisco, CA
+Kinelo will kick off the holidays with an evening for AI founders and San Francisco tech community members, featuring drinks, appetizers, and its office Shiba. The gathering will spotlight Kinelo’s shared company brain and proactive AI coworkers.
+Dec 10
+Singularity Workshop: Learn AI Skills Employers Are Paying For - December&#x27;s Focus is GTM
+Thu, Dec 10 · 5:00 PM PST
+California Miramar University - San Jose
+Raj Singh, Mozilla’s VP of New Products and a four-time founder with multiple exits, will share practical ways to use AI to strengthen go-to-market execution. Attendees will explore employer-ready AI tools through hands-on workshops, startup showcases, and networking with experienced professionals, students, and career changers.
+Dec 10
+Agent Builder Demo Night
+Thu, Dec 10 · 5:00 PM PST
+San Francisco, CA
+Ten early-stage AI agent founders will pitch and demo their products before judges, with winners announced and time set aside for networking with peers tackling similar challenges. The evening will feature hosts Agent37, a YC F26 startup providing cloud computers for AI agents, and Supabase, an open-source Postgres development platform.
+Dec 10
+VentureBeat AI Impact Series - The Context Layer: Where Inference Gets Won or Lost in 2027
+Thu, Dec 10 · 5:00 PM PST
+Menlo Park, CA
+This salon will explore how enterprises can build and measure the context layer that powers multi-step AI agents, including trade-offs among memory, data access, and GPU time. Adobe CSO Aanchal Gupta and WEKA CEO and co-founder Liran Zvibel will bring industry perspectives to the conversation.
+Dec 10
+The 2026 Agent Stack Retro
+Thu, Dec 10 · 5:00 PM PST
+417 Montgomery St fl 8
+A closed-door roundtable will bring together engineers, founders, and product leads shipping AI agents to real users to share production wins, failure modes and fixes, and their bets for 2027. The small, RSVP-approved discussion will focus on candid lessons from building the agent stack, with no slides or pitches.
+Dec 10
+Surreal Dinner Series: Observability &amp; Mechanistic Interpretability with Goodfire
+Thu, Dec 10 · 5:15 PM PST
+San Francisco, CA
+A Surreal dinner will explore AI observability and mechanistic interpretability, how to understand model behavior, make internals legible, and steer increasingly capable systems. The conversation will feature Eric Ho, Goodfire CEO and co-founder, whose company has raised more than $200 million from leading investors.
+Dec 10
+Surreal Dinner Series: Observability, Safety &amp; Mechanistic Interpretability with Goodfire&#x27;s CEO
+Thu, Dec 10 · 5:15 PM PST
+San Francisco, CA
+Surreal will bring gallery dinners together with conversations on AI interpretability, exploring why increasingly capable models make it more important to understand what happens inside them.
+Dec 10
+How to run a startup with a team of Claude agents
+Thu, Dec 10 · 5:30 PM PST
+Mountain View, CA
+A 12-seat dinner will bring together CEOs and CTOs of South Bay companies to compare how they’re making their teams AI-native. The conversation will draw on a startup’s hands-on use of AI agents across engineering, product, and go-to-market, including what still needs human review, what has broken, and how leadership is changing.
+Dec 10
+AI Search &amp; GEO: How Does AI Find Your Company?
+Thu, Dec 10 · 5:30 PM PST
+555 University Ave
+Stanford graduate and Silicon Valley marketing expert Jesse Casman will explain how ChatGPT and other AI search platforms find and cite company content, with practical GEO examples and a live Oppvera demonstration. Attendees will also receive six months of access to GEO tools and explore how to test and improve their AI search visibility.

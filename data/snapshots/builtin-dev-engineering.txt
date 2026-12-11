@@ -44,32 +44,6 @@ Other &#x2022; Utilities
 Participate in an 11-week paid software engineering internship building and modernizing RESTful APIs and data pipelines on AWS. Responsibilities include developing serverless and event-driven solutions, applying AI to automation and anomaly detection, improving monitoring and reliability, documenting designs, and presenting results. The role requires current enrollment in a relevant degree program, programming experience, SQL knowledge, and U.S. work authorization.
 Top Skills:
 Ai/Ml Amazon Redshift Amazon S3 AWS Aws Glue Aws Step Functions Data Pipelines ETL Generative Ai Git GraphQL Java Llms Python Rest Apis SQL
-T-Mobile
-Summer 2027 Software Engineering Internship
-<age> Saved
-In-Office
-Atlanta, GA, USA
-27-50 Hourly
-Internship
-27-50 Hourly
-Internship
-Other &#x2022; Utilities
-Paid 11-week software engineering internship working on eSIM, mobile device unlock, and trade-in platform services. Responsibilities include developing and testing features, building REST APIs, integrating internal services, writing unit and integration tests, participating in Agile ceremonies, troubleshooting, documenting work, and presenting results. Interns work with mentors through design, development, testing, and deployment.
-Top Skills:
-Ci/Cd Cloud Platforms Databases Git Java JavaScript Microservices Python Rest Apis
-T-Mobile
-Summer 2027 Product Owner Internship
-<age> Saved
-In-Office
-2 Locations
-27-50 Hourly
-Internship
-27-50 Hourly
-Internship
-Other &#x2022; Utilities
-This 11-week internship supports backend application, API, and microservice development using Java/Spring Boot or Python. The intern will collaborate with engineers, write and review code, test applications, document technical work, participate in Agile/Scrum ceremonies, and apply secure coding, version control, CI/CD, cloud, and AI-assisted development practices. Projects involve scalable customer-facing platforms, AWS migration, data-driven products, churn prevention, fraud, segmentation, and platform modernization.
-Top Skills:
-Agile Amazon Ec2 Amazon S3 Amazon Sqs AWS Aws Lambda Ci/Cd Claude Code Distributed Systems Docker DynamoDB Event-Driven Architecture Generative Ai Git Github Actions Github Copilot Java Kubernetes Microservices Oracle Postgres Python Rest Apis Scrum Spring Boot
 Ericsson
 Integration Engineer Intern
 <age> Saved
@@ -103,10 +77,6 @@ Artificial Intelligence &#x2022; Hardware &#x2022; Information Technology &#x202
 Develop and maintain software that automates semiconductor fabrication equipment and integrates with internal systems. Responsibilities include coding, testing, debugging, implementing enhancements, troubleshooting issues, documenting specifications, researching technologies, and participating in code reviews. The intern will collaborate with software engineers and other team members while gaining experience with scripting, Unix systems, APIs, version control, testing, DevOps, and monitoring tools.
 Top Skills:
 APIs Azure Devops Git Itil Perl Python Splunk Unix
-New
-Track Smarter, Apply Better.
-Ditch the spreadsheets. Organize your job search with our free Application Tracker.
-Use For Free
 Whatnot
 Software Engineer Intern (Summer 2027)
 <age> Saved
@@ -118,6 +88,10 @@ Consumer Web &#x2022; eCommerce &#x2022; Mobile &#x2022; Retail &#x2022; Social 
 Software Engineering Interns will join cross-functional teams for a 12–16 week hybrid internship, contributing code and ideas to live-streaming features, buyer and seller growth flows, and scalable systems supporting a trusted marketplace. Interns will collaborate on project ideation, management, and delivery while building products used by more than 1 million users. Candidates should be pursuing a related degree, have industry software engineering experience, and be able to learn new technologies quickly.
 Top Skills:
 Live-Streaming Platforms Marketplace Systems Software Engineering
+New
+Track Smarter, Apply Better.
+Ditch the spreadsheets. Organize your job search with our free Application Tracker.
+Use For Free
 Coinbase
 Forward Deployed Engineer Intern (HR Technology)
 <age> Saved
@@ -172,19 +146,19 @@ Artificial Intelligence &#x2022; Machine Learning
 Ten-week Forward Deployed Engineer internship combining software engineering, applied AI development, solution design, and customer-facing collaboration. Interns will write code, build AI systems, support high-stakes customer environments, and gain experience with the Domino platform across regulated industries. Responsibilities involve applying technologies such as RAG pipelines, agentic workflows, model evaluation, containers, and cloud platforms while working closely with customers and internal teams.
 Top Skills:
 Agentic Workflows AWS Azure C C&#x2B;&#x2B; Docker GCP Java Kubernetes Large Language Models Python R Retrieval-Augmented Generation (Rag)
-The Options Clearing Corporation (OCC)
-Year-Round Intern - ServiceNow
+BAE Systems, Inc.
+Software Developer Intern III, Summer 2027
 <age> Saved
 Hybrid
-Dallas, TX, USA
-25K-25K Annually
+Durham, NC, USA
+48K-65K Annually
 Internship
-25K-25K Annually
+48K-65K Annually
 Internship
-Big Data &#x2022; Cloud &#x2022; Fintech &#x2022; Information Technology &#x2022; Financial Services
-Year-round ServiceNow intern supporting platform administration, modernization, automation, reporting, QA testing, documentation, catalog health, knowledge-base cleanup, and CMDB data quality. Projects may include migrating dashboards to Platform Analytics, creating ATF tests, building Flow Designer automations, documenting test cases, and improving workflows. Applicants must be enrolled students graduating in December 2027 or May/August 2028, with interest in information systems, computer science, analytics, business, writing, or communications.
+Aerospace &#x2022; Hardware &#x2022; Information Technology &#x2022; Security &#x2022; Software &#x2022; Cybersecurity &#x2022; Defense
+Software Developer Interns will build and enhance web, cloud, server, desktop, and embedded software for processing and visualizing imagery, video, and sensor data. Responsibilities may include feature development, technology integration, software design, profiling, optimization, testing, and problem resolution. Interns will work with Python, C++, Java, or JavaScript while learning development practices through mentorship and participating in the LEAP program.
 Top Skills:
-APIs Cmdb CSS Excel Flow Designer HTML Itil Itsm JavaScript Platform Analytics Power Platform Salesforce Servicenow Servicenow Automated Test Framework (Atf) SQL
+C&#x2B;&#x2B; Cloud Computing Cmake Computer Vision Git Image Processing Java JavaScript Lens Machine Learning Maven Netbeans Python Restful Web Services Visual Studio
 1
 2
 3

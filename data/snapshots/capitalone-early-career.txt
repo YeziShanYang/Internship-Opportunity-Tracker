@@ -89,26 +89,26 @@ Who we&rsquo;re looking for : First-year students or sophomores pursuing a quant
 For more info:&nbsp; Analyst Early Experiences - AnalystEE@capitalone.com &nbsp;
 Check out the Students &amp; Grads event page to find info sessions on the programs and connect with the recruiting teams.
 ALL JOBS
-R999295
-Principal Associate, Financial Analysis
-R247960
-Senior Administrative Assistant (Administrative Support Assistant III) - Legal, Litigation
-R247779
-Senior Manager, Product Management - Governance, Risk, and Compliance
-R247704
-Senior Associate, Accounting
-R1007289
-Part Time Branch Ambassador - Rego Park
-R1007332
-Full Stack Engineer 4 (Enterprise Technology) - AWS, Java, Python, React, Agentic AI
-R1007307
-Director, Tech Audit - Global Payment Network (Hybrid)
-R1007063
-Senior Associate, Global HR Global M&amp;A Project Management
-R1007065
-Senior Manager, HR Global M&amp;A Project Management
-R1007292
-Part Time Branch Ambassador - Northern &amp; Bell
+R247703
+Accounting, Audit and Tax Manager
+R246105
+Business Manager - Auto Strategy
+R243495
+Senior Business Analyst, Credit Loss Forecasting
+R1007345
+Senior Manager Front-end Engineer
+R1007358
+Integration Engineer 4, Shopping Tech (Remote- Eligible)
+R1007378
+Manager, Product Management - Card Credit Bureau Reporting
+R1007216
+Full Stack Engineer 5 - Sr Manager (Individual Contributor) - Enterprise Technology (AWS, Java, GoLang, Spring Boot)
+R1007351
+Site Reliability Engineer 5, Shopping Tech (Remote - Eligible)
+R1006726
+Senior Associate, Product Manager, Small Business Bank Digital Servicing
+R1007382
+Full-stack Engineer 4 (Manager, IC)
 View all of our available opportunities
 Related Content
 Find your match with our development programs

@@ -96,7 +96,7 @@ Oshawa , Ontario
 HackHive
 JAN 29 - 31
 Oshawa, Ontario, CA
-In-Person Hardware
+In-Person
 Patiala , Punjab
 Makeathon 9.0
 JAN 30 - 31
@@ -122,10 +122,10 @@ Code for Change
 JAN 30 - 31
 Gainesville, Florida, US
 In-Person Hardware Diversity
-Providence , RI
-Hack@Brown 2027
+Thrissur , Kerala
+BeachHack Season 8
 FEB 05 - 07
-Providence, RI, US
+Thrissur, Kerala, IN
 In-Person
 24 upcoming and 24 past events shown
 Location data © OpenStreetMap contributors

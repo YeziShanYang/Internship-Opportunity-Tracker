@@ -13,6 +13,7 @@ Accessibility
 Pause Media
 Student Research Opportunities
 Opportunities across HAI&#x27;s programs, centers, labs, and initiatives.
+Student Research Opportunities | Stanford HAI
 Learn More
 The Stanford Institute for Human-Centered Artificial Intelligence (HAI) is looking for research assistants with excellent analytical and organizational skills and outstanding academic credentials to support HAI. Please note that the position is open to Stanford students ONLY.
 Stanford Digital Economy Lab (DEL) Research Opportunities
@@ -75,6 +76,9 @@ News
 Events
 Industry
 Centers &amp; Labs
+Stay Up To Date
+Get the latest news, advances in research, policy work, and education program updates from HAI in your inbox weekly.
+Sign Up For Latest News
 Navigate
 About
 Events
@@ -85,7 +89,3 @@ Participate
 Get Involved
 Support HAI
 Contact Us
-Stay Up To Date
-Get the latest news, advances in research, policy work, and education program updates from HAI in your inbox weekly.
-Sign Up For Latest News
-Student Research Opportunities | Stanford HAI
