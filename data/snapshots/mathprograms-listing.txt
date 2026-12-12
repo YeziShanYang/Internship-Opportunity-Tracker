@@ -22,7 +22,6 @@ Click on the following 'A' to 'Z' links to list only employers whose names start
 American Mathematical Society, AMS Prizes and Awards
 [ JPBM27 ] JPBM Communications Award &nbsp; (deadline 2026/09/15 11:59PM * )
 [ JPBM28 ] JPBM Communications Award &nbsp; Nominate
-[ THESISALGEBRA27 ] George Lusztig Thesis Prize in Algebra &nbsp; (deadline 2026/07/31 11:59PM * )
 American Mathematical Society, Associate Treasurer Search
 [ ASSOCTREAS ] Associate Treasurer of the American Mathematical Society &nbsp; Apply
 American Mathematical Society, Meetings and Conferences
@@ -82,5 +81,6 @@ Williams College, Mathematics and Statistics
 [ BREAKDIVISORS ] Williams College SMALL REU 2027: Generalized Break Divisors and Triangulations &nbsp; Apply
 [ COMMUTATIVEALGEBRA ] Williams College SMALL REU 2027: Commutative Algebra &nbsp; Apply
 [ ERGODIC ] Williams College SMALL REU 2027: Ergodic Theory &nbsp; Apply
+[ ISOMETRICSURFACES ] Williams College SMALL REU 2027: Isometric Surfaces &nbsp; Apply
 next... all...
 &copy; 2026 MathPrograms.Org, American Mathematical Society. All Rights Reserved.

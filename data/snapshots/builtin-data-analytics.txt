@@ -66,19 +66,6 @@ Internship
 Internship
 Artificial Intelligence &#x2022; Professional Services &#x2022; Business Intelligence &#x2022; Consulting &#x2022; Cybersecurity &#x2022; Generative AI
 Supports state and local tax technology projects through research, tax compliance assistance, application development, system integration, and software engineering tasks. The intern will help automate tax-related processes, contribute to tailored client solutions, and collaborate with team members while developing programming and tax technology skills.
-Takeda
-2027 Summer Internship Program: Digital Complaint System Developer
-<age> Saved
-Hybrid
-Lexington, MA, USA
-21-46 Hourly
-Internship
-21-46 Hourly
-Internship
-Healthtech &#x2022; Software &#x2022; Analytics &#x2022; Biotech &#x2022; Pharmaceutical &#x2022; Manufacturing
-Supports development of a medical device complaint investigation dashboard and centralized knowledge-base database. Responsibilities include cleaning and organizing historical complaint and laboratory testing data, identifying trends, creating visual reports, documenting data-quality issues, exploring GenAI tools, and preparing project demonstrations and handover documentation. The intern collaborates with engineers and complaint analysts in a regulated pharmaceutical environment and gains experience with data analytics, knowledge management, laboratory operations, and quality systems.
-Top Skills:
-Claude Copilot Excel Genai Power BI Python
 Ahold Delhaize USA
 Demand Systems Analyst Intern
 <age> Saved
@@ -92,10 +79,6 @@ AdTech &#x2022; eCommerce &#x2022; Food &#x2022; Marketing Tech &#x2022; Retail
 Analyze machine-learning settings in the RELEX demand planning module, with emphasis on weather data for retail forecasting. Evaluate forecast performance, assess data integrity and workflows, and develop configuration recommendations for the superuser team. The intern will support demand planning systems, business process improvement, and data-driven decision-making while participating in mentoring, development, networking, and project presentation activities.
 Top Skills:
 Data Analytics Machine Learning Excel MS Office Microsoft Powerpoint Programming Relex
-New
-Track Smarter, Apply Better.
-Ditch the spreadsheets. Organize your job search with our free Application Tracker.
-Use For Free
 TransUnion
 Data Analysis Internship - Summer 2027
 <age> Saved
@@ -105,6 +88,10 @@ Internship
 Internship
 Big Data &#x2022; Fintech &#x2022; Information Technology &#x2022; Business Intelligence &#x2022; Financial Services &#x2022; Cybersecurity &#x2022; Big Data Analytics
 Paid 12-week internship reviewing and normalizing driving violation data, researching state and local statutes, classifying DMV values, and updating coverage information in the system of record. The intern will support data accuracy for insurance products through research, basic data querying, and collaboration with data, technology, sales, and acquisition teams. This is a hybrid role requiring at least two days per week in a TransUnion office.
+New
+Cut your apply time in half.
+Use our AI Assistant to automatically fill your job applications.
+Use For Free
 BAE Systems, Inc.
 Customer Analyst Intern - Summer 2027
 <age> Saved
@@ -157,6 +144,17 @@ Information Technology &#x2022; Software &#x2022; Financial Services &#x2022; Qu
 As a PhD intern, you will develop and test trading strategies, perform statistical analysis, and collaborate with senior researchers.
 Top Skills:
 C&#x2B;&#x2B; Python R
+IDeaS
+Marketing Analytics Intern
+One Month Ago Saved
+Hybrid
+Bloomington, MN, USA
+Internship
+Internship
+Software &#x2022; Analytics &#x2022; Hospitality
+Supports cross-channel marketing attribution and influence modeling by documenting data sources, defining business rules, mapping and normalizing interaction data, testing reporting prototypes, and recommending implementation steps. The intern also assists with AWS marketing data organization, segmentation research, data hygiene, process documentation, and stakeholder communications. The role requires analytical thinking, thorough documentation, clear communication, and collaboration across marketing and technical teams.
+Top Skills:
+AWS Data Modeling Data Visualization Hubspot Marketing Automation Salesforce Spreadsheets SQL
 1
 2
 3

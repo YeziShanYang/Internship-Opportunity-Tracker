@@ -30,15 +30,14 @@ Contact Us
 Want to land a top tech internship?
 SEO Tech Developer can help you land one!
 SEO Tech Developer is a virtual intensive, free immersion program to propel first-year and sophomore computer science and software engineering college students to the next level — including a six-week summer residency. All are welcome to apply.
-Get the technical and interpersonal skills, training, and mentoring you need to compete for entry-level tech roles at the top tech companies and start-ups. Students receive a $6,000 stipend to cover expenses while participating in the residency!
-&nbsp;
-We&#8217;re thrilled to announce that the&nbsp; SEO Tech Developer Program &nbsp;application timeline has been updated! You will be able to submit your application from&nbsp; January 2026 – March 2026.
+Get the technical and interpersonal skills, training, and mentoring you need to compete for entry-level tech roles at the top tech companies and start-ups. Students receive a $5,000 stipend to cover expenses while participating in the residency!
+We&#8217;re thrilled to announce that the SEO Tech Developer Program application timeline has been updated! You will be able to submit your application from January 12, 2027 – March 1, 2027.
 By signing up, you’ll receive timely updates, important announcements, and exclusive insights straight to your inbox. Not a sophomore yet? Sign up here for our newsletter to receive timely updates, announcements and exclusive insights straight to your inbox.
 Apply Now
 See What Our Students Are Saying
 How Can SEO Tech Developer Help You?
 We empower you to code better, gain confidence, tell your story, and more:
-$6,000 stipend to hone your skills—that&#8217;s $1,000 a week!
+$5,000 stipend to hone your skills!
 1:1 tech coach with software engineering experience.
 opportunity to Attend Tech Dev Con in New York City.
 absolutely No cost to you—thanks to our sponsors.
@@ -52,7 +51,7 @@ Apply : Candidates complete their online application and submit their resume for
 Skills Profile : Qualified candidates are asked to complete a skills profile designed to capture their current programming skills via Codio
 Recruiter Conversation : Candidates connect with a recruiter to ask questions and learn about the SEO Tech Developer program
 Pre-Residency : Interns kick-off their summer of programming with part-time individual pre-work which, including comprehensive lessons on Data Structures and Algorithms
-Residency : Interns immerse in a virtual six-week summer training, including a stipend totaling $6,000
+Residency : Interns immerse in a virtual six-week summer training, including a stipend totaling $5,000
 Interview Prep : Interns take advantage of part-time behavioral and technical training resources including a paid LeetCode subscription to secure an internship for the following summer
 Looking Forward : Apply for internships that could lead to full time roles at partner firms and other leading tech companies + support from the SEO Tech Developer team
 Application Qualifications
@@ -61,19 +60,21 @@ Enrolled as a sophomore at an accredited, four-year US college or university OR 
 Computer Science, Computer Engineering, Statistics, Data Science, MIS, and other quantitative concentrations preferred. All majors considered.
 Experience with one or more programming languages is required (Python, Java, C++, etc.).
 3.0+ GPA preferred
+US citizenship
 Learn more by reading our FAQ now!
 SEO Tech Developer First-Year Academy is a two part virtual training program during the spring (8-weeks) and summer (4-weeks) , designed to propel first-year college students to the next level.
 This program is ideal for students already enrolled in tech-related majors or those who are undecided but interested in exploring computer science.
 Our introductory curriculum provides an accessible entry point into the world of coding, giving you a sneak peek into computer science fundamentals
 APPLY TODAY
-Applications open November 12, 2025
+Applications are open from December 14, 2026 -
+February 7, 2027
 APPLY TODAY!
-PHASE 1: SPRING 2025
+PHASE 1: SPRING 2027
 Focus: Python Basics
 Who: First-year college students
 Format: Mostly asynchronous sessions
 Outcome: Strong foundational skills &amp; Phase 2 invite
-PHASE 2: SUMMER 2025
+PHASE 2: SUMMER 2027
 Focus: Project-building &amp; teamwork
 Who: Phase 1 graduates
 Format: Live sessions and TA check-ins

@@ -349,6 +349,7 @@ Institutional Quality and Performance Assurance—Institutional Quality (IQPA-IQ
 Institutional Quality Group (IQPA-IQ)
 Institutional, Programmatic and SPP (FIN-INST)
 Intelligent &amp; Space Research - Space Instrument Realization (ISR5)
+IQPA-Institutional Quality Support Services/IQPA-QSS
 IQPA-IQ/Infrastructure Quality Group
 IQPA-IQ/IQPA-Infrastructure Quality
 IQPA-MPCL/Metrology Program &amp; Calibration Laboratory
@@ -369,6 +370,7 @@ ISR-3/Space Data Science and Software Systems Group
 ISR-4/ Space Electronics and Signal Processing
 ISR-4/Space Electronics and Signal Processing
 ISR-4/Space Electronics and Signal Processing Group
+ISR-5 / Space Instrument Realization
 ISR-5/Space Instrument Realization
 ISR-5/Space Instrument Realization Group
 ISR-6 / Space Remote Sensing and Data Science
@@ -662,6 +664,7 @@ SCL-3/Production Supply Chain
 SCL-DO/Supply Chain Logistics
 Security System Group (SO-SS)
 Security Systems Group/SO-SS
+SIGMA -1
 Sigma 2/Finishing Manufacturing Science Group
 SIGMA-1/ Fabrication Manufacturing Science
 SIGMA-1/Fabrication Manufacturing Science Group
@@ -1041,6 +1044,7 @@ Institutional Quality and Performance Assurance—Institutional Quality (IQPA-IQ
 Institutional Quality Group (IQPA-IQ)
 Institutional, Programmatic and SPP (FIN-INST)
 Intelligent &amp; Space Research - Space Instrument Realization (ISR5)
+IQPA-Institutional Quality Support Services/IQPA-QSS
 IQPA-IQ/Infrastructure Quality Group
 IQPA-IQ/IQPA-Infrastructure Quality
 IQPA-MPCL/Metrology Program &amp; Calibration Laboratory
@@ -1061,6 +1065,7 @@ ISR-3/Space Data Science and Software Systems Group
 ISR-4/ Space Electronics and Signal Processing
 ISR-4/Space Electronics and Signal Processing
 ISR-4/Space Electronics and Signal Processing Group
+ISR-5 / Space Instrument Realization
 ISR-5/Space Instrument Realization
 ISR-5/Space Instrument Realization Group
 ISR-6 / Space Remote Sensing and Data Science
@@ -1354,6 +1359,7 @@ SCL-3/Production Supply Chain
 SCL-DO/Supply Chain Logistics
 Security System Group (SO-SS)
 Security Systems Group/SO-SS
+SIGMA -1
 Sigma 2/Finishing Manufacturing Science Group
 SIGMA-1/ Fabrication Manufacturing Science
 SIGMA-1/Fabrication Manufacturing Science Group
