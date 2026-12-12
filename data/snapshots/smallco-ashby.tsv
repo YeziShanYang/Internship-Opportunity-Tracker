@@ -25,7 +25,6 @@ bild-ai
 bridgeneurotech
 brightstar-ai
 chartahealth
-circleback
 collinear-ai
 colonist
 conductorai
@@ -154,6 +153,7 @@ afterquery	Software Engineering Intern @ San Francisco	Type=Intern; URL=https://
 allen-control-systems	Computer Vision/Machine Learning Intern, 2027 @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/allen-control-systems/a7831fef-7125-4c03-b828-5f0472989037
 allen-control-systems	Systems Engineering Intern, 2027 @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/allen-control-systems/9945f76d-6d03-45f0-b431-fc69d31f5476
 allen-control-systems	Technical Design Artist, Intern 2027 @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/allen-control-systems/476bf9ef-17f2-41fd-ae07-ba1090668677
+antares	Directed Energy Intern - Summer 2027 @ Los Angeles	Type=Intern; URL=https://jobs.ashbyhq.com/Antares/47ed8dfd-130d-4b5c-9e08-52b0152022c1
 antares	Electrical Engineering Intern - Summer 2027 @ Los Angeles	Type=Intern; URL=https://jobs.ashbyhq.com/Antares/3061297c-a666-47be-a58a-b62881bf183d
 antares	Government Affairs Intern @ DC	Type=Intern; URL=https://jobs.ashbyhq.com/Antares/0ba5a72f-35b5-451e-b05a-8f96c9d3101e
 antares	IT Helpdesk Intern - Summer 2027 @ Los Angeles	Type=Intern; URL=https://jobs.ashbyhq.com/Antares/c06333ba-ce06-43c2-be34-615a3582d5df
@@ -214,10 +214,12 @@ base-power	Deployments Engineering Intern @ Austin, TX	Type=Intern; URL=https://
 base-power	Deployments Operations Intern @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/base-power/7be0dc29-e42c-4a1f-8512-fd94c13aabf2
 base-power	Design Intern @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/base-power/5edd4bd5-ed18-4bb6-bad4-ab67d95f00bd
 base-power	Electrical Engineering Intern @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/base-power/7284737d-7e04-43e0-af1f-858103f64e97
+base-power	Electrical Engineering Intern @ San Carlos, CA	Type=Intern; URL=https://jobs.ashbyhq.com/base-power/5b89ac7c-732a-460a-bf28-ed729ee057af
 base-power	Embedded Software Engineering Intern @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/base-power/a8ee9a66-e90b-42c2-a4a2-28d997c3e8c7
 base-power	Finance & Business Operations, MBA Intern @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/base-power/35b85c17-d6bc-4645-83f0-782049febce7
 base-power	Growth Intern @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/base-power/21470d4f-c3bd-4e04-a15a-2b45f8fe7b64
 base-power	Hardware Engineering Intern @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/base-power/f22cee0e-55d9-42cd-806e-1c1fc7217770
+base-power	Hardware Engineering Intern @ San Carlos, CA	Type=Intern; URL=https://jobs.ashbyhq.com/base-power/805b2e2d-d067-4b40-8284-35d6f2a313a4
 base-power	Hardware Reliability & Test Engineering Intern @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/base-power/fbb553e1-5fb8-49a1-b5a5-9c7dde6b4406
 base-power	Hardware Sourcing Intern @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/base-power/7ba325d9-4256-4567-83a4-8dd9c72a0d10
 base-power	Hardware Technical Program Management Intern @ Austin, TX	Type=Intern; URL=https://jobs.ashbyhq.com/base-power/c6228333-5f84-4363-9a3a-fd1dfb8ad1a2
@@ -257,7 +259,6 @@ bridgeneurotech	ML Software Engineering Intern (PhD) @ Redwood City	Type=Intern;
 bridgeneurotech	Neuroscience Research Intern (PhD) @ Redwood City	Type=Intern; URL=https://jobs.ashbyhq.com/bridgeneurotech/132b90e6-ec6f-4d70-aeb1-42ce9d566f42
 brightstar-ai	Applied AI Engineer Intern - Advancing Agent Quality @ Miami	Type=FullTime; URL=https://jobs.ashbyhq.com/brightstar-ai/a72ffc7e-38ba-4d7c-8d08-cac6b9974024
 chartahealth	Software Engineer (FDE / Platform) - Intern @ San Francisco	Type=Intern; URL=https://jobs.ashbyhq.com/chartahealth/0c76d54d-0ca8-4ab6-b360-c2dbae7b17cf
-circleback	Software Engineering Intern (Summer 2027) @ San Francisco	Type=Intern; URL=https://jobs.ashbyhq.com/circleback/2bb6be67-d1a8-42f7-bb1b-64ee36bf613f
 collinear-ai	MTS - Research Scientist Internship @ Sunnyvale, California	Type=FullTime; URL=https://jobs.ashbyhq.com/collinear-ai/ae85fd08-dfd8-42e5-9b3b-9921ba24742b
 colonist	Product Developer Intern @ Any Location	Type=FullTime; URL=https://jobs.ashbyhq.com/colonist/b9285b46-6972-4443-b34f-8d74631a0dbd
 conductorai	Software Engineer Intern @ New York City	Type=Intern; URL=https://jobs.ashbyhq.com/conductorai/d6a1b110-10ad-4b5e-83a0-88c5fd7bc891
@@ -333,7 +334,6 @@ helion	Electrical Engineering Summer 2027 Intern @ Everett, WA	Type=Intern; URL=
 helion	Plasma Diagnostics Summer 2027 Intern @ Everett, WA	Type=Intern; URL=https://jobs.ashbyhq.com/helion/fdf8229e-34e4-45f2-b97e-57d056f46a31
 heliux	Software Engineer (Internship, Spring 2027) @ San Francisco, CA (HQ)	Type=Intern; URL=https://jobs.ashbyhq.com/heliux/c71c0650-b6f7-491f-b291-6b280f58ee9c
 heliux	Software Engineer (Internship, Summer 2027) @ San Francisco, CA (HQ)	Type=Intern; URL=https://jobs.ashbyhq.com/heliux/ff2b6f4b-00d0-4afe-b4f5-2dbf443409ef
-ibotta	Accounting Intern @ Hybrid - Denver	Type=FullTime; URL=https://jobs.ashbyhq.com/ibotta/f8880452-62af-4b0d-96ab-6e0943dd4fbf
 ibotta	Business Development Intern @ Hybrid - Denver	Type=FullTime; URL=https://jobs.ashbyhq.com/ibotta/380e4faa-7142-48b8-a926-83f52632b6e4
 ibotta	Business Intelligence Intern @ Hybrid - Denver	Type=FullTime; URL=https://jobs.ashbyhq.com/ibotta/3a27a6fc-5d2c-4b88-8b19-8f9f7094f899
 ibotta	Client Partnerships Intern @ Hybrid - Denver	Type=FullTime; URL=https://jobs.ashbyhq.com/ibotta/f15fb348-99de-441d-91c2-06d9b4c7f70c
@@ -341,7 +341,6 @@ ibotta	Data Engineering Intern @ Hybrid - Denver	Type=FullTime; URL=https://jobs
 ibotta	Information Security Intern @ Hybrid - Denver	Type=FullTime; URL=https://jobs.ashbyhq.com/ibotta/bc7c532d-931a-40fb-8c6c-b6939dd98582
 kognitos	Software Engineer Intern (AI-Native) — Fall 2026 @ San Jose - HQ	Type=FullTime; URL=https://jobs.ashbyhq.com/Kognitos/a3c5bd4c-f6fb-4eb0-b943-e0e1a1d878c5
 kos.ai	Software Engineer Intern @ San Francisco	Type=FullTime; URL=https://jobs.ashbyhq.com/kos.ai/efab6ffb-9658-47f7-8b5f-a295c55957d3
-maxinsights	Data Collection Intern @ Santa Clara	Type=FullTime; URL=https://jobs.ashbyhq.com/maxinsights/ad3525be-df56-444f-9485-a20b25f392bc
 maxinsights	Machine Learning Engineer Intern - Video Foundation Models & Agentic AI @ Santa Clara	Type=FullTime; URL=https://jobs.ashbyhq.com/maxinsights/5c921b00-e1eb-47d1-8a1b-ca50e5ac926d
 mechanize	Software Engineering Intern @ San Francisco	Type=FullTime; URL=https://jobs.ashbyhq.com/mechanize/d148d54f-6db7-4c28-9699-0304596f554e
 mercor	Data Science Intern @ San Francisco	Type=FullTime; URL=https://jobs.ashbyhq.com/mercor/11516609-e54b-4087-87c2-e84a8bafbb5a
@@ -356,7 +355,9 @@ n1	New Grad Software Engineer (Full Stack) @ New York City	Type=FullTime; URL=ht
 n1	Software Engineer Intern (Backend, Rust) @ New York City	Type=Intern; URL=https://jobs.ashbyhq.com/n1/afe7deb5-9cfd-4926-bcb4-058d418592a6
 n1	Software Engineer Intern (Fullstack) @ New York City	Type=Intern; URL=https://jobs.ashbyhq.com/n1/298585c3-96b1-4728-8d37-31482f85a064
 neocognition	Research Intern @ Palo Alto	Type=Intern; URL=https://jobs.ashbyhq.com/neocognition/f6b58e72-94eb-4090-a84e-d96197ffeb76
+netic	Forward Deployed Engineer (New Grad) @ San Francisco	Type=FullTime; URL=https://jobs.ashbyhq.com/netic/6cf904cf-6859-447d-a6c8-69cdc22ed717
 netic	Software Engineer, Intern @ San Francisco	Type=Intern; URL=https://jobs.ashbyhq.com/netic/4fdf0ad2-7cc7-465d-8045-80adf42e90f1
+netic	Software Engineer, Product (New Grad) @ San Francisco	Type=FullTime; URL=https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf
 northwoodspace	Lifecycle Electrical Engineer (Prism) - New Grad @ Torrance, CA	Type=FullTime; URL=https://jobs.ashbyhq.com/northwoodspace/ca559bda-f67e-4bbd-a9d8-4737b5fe02e0
 notion	Product Design Intern (Summer 2027) @ New York, New York	Type=Intern; URL=https://jobs.ashbyhq.com/notion/ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9
 notion	Software Engineer Intern (Summer 2027) @ San Francisco, California	Type=Intern; URL=https://jobs.ashbyhq.com/notion/3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c
@@ -470,7 +471,7 @@ skydio	PhD Autonomy Engineer Intern, 2027 @ San Mateo, California, United States
 skydio	Process Engineering Intern - Summer 2027 @ Hayward, California, United States	Type=Intern; URL=https://jobs.ashbyhq.com/skydio/6e76d5fa-981e-4986-955b-602aa6ddcb1b
 skydio	Product Design Engineer Intern @ San Mateo, California, United States	Type=Intern; URL=https://jobs.ashbyhq.com/skydio/e541e878-567c-4c03-add8-baf19c63418f
 skydio	Software Engineer Intern - Summer 2027 @ San Mateo, California, United States	Type=Intern; URL=https://jobs.ashbyhq.com/skydio/79fdda46-4ff5-42c7-b208-55f2084cdb8c
-skydio	Solutions Engineer – State, Local, Educational (SLED) Campus Security @ US CA San Mateo	Type=FullTime; URL=https://jobs.ashbyhq.com/skydio/2c431bf5-16ad-4ae2-84e6-6e8e3f73c2b2
+skydio	Solutions Engineer – State, Local, Educational (SLED) Campus Security @ US Remote	Type=FullTime; URL=https://jobs.ashbyhq.com/skydio/2c431bf5-16ad-4ae2-84e6-6e8e3f73c2b2
 skydio	Systems Engineering Intern @ San Mateo, California, United States	Type=Intern; URL=https://jobs.ashbyhq.com/skydio/33f1f123-8cec-4e6a-b125-e8831603a62a
 skydio	UX Product Design Intern @ San Mateo, California, United States	Type=Intern; URL=https://jobs.ashbyhq.com/skydio/1f3826bd-12da-41c5-a8ad-7b4efc9483b1
 skydio	Wireless Hardware Engineer Intern - Summer 2027 @ San Mateo, California, United States	Type=Intern; URL=https://jobs.ashbyhq.com/skydio/1ac972b1-8094-4765-8869-63e1c4d50dea
@@ -496,6 +497,8 @@ valstad	Software Engineering Intern, 3D & Manufacturing Applications @ Austin	Ty
 vendelux	Data Intern @ New York, NY	Type=FullTime; URL=https://jobs.ashbyhq.com/Vendelux/ec44a794-9622-444e-a789-491fa12726dd
 vital-lyfe	Electrical Engineering Internship - Summer 2027 @ Los Angeles - Greater Area	Type=FullTime; URL=https://jobs.ashbyhq.com/vital-lyfe/e18ed2cd-2172-4971-8de0-c52a875b9fd0
 vital-lyfe	Marketing Intern - Summer 2027 @ Los Angeles - Greater Area	Type=FullTime; URL=https://jobs.ashbyhq.com/vital-lyfe/a3cb1fe6-d67b-4742-a7c1-a416eb021003
+vital-lyfe	Mechanical Engineering Internship - Summer 2027 @ Los Angeles - Greater Area	Type=FullTime; URL=https://jobs.ashbyhq.com/vital-lyfe/47fae5bd-29f1-4c67-ab09-071a34d5247a
+vital-lyfe	Membrane Science Internship - Summer 2027 @ Los Angeles - Greater Area	Type=FullTime; URL=https://jobs.ashbyhq.com/vital-lyfe/04fa8f15-e129-4cf0-8c2a-af9c773d51d2
 vital-lyfe	Software Engineering Internship - Summer 2027 @ Los Angeles - Greater Area	Type=FullTime; URL=https://jobs.ashbyhq.com/vital-lyfe/5b5e7e6d-d59e-410b-9a7f-619717c3c942
 vital-lyfe	Supply Chain Engineer Internship - Summer 2027 @ Los Angeles - Greater Area	Type=FullTime; URL=https://jobs.ashbyhq.com/vital-lyfe/0a604bb1-8230-45fa-8f65-5101e5774a8c
 wincent	Engineering Incubator for Final-Year Students and Fresh Graduates @ Bratislava	Type=Intern; URL=https://jobs.ashbyhq.com/wincent/c5b4a974-5cbb-498b-bd9e-3fd6cfbe357b

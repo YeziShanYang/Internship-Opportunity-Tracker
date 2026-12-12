@@ -2,6 +2,12 @@ https://jefferies.tal.net/vx/mobile-0/appcentre-1/brand-4/candidate/jobboard/vac
 Campus Opportunities
 Jefferies
 <timestamp>
+https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/2067-2027-Off-Cycle-Internship-Investment-Banking-Singapore-mid-Feb-27-start/en-GB
+2027 Off-Cycle Internship - Investment Banking - Singapore (mid-Feb'27 start)
+<timestamp>
+<timestamp>
+ID:2067
+Title:2027 Off-Cycle Internship - Investment Banking - Singapore (mid-Feb'27 start)
 https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/2066-2027-Tax-Accounting-Internship-New-York/en-GB
 2027 Tax Accounting Internship - New York
 <timestamp>
@@ -128,18 +134,18 @@ https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl
 <timestamp>
 ID:1961
 Title:2027 Human Resources Summer Analyst Program – Jersey City, Compensation and Benefits
-https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/1949-2027-Private-Credit-Investment-Analyst-Programme-London/en-GB
-2027 Private Credit Investment Analyst Programme - London
-<timestamp>
-<timestamp>
-ID:1949
-Title:2027 Private Credit Investment Analyst Programme - London
 https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/1954-2027-Quant-Fulltime-Programme-Masters-London/en-GB
 2027 Quant Fulltime Programme (Masters) - London
 <timestamp>
 <timestamp>
 ID:1954
 Title:2027 Quant Fulltime Programme (Masters) - London
+https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/1949-2027-Private-Credit-Investment-Analyst-Programme-London/en-GB
+2027 Private Credit Investment Analyst Programme - London
+<timestamp>
+<timestamp>
+ID:1949
+Title:2027 Private Credit Investment Analyst Programme - London
 https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/1823-2027-Investment-Banking-Off-Cycle-Internship-Madrid-Country-Coverage-Team-February-August-start/en-GB
 2027 Investment Banking Off-Cycle Internship - Madrid, Country Coverage Team (February/August start)
 <timestamp>

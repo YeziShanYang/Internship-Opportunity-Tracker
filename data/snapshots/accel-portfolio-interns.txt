@@ -51,7 +51,7 @@ View job
 Machine Learning Engineer Intern, Summer 2027
 GoFundMe
 Location: San Francisco, CA, USA
-Compensation: USD 75-75 / hour
+Compensation: USD 50-50 / hour
 Posted <age>
 Series A
 Internship
@@ -98,10 +98,10 @@ Internet Services
 Peer To Peer
 + 99 more
 View job
-Data Science Intern, Summer 2027
+Data Science Intern, Masters or PHD Summer 2027
 GoFundMe
 Location: San Francisco, CA, USA
-Compensation: USD 75-75 / hour
+Compensation: USD 50-50 / hour
 Posted <age>
 Series A
 Internship
@@ -251,7 +251,7 @@ View job
 MBA Business Operations Intern, Summer 2027
 GoFundMe
 Location: San Francisco, CA, USA
-Compensation: USD 75-75 / hour
+Compensation: USD 50-50 / hour
 Posted <age>
 Series A
 Internship
@@ -276,7 +276,7 @@ View job
 MBA Product Management Internship, Summer 2027
 GoFundMe
 Location: San Francisco, CA, USA
-Compensation: USD 75-75 / hour
+Compensation: USD 50-50 / hour
 Posted <age>
 Series A
 Internship

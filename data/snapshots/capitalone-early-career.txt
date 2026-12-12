@@ -89,26 +89,26 @@ Who we&rsquo;re looking for : First-year students or sophomores pursuing a quant
 For more info:&nbsp; Analyst Early Experiences - AnalystEE@capitalone.com &nbsp;
 Check out the Students &amp; Grads event page to find info sessions on the programs and connect with the recruiting teams.
 ALL JOBS
-R247703
-Accounting, Audit and Tax Manager
-R246105
-Business Manager - Auto Strategy
-R243495
-Senior Business Analyst, Credit Loss Forecasting
-R1007345
-Senior Manager Front-end Engineer
-R1007358
-Integration Engineer 4, Shopping Tech (Remote- Eligible)
-R1007378
-Manager, Product Management - Card Credit Bureau Reporting
-R1007216
-Full Stack Engineer 5 - Sr Manager (Individual Contributor) - Enterprise Technology (AWS, Java, GoLang, Spring Boot)
-R1007351
-Site Reliability Engineer 5, Shopping Tech (Remote - Eligible)
-R1006726
-Senior Associate, Product Manager, Small Business Bank Digital Servicing
-R1007382
-Full-stack Engineer 4 (Manager, IC)
+R248773
+Principal Analyst, SOX and Risk Advisory
+R247500
+Senior Financial Analyst
+R242848
+Lead Software Engineer - Full Stack Engineer
+R236894
+Sr. Operations Representative
+R1007521
+Senior Business Manager- Enterprise Services &amp; Supplier Product, Risk &amp; Ops
+R1007540
+Principal Project Manager - Tech Onboarding, Instructional Design
+R1007567
+Senior Business Analyst- Enterprise Services &amp; Supplier Product, Risk &amp; Ops
+R1007329
+Sr. Manager, Cyber Security
+R1007226
+Manager, Product Management, Money Management Data and Insights
+R1007520
+Senior Associate, Social Media Strategy &amp; Execution (Auto)
 View all of our available opportunities
 Related Content
 Find your match with our development programs
