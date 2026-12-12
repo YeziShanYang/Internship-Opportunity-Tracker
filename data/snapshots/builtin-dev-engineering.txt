@@ -44,32 +44,6 @@ Other &#x2022; Utilities
 This 11-week internship provides hands-on software engineering experience building APIs, microservices, cloud-native applications, and enterprise platforms. Interns may develop AI-enabled automation, improve platform reliability, research emerging technologies, build prototypes, and collaborate with engineers, architects, product owners, and cross-functional teams. Projects may involve REST APIs, databases, cloud technologies, DevOps, CI/CD, containers, Kubernetes, and observability tools.
 Top Skills:
 Ai Agents AWS Azure Ci/Cd Containers Databases DevOps GCP Generative Ai Git Java JavaScript Kubernetes Llms Microservices Monitoring And Observability Tools Python Rest Apis
-T-Mobile
-Summer 2027 FinTech Platforms Software Engineer Internship
-<age> Saved
-In-Office
-Frisco, TX, USA
-27-50 Hourly
-Internship
-27-50 Hourly
-Internship
-Other &#x2022; Utilities
-Software engineering interns will develop and test backend services, REST APIs, automation scripts, and integration tools for FinTech platforms. They will troubleshoot application issues, analyze logs, improve reliability, participate in Agile ceremonies and code reviews, and complete a mentored engineering project from design through demonstration. The role provides hands-on experience with enterprise financial technology, partner integrations, software testing, and modern engineering practices.
-Top Skills:
-Ci/Cd Cloud Technologies Git HTTP Java JSON Microservices Python Rest Apis Spring Boot SQL
-T-Mobile
-Summer 2027 Software Engineering Internship
-<age> Saved
-In-Office
-Atlanta, GA, USA
-27-50 Hourly
-Internship
-27-50 Hourly
-Internship
-Other &#x2022; Utilities
-Software engineering interns will build and enhance backend APIs, services, databases, data pipelines, anomaly detection, and AI-powered dashboards supporting device procurement, order management, inventory, and fulfillment. They will participate in design, coding, testing, code reviews, sprint planning, deployment, and documentation while collaborating with experienced engineers and business partners.
-Top Skills:
-Ai/Ml AWS Azure Ci/Cd Data Visualization Datadog GCP Git Grafana Java Junit Microservices Mockito MySQL NoSQL Postgres Restful Apis Splunk Spring Boot SQL
 Genius Sports
 Summer Engineering Internship 2027
 <age> Saved
@@ -107,10 +81,6 @@ Automotive &#x2022; Hardware &#x2022; Robotics &#x2022; Software &#x2022; Transp
 Develop ADAS feature and algorithm building blocks, integrate Simulink models into MATLAB and CarMaker test environments, create test cases, debug and document issues, and perform systems testing on benches and in vehicles. The intern will collaborate with engineering teams to improve manufacturing systems and validate product performance against customer requirements.
 Top Skills:
 Adas Carmaker Matlab Microsoft Office Suite Simulink
-New
-Cut your apply time in half.
-Use our AI Assistant to automatically fill your job applications.
-Use For Free
 Micron Technology
 Intern - IT Software Engineer
 <age> Saved
@@ -122,6 +92,10 @@ Artificial Intelligence &#x2022; Hardware &#x2022; Information Technology &#x202
 Develop and maintain software that automates semiconductor fabrication equipment and integrates with internal systems. Responsibilities include coding, testing, debugging, implementing enhancements, troubleshooting issues, documenting specifications, researching technologies, and participating in code reviews. The intern will collaborate with software engineers and other team members while gaining experience with scripting, Unix systems, APIs, version control, testing, DevOps, and monitoring tools.
 Top Skills:
 APIs Azure Devops Git Itil Perl Python Splunk Unix
+New
+Cut your apply time in half.
+Use our AI Assistant to automatically fill your job applications.
+Use For Free
 Whatnot
 Software Engineer Intern (Summer 2027)
 <age> Saved
@@ -194,7 +168,7 @@ Agentic Workflows AWS Azure C C&#x2B;&#x2B; Docker GCP Java Kubernetes Large Lan
 5
 ...
 ...
-77
+78
 Let Your Resume Do The Work
 Upload your resume to be matched with jobs you're a great fit for.
 All Filters
