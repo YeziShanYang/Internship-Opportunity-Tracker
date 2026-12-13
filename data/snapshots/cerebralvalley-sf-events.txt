@@ -21,84 +21,29 @@ Agents in 2027 and Beyond
 Mon, Dec 14 · 9:30 AM PST
 San Francisco, CA
 Judge Demo Day will explore whether AI agents will remain viable tools in 2027 and beyond, featuring startup presentations and a showcase in partnership with Gravitational Ventures and AWS. Vijil AI’s Ray Paik will also present.
-Dec 12
-Anthropic x Microsoft x Durable Intelligence: Swarm Engineering Hackathon
-Sat, Dec 12 · 9:30 AM PST LIVE
-Mountain View, CA
-Engineers, researchers, and technical founders will build autonomous agent swarms for a live space-enterprise simulation, competing to launch, return safely, and sustain an industry. The hackathon will feature talks from Anthropic, Microsoft, and Durable Intelligence, plus finalist demos judged by experts from all three organizations.
 Dec 9
 NeurIPS 2026 - The Fortieth Annual Conference on Neural Information Processing Systems
 Wed, Dec 9 · 6:00 AM PST LIVE
 NeurIPS Conference Venue
 The Fortieth Annual Conference on Neural Information Processing Systems will bring together leading researchers and practitioners to discuss cutting-edge advances in deep learning, machine learning, and AI. Top-tier academics and industry experts will showcase groundbreaking work spanning neural architectures, optimization, and real-world applications.
-Dec 12
-PondAI Growthathon
-Sat, Dec 12 · 9:30 AM PST LIVE
-San Francisco, CA
-Pond Growthathon will bring 25 marketers, creators, and growth-minded professionals together for a one-day, hands-on challenge to grow a startup. Teams will tackle a real growth brief from 10:00 AM to 2:30 PM in a competition focused on execution. The prize: The winner is guaranteed a position at Pond AI.
-Dec 12
-Anthropic x Microsoft x Durable Intelligence: Swarm Engineering Hackathon
-Sat, Dec 12 · 9:30 AM PST LIVE
-Mountain View, CA
-Engineers, researchers, and technical founders will build autonomous agent swarms for a live space-enterprise simulation, competing to launch, return safely, and sustain an industry. The hackathon will feature talks from Anthropic, Microsoft, and Durable Intelligence, plus finalist demos judged by experts from all three organizations.
-Dec 12
-Santa’s Agenthon: Build Agents, Save Christmas
-Sat, Dec 12 · 10:00 AM PST LIVE
-San Francisco, CA
-On December 13, engineers will spend the day building AI agents to tackle Santa’s workshop crisis, from tracking gifts to securing exposed credentials. Presented by 1Password, the hackathon will wrap with live demos and $10,000 in prizes, including Mac Minis.
-Dec 12
-Merry Shipmas
-Sat, Dec 12 · 10:00 AM PST LIVE
-Frontier Tower
-Merry Shipmas will kick off online Friday, December 11, then bring builders together Saturday to create AI-powered projects and find their first users within seven days. The Christmas-themed hackathon will run from 10 a.m. to 6 p.m. on December 12.
-Dec 12
-AI Hackathon: Sales Copilot AI
-Sat, Dec 12 · 11:00 AM PST LIVE
-San Francisco, CA
-Builders, founders, and AI enthusiasts will develop working AI sales copilots that tackle challenges like lead prioritization, follow-ups, and real-time coaching, with top prototypes eligible for equity-based prizes. Judges will include professionals affiliated with OpenAI, Y Combinator, Google, Apple, Cisco, NVIDIA, and Perplexity, alongside Stanford GSB/MSx alumni.
-Dec 12
-From AI to Humanity, to Ourselves: Inner Work After AI
-Sat, Dec 12 · 2:00 PM PST LIVE
-Mountain View, CA
-Wangpeng An will share how working with AI can become a form of inner work, then lead an open discussion on why developing body, mind, and spirit may be a lasting human pursuit as machines take on more physical and mental tasks. The Chinese-language session will be designed for people with prior experience in meditation, Vipassana, or other forms of self-reflection.
-Dec 12
-Silent Reading at Imbue: Christmas Book Swap + Cookie Exchange
-Sat, Dec 12 · 2:00 PM PST LIVE
-San Francisco, CA
-The final Read in the Park gathering of 2026 will bring readers together for an hour of silent reading, small-group book conversations, and relaxed social time, with an optional Christmas book swap and cookie exchange. Imbue will offer a brief welcome and share what they’re building.
-Dec 12
-Breaking Models AI Security
-Sat, Dec 12 · 2:30 PM PST LIVE
-3200 Patrick Henry Dr suite 260
-This hands-on AI security session will build an LLM gateway with rate limiting, hard spending caps, and circuit breakers, then test it against attacks from the earlier sessions. Beginners are welcome; bring a laptop with Python, and a short recap will cover the previous parts.
-Dec 12
-Winter Networking Mixer
-Sat, Dec 12 · 6:00 PM PST
-Berkeley, CA
-AI Infra @ Berkeley’s 2026 Winter Mixer will bring students, alumni, and industry professionals together to exchange ideas on AI infrastructure, semiconductors, computing, energy, and data centers. Attendees will celebrate a semester of new connections and explore opportunities shaping the next year.
-Dec 12
-Anvil Holiday Party
-Sat, Dec 12 · 6:00 PM PST
-San Francisco, CA
-The year-end gathering will bring together a founding OpenAI Codex researcher, Microsoft AI foundation-model researchers, and engineers and founders from SpaceX, Tesla, NASA, and hardware startups. Guests will explore hands-on hardware exhibits and the intersection of AI and physical design, with food, games, music, and a prize drawing.
 Dec 13
 IFM PAN 2 World Model Build Day
-Sun, Dec 13 · 9:00 AM PST
+Sun, Dec 13 · 9:00 AM PST LIVE
 San Francisco, CA
 Developers, tool builders, and application creators will spend a full day building with FastPAN2, IFM’s world model that simulates what happens next from a starting image and “what if.” Projects will tackle tools or real-world applications across fields like robotics, science, sports, and games, with $5,000 in cash prizes and a T-shirt for every participant.
 Dec 13
 Personal Agents Hackathon
-Sun, Dec 13 · 9:00 AM PST
+Sun, Dec 13 · 9:00 AM PST LIVE
 San Francisco, CA
 Engineers, hackathon regulars, and aspiring agent founders will build personal agents that handle real-world chores, using browser automation, isolated microVMs, and trace-based evaluations. VCs and senior big-tech engineers will judge live demos, with cash prizes and Photon API credits on offer.
 Dec 13
 Santa’s Agenthon: Build Agents, Save Christmas
-Sun, Dec 13 · 10:00 AM PST
+Sun, Dec 13 · 10:00 AM PST LIVE
 San Francisco, CA
 On December 13, 200 engineers will build AI agents to help restore Santa’s workshop, tackling missions from gift recommendations to security and incident response. Presented by 1Password and You.com, the day will feature tools and mentorship, live demos, and $10,000 in prizes, including a Mac Studio.
 Dec 13
 Sleigh the Backlog: Vercel x Factory Hackathon
-Sun, Dec 13 · 10:00 AM PST
+Sun, Dec 13 · 10:00 AM PST LIVE
 San Francisco, CA
 The hackathon will turn Vercel Board tasks into automated workstreams, with Factory Droids and eve agents handling fixes and repetitive workflows, testing in Vercel Sandbox, and shipping to Vercel. Teams will use the Factory Droid SDK and Automations to keep the workflow running beyond the hackathon.
 Dec 13
@@ -126,3 +71,53 @@ Agents in 2027 and Beyond
 Mon, Dec 14 · 9:30 AM PST
 San Francisco, CA
 Judge Demo Day will explore whether AI agents will remain viable tools in 2027 and beyond, featuring startup presentations and a showcase in partnership with Gravitational Ventures and AWS. Vijil AI’s Ray Paik will also present.
+Dec 14
+Annie Liang: AI and the Production of Ideas
+Mon, Dec 14 · 12:00 PM PST
+Gates Building
+Annie Liang, Associate Professor at Northwestern University, will present a DEL Seminar on AI and the production of ideas. The talk will explore how artificial intelligence may shape idea quality, research frontiers, and welfare through a model of research.
+Dec 14
+Robots In The Loop
+Mon, Dec 14 · 4:30 PM PST
+Cooley LLP
+PeKe Labs and Cooley will bring robot builders and backers together for Robots in the Loop, featuring working robots and live demos. Attendees will get the first public look at PeKe’s force-sensing gripper in action, with its force readout shown live.
+Dec 14
+Design &amp; Be Merry | Holiday Party For Builders
+Mon, Dec 14 · 6:00 PM PST
+Arcana
+Designers, product leaders, and builders will unwind at a holiday gathering featuring a candid conversation on how AI will expand design’s influence and elevate skills like vision, judgment, and stakeholder alignment. Cris Dobbins, Soffi founder and former HashiCorp founding designer through its IPO, will speak with Melina McLarty, IBM GM leading roughly 900 people across design, product, and engineering and former HashiCorp chief design officer.
+Dec 14
+World Mechanics Happy Hour
+Mon, Dec 14 · 6:00 PM PST
+San Francisco, CA
+World Mechanics will host an intimate gathering for researchers, applied engineers, and operators exploring interpretability in physical-world AI. Discussions will cover detecting errors and risks, understanding internal representations, and developing more interpretable physical foundation models.
+Dec 14
+Consumer Founders &amp; VCs
+Mon, Dec 14 · 6:00 PM PST
+San Francisco, CA
+Consumer founders, consumer-focused VCs, and people behind familiar apps will trade views on how AI reaches everyday users, debate whether agentic AI matters beyond San Francisco, and hear demos from emerging builders. The evening will wrap with a rooftop afterparty and a holiday spread featuring extra sushi.
+Dec 14
+Why you should found an AI safety startup
+Mon, Dec 14 · 6:30 PM PST
+501 Folsom St
+AI safety leaders will unpack practical challenges in alignment, verification, monitoring, and resilience, alongside the funding landscape. The event will also spotlight Entrepreneur First’s Fulcrum initiative, which aims to help launch dozens of AI safety startups.
+Dec 14
+Women in Tech, Fintech, AI, Startups, Networking Event &amp; Elevator Pitch SF
+Mon, Dec 14 · 7:00 PM PST
+Fahy&#x27;s Fog &amp; Barrel
+Attendance will require registration through the official ticket link; a Meetup RSVP alone will not guarantee entry.
+Dec 14
+Women in AI, Tech &amp; Digital Innovation Networking
+Mon, Dec 14 · 7:00 PM PST
+245 Front St
+The event will spotlight women shaping artificial intelligence, technology, startups, and digital innovation, creating opportunities for meaningful professional connections.
+Dec 14
+December Screening
+Mon, Dec 14 · 7:45 PM PST
+2149 Chestnut St
+Machine Cinema Presents will screen a fresh selection of standout films from the global AI filmmaking community, followed by a guest speaker sharing their creative process. Filmmakers can also submit films up to four minutes for consideration.
+Dec 15
+Agentic AI Hackathon 2.0
+Tue, Dec 15 · 9:30 AM PST
+AWS Builder Loft
+The 8-hour Agentic AI Hackathon will bring coders, designers, and creative problem-solvers together to build impactful products, with expert mentorship, team challenges, prizes, and project demos for industry leaders. Attendees will also have opportunities to network and learn throughout the event.
