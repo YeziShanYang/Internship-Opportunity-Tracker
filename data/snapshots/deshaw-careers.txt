@@ -124,9 +124,6 @@ New York
 Senior Executive Assistant : The D.&nbsp;E.&nbsp;Shaw group seeks a highly organized, resourceful, proactive individual to provide exceptional administrative and operational support to senior executives at the firm.&hellip;
 Financial Operations / Strategy and Business Development
 New York
-Financial Analysis & Reporting Associate : The D.&nbsp;E.&nbsp;Shaw group seeks a highly organized, resourceful, and proactive individual to join its Financial Analysis & Reporting (FA&R) team within Financial Operations. FA&R&hellip;
-Financial Operations / Strategy and Business Development
-New York
 Financial Analysis & Reporting Senior Manager : The D.&nbsp;E.&nbsp;Shaw group seeks a leader with impressive commercial judgment, critical thinking, and communication skills to join its Financial Analysis & Reporting (FA&R) team within&hellip;
 Financial Operations
 New York
@@ -262,6 +259,9 @@ New York
 Lead Modern Workplace Engineer : The D.&nbsp;E.&nbsp;Shaw group seeks a lead-level engineer to join its End User Computing (EUC) team. The EUC team is responsible for engineering and operations across the firm’s end-user&hellip;
 Technology
 New York
+Linux Engineer, Cloud Compute : The D.&nbsp;E.&nbsp;Shaw group seeks a skilled Linux engineer to join its Systems team and help extend the firm's large on-premises compute environment into the cloud. The Systems team&hellip;
+Technology
+New York
 MBOT Chief of Staff : The D.&nbsp;E.&nbsp;Shaw group seeks a chief of staff to join its Middle & Back Office Technology (MBOT) group. The MBOT team is responsible for developing and supporting technology&hellip;
 Technology
 New York
@@ -287,9 +287,6 @@ Systems Administrator (New York) : The D.&nbsp;E.&nbsp;Shaw group seeks motivate
 Technology
 Singapore
 Systems Administrator (Singapore) : The D.&nbsp;E.&nbsp;Shaw group seeks a motivated systems administrator with an impressive record of academic and/or professional achievement to join its Systems team. This team partners&hellip;
-Technology
-New York
-Systems: Cloud Engineer : The D.&nbsp;E.&nbsp;Shaw group seeks a skilled cloud platform engineer to join its Systems team. This engineer will engage directly with technologists across the firm, identifying&hellip;
 Technology
 New York
 Systems: Network Reliability Engineer : The D.&nbsp;E.&nbsp;Shaw group seeks a Network Reliability Engineering to join its Systems group. This is a hands-on, technical role within a cross-platform team responsible for&hellip;

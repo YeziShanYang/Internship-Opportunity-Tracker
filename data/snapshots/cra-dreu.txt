@@ -51,25 +51,20 @@ Search
 Menu
 Menu
 U.S. National Science Foundation Distributed Research Experiences for Undergraduates (NSF DREU)
-Interested in DREU for Summer 2027?
-Student and mentor applications are expected to open soon.
-Complete our interest form to receive an email when applications go live.
+Summer 2027 Applications Opening Soon!
+Explore computing research, develop new skills, and discover possibilities for your future.
 Get Notified When Applications Open
-RESOURCES +
-Duo Offer
-Last Mile Education Fund
-Siebel School for Computing and Data Science Summer Research Program
-Simons Foundation
-UR2PhD
+With anticipated new NSF funding, NSF DREU plans to expand in 2027 to support 200 undergraduate students in paid summer research experiences at institutions across the United States. Community college and four-year college students are encouraged to apply.
+Faculty and researchers are invited to help make this expansion possible by serving as research mentors.
+Application Deadline: March 1, 2027
+Program Dates: June 7–August 13, 2027
+Summer 2027 research placements and associated student financial support are contingent upon anticipated funding from the U.S. National Science Foundation.
 Program Overview
 Students
 Mentors
-Student Milestones
-Mentor Milestones
 The U.S. National Science Foundation Distributed Research Experiences for Undergraduates (NSF DREU) program connects undergraduate students with experienced computing researchers for paid, 10-week summer research experiences.
 Students work on meaningful research projects, receive guidance from experienced mentors, and join a national community of undergraduate researchers. Through hands-on research, professional development, and collaboration, participants develop new skills and explore opportunities for graduate study and careers in computing research.
 No prior research experience is required.
-Implementation Instructions: Retain the Students, Mentors, Student Milestones, and Mentor Milestones navigation buttons in their existing locations.
 Program Mission
 NSF DREU expands access to undergraduate computing research and helps prepare the next generation of computing researchers.
 By connecting students with research mentors at institutions across the United States, the program provides opportunities that students may not otherwise have access to at their home institutions.
@@ -96,14 +91,11 @@ Research Mentors
 Faculty and researchers at U.S. universities and national laboratories conducting research in AI, QIS, cybersecurity, networking, or related computing research areas.
 Mentors who can provide a supportive, active research environment for undergraduate students.
 Learn more about mentor eligibility and participation requirements.
-Implementation Instructions:
-Retain the existing formal definition of an undergraduate student below this section, subject to the eligibility confirmation in the prelaunch checklist.
-Detailed eligibility requirements, including the research group staffing requirement for mentors, will appear on the dedicated Students and Mentors pages.
 Program Benefits and Key Features
 Program Benefits and Key Features
 Anticipated Financial Support
 A $9,000 stipend for 10 weeks of full-time summer research.
-Up to $1,000 in additional support for eligible relocation and conference travel expenses.
+Up to $1,000 in additional support for eligible relocation expenses.
 Hands-On Research
 Contribute to an active computing research project.
 Develop technical, problem-solving, collaboration, and communication skills.
@@ -133,6 +125,16 @@ Charting a New Course in Quantum Computing: Vincent Sanchez’s DREU Experience
 Developing research skills and contributing to an academic paper.
 The Power of Mentorship: Isabella Morgan’s DREU Experience
 Discovering the impact of supportive research mentorship.
+Freedom to Figure It Out: Marianne Martinez’s DREU Experience
+Building research confidence through the development of an AI assistant.
+Seeing Where Research Can Go: Juliette Dash’s DREU Experience
+Exploring new possibilities through undergraduate research.
+From UR2PhD to DREU: Hecdier Crespo Builds a Path Toward Graduate Research
+Building on undergraduate research experiences to pursue graduate study.
+Contributing at the Frontier: Ourania Rahman’s DREU Experience
+Discovering opportunities to contribute to cutting-edge computing research.
+Learning to Think Like a Researcher: Steven Sanchez’s DREU Experience
+Developing the skills and mindset of a computing researcher.
 Program History and Support
 Program History and Support
 Established in 1994, the program has connected undergraduate students with computing research mentors for more than three decades.
@@ -143,7 +145,7 @@ Learn More
 Interested in participating as a student?
 Explore eligibility requirements, application instructions, and what to expect from your summer research experience.
 Learn More for Students
-Interested in becoming a research mentor? Save
+Interested in becoming a research mentor?
 Learn about mentor eligibility, participation expectations, and how to apply.
 Learn More for Mentors
 For questions, contact dreu@cra.org.
