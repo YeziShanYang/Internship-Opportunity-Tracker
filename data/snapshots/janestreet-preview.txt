@@ -1,4 +1,4 @@
-Preview :: Jane Street
+Programs and Events :: Jane Street
 Jane Street Group, LLC uses cookies and similar technologies, including third-party cookies, on this Site to provide basic functionalities and perform analytics. You may accept or decline cookies by selecting “Accept” or “Reject”. For information regarding our cookie practices, see Jane Street’s
 Ad and Cookie Policy .
 Accept All
@@ -46,16 +46,71 @@ Fraud and Impersonation
 Warnings
 Join Jane Street
 Programs and events
-Preview
-Share this Program
-Preview is a day-long program for students at any point in their academic career.
-This is an opportunity to learn how math, computer science, and probability concepts have a real-world impact on the work we do.
-Participants will interact with traders and technologists to learn how they transitioned from studying STEM subjects at university to careers at Jane Street.
-There is no prior knowledge of finance required for this program — just intellectual curiosity and a genuine interest in what a career at Jane Street might look like.
-SIGN UP TO BE NOTIFIED ABOUT UPCOMING SESSIONS
-Our Programs and&nbsp;Events
-Our programs and events are a chance for us to get to know each other. We look for curious people from any background with a passion for technology and creative problem solving. In other words, people like you.
-View all Programs and Events
+Come meet us
+Our Programs and Events
+We’re always looking for great new people to join our team. Our programs and events are a chance for us to get to know each other. If you’ve never thought about a career in finance, you’re in good company. Many of us had little to no experience in economics or finance before working here. We look for curious people from any background with a passion for technology and creative problem solving. In other words, people like you.
+in
+PROGRAM
+AMP
+ACCEPTING APPLICATIONS
+A five-week summer program for same-year high school graduates who have experienced barriers to access and opportunity within advanced STEM educational experiences.
+Learn More
+PROGRAM
+Bridge
+ACCEPTING APPLICATIONS
+Take an inside look at our Strategy and Product or Institutional Sales and Trading in this interactive, daylong program for first- and second-year university students.
+Learn More
+PROGRAM
+FOCUS
+ACCEPTING APPLICATIONS
+Students currently enrolled in their first year of university, who have experienced barriers to access and opportunity with advanced STEM educational experiences, are introduced to Jane Street in this fun and engaging multi-day program.
+Learn More
+PROGRAM
+FTTP
+ACCEPTING APPLICATIONS
+First-year university students learn about our trading and technology models for a couple of days in our office.
+Learn More
+PROGRAM
+Graduate Research Fellowship
+ACCEPTING APPLICATIONS
+Our Graduate Research Fellowship is aimed specifically at PhD students only (not faculty). It is a financial award — one year of tuition and fees plus a $50,000 stipend — to recognize excellence in mathematics, computer science, physics, and statistics. This program supports students while they continue their studies at their home institution.
+Learn More
+PROGRAM
+IN FOCUS
+ACCEPTING APPLICATIONS
+Over the course of a few days, undergraduates and graduate students, who have experienced barriers to access and opportunity with advanced STEM educational experiences, explore our trading, software development, and strategy and product teams in this interactive program.
+Please note: IN FOCUS program dates are moving to May 2027. Applications will re-open at a later date.
+Learn More
+PROGRAM
+INSIGHT
+ACCEPTING APPLICATIONS
+Self-identifying women, transgender, and/or gender-expansive individuals learn how we use math and computer science to solve real-world problems in this interactive multi-day program.
+Learn More
+PROGRAM
+Portal
+ACCEPTING APPLICATIONS
+University students can spend a few days with Jane Street, learning how we use math and computer science to solve real-world problems, without making the trip to one of our offices.
+Learn More
+PROGRAM
+SEE
+ACCEPTING APPLICATIONS
+University students explore how we use math and computer science to solve real-world problems in this educational multi-day program.
+Learn More
+PROGRAM
+Visiting Researcher Program: Type Systems
+ACCEPTING APPLICATIONS
+This program invites individuals who have just completed their PhD and are about to join a university faculty to conduct research at Jane Street. It's geared toward type system researchers who are excited to work on formal aspects of extensions to OCaml that we've been designing and implementing.
+Learn More
+PROGRAM
+Visiting Researcher
+ACCEPTING APPLICATIONS
+Trading on the world’s electronic markets is highly competitive, and that challenge has led us to pursue cutting-edge research in machine learning, programmable hardware, applied mathematics, and compiler design, among other fields. An important part of how we’ve approached this work is by engaging and collaborating with academic researchers.
+Learn More
+PROGRAM
+WiSE
+ACCEPTING APPLICATIONS
+Self-identifying women, transgender, and/or gender-expansive students about to start their first year of university learn how math and computer science are used to solve real-world problems in this interactive multi-day program.
+Learn More
 Who We Are
 What We Do
 The Latest
