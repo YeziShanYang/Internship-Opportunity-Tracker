@@ -38,7 +38,7 @@ Baruch College (CUNY), Mathematics
 [ POLYMATHU ] Polymath Jr - Undergraduate Participant &nbsp; Apply
 [ REU ] NYC Discrete Math REU 2027 &nbsp; Apply
 Carnegie Mellon University, Mathematical Sciences
-[ ANTIRAMSEY ] Workshop on Anti-Ramsey Problems &nbsp; Apply
+[ ANTIRAMSEY ] Workshop on Anti-Ramsey Problems &nbsp; (deadline 2026/12/15 11:59PM) &nbsp; Apply
 DePaul University, Mathematical Sciences
 [ REU ] John O. Nigh Summer Mathematics Scholars Program &nbsp; Apply
 Duke University, Department of Mathematics
@@ -59,6 +59,8 @@ Institute for Advanced Study, School of Mathematics
 Institute for Advanced Study/South America
 [ GSS27 ] THE GEOMETRY OF SINGULAR SETS: SCHOOL ON GEOMETRIC MEASURE THEORY, HARMONIC ANALYSIS AND PDE (IAS/South America, a Program of the Institute for Advanced Study) &nbsp; Apply
 [ HCA27 ] HIGHER CATEGORIES AND APPLICATIONS (IAS/South America, a Program of the Institute for Advanced Study) &nbsp; Apply
+The Ohio State University, Department of Mathematics
+[ TOSUIM ] The Ohio Summer Undergraduate Institute in Mathematics &nbsp; Apply
 Ross Mathematics Foundation, Ross Mathematics Program
 [ RP2 ] Mentor / Course Assistant at RP2 &nbsp; (deadline 2026/12/12 11:59PM) &nbsp; Apply
 Texas A&M University, Department of Mathematics
@@ -81,6 +83,5 @@ Williams College, Mathematics and Statistics
 [ BREAKDIVISORS ] Williams College SMALL REU 2027: Generalized Break Divisors and Triangulations &nbsp; Apply
 [ COMMUTATIVEALGEBRA ] Williams College SMALL REU 2027: Commutative Algebra &nbsp; Apply
 [ ERGODIC ] Williams College SMALL REU 2027: Ergodic Theory &nbsp; Apply
-[ ISOMETRICSURFACES ] Williams College SMALL REU 2027: Isometric Surfaces &nbsp; Apply
 next... all...
 &copy; 2026 MathPrograms.Org, American Mathematical Society. All Rights Reserved.

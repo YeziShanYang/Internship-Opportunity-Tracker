@@ -114,6 +114,7 @@ Organization
 54K00C
 5Q050A
 71D00C/PLUTONIUM INFRASTRUCTURE ENGINEERING DIVISION OFFICE
+71D12C
 71D50C PIE-CRO Construction Readiness Office
 71E03C
 77000C
@@ -251,6 +252,7 @@ CWF-WCRR/Waste Characterization, Reduction, and Repackaging
 DARHT Engineering Operations and Physics Group (J-6)
 DARHT Engineering, Operations, and Physics Group (J-6)
 DARHT Experiments and Radiographic Science (J-4)
+DDSTE/Deputy Laboratory Director for Science, Technology &amp; Engineering
 Deputy Laboratory Director for Weapons (DDW’s) Office
 Design Engineers (PFE-DE)
 Detonation Science and Technology/Q-6
@@ -670,6 +672,7 @@ Security System Group (SO-SS)
 Security Systems Group/SO-SS
 SIGMA -1
 Sigma 2/Finishing Manufacturing Science Group
+SIGMA-1
 SIGMA-1/ Fabrication Manufacturing Science
 SIGMA-1/Fabrication Manufacturing Science Group
 Sigma-1/Fabrication Manufacturing Sciences
@@ -815,6 +818,7 @@ Organization
 54K00C
 5Q050A
 71D00C/PLUTONIUM INFRASTRUCTURE ENGINEERING DIVISION OFFICE
+71D12C
 71D50C PIE-CRO Construction Readiness Office
 71E03C
 77000C
@@ -952,6 +956,7 @@ CWF-WCRR/Waste Characterization, Reduction, and Repackaging
 DARHT Engineering Operations and Physics Group (J-6)
 DARHT Engineering, Operations, and Physics Group (J-6)
 DARHT Experiments and Radiographic Science (J-4)
+DDSTE/Deputy Laboratory Director for Science, Technology &amp; Engineering
 Deputy Laboratory Director for Weapons (DDW’s) Office
 Design Engineers (PFE-DE)
 Detonation Science and Technology/Q-6
@@ -1371,6 +1376,7 @@ Security System Group (SO-SS)
 Security Systems Group/SO-SS
 SIGMA -1
 Sigma 2/Finishing Manufacturing Science Group
+SIGMA-1
 SIGMA-1/ Fabrication Manufacturing Science
 SIGMA-1/Fabrication Manufacturing Science Group
 Sigma-1/Fabrication Manufacturing Sciences

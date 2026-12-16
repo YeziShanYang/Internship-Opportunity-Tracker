@@ -271,6 +271,9 @@ London
 Quant Systems: Storage Engineer : The D.&nbsp;E.&nbsp;Shaw group seeks an experienced HPC storage engineer to join its Quant Systems team. Quant Systems is a global group responsible for designing, building, and operating&hellip;
 Technology
 New York
+Security Engineer, Detection and Response : The D.&nbsp;E.&nbsp;Shaw group seeks a security engineer with a product-building mindset to join its Information Security team and focus on detection and response tooling. This role&hellip;
+Technology
+New York
 Senior Product Manager - Generative AI Tech Services : The D.&nbsp;E.&nbsp;Shaw group seeks a product manager to join its Generative AI Tech Services team. This team develops and operates a wide-ranging suite of generative-AI products and&hellip;
 Technology
 New York
