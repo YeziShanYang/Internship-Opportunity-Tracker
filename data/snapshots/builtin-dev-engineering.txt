@@ -31,6 +31,17 @@ Save Job Alert
 Save Alert
 Maximum of 25 job preferences reached.
 Top Internship Software Engineer Jobs
+Air Space Intelligence
+Software Engineer Intern (Summer &#x27;27)
+<age> Saved
+In-Office
+Boston, MA, USA
+Internship
+Internship
+Aerospace &#x2022; Artificial Intelligence &#x2022; Logistics &#x2022; Machine Learning &#x2022; Software &#x2022; Transportation &#x2022; Defense
+Software Engineering Intern contributing to mission-critical software for aerospace, energy, logistics, and defense operations. Responsibilities include optimizing routes, detecting anomalies, improving operational efficiency, and collaborating with experienced engineers. Interns will gain hands-on experience with Python, Rust, React, Kubernetes, cloud infrastructure, and data platforms while working onsite in Boston during a 12-week summer engagement.
+Top Skills:
+AWS BigQuery Dataflow Google Cloud Platform Helm Kubernetes Python React Rust Terraform
 Light &amp; Wonder
 Intern Software Engineering
 <age> Saved
@@ -70,17 +81,6 @@ AdTech &#x2022; Artificial Intelligence &#x2022; Machine Learning &#x2022; Marke
 A 12-week, full-time engineering internship in New York City focused on ad technology and sports media systems. Interns will contribute to meaningful projects, develop software engineering skills, participate in code reviews, use version control, debug applications, communicate with stakeholders, and present proposals. The role emphasizes rapid development, high-performance systems, data pipelines, and large-scale real-time advertising technology.
 Top Skills:
 C&#x2B;&#x2B; Java JavaScript Python Typescript Version Control
-Ericsson
-Integration Engineer Intern
-<age> Saved
-In-Office
-Plano, TX, USA
-Internship
-Internship
-Cloud &#x2022; Information Technology &#x2022; Internet of Things &#x2022; Machine Learning &#x2022; Software &#x2022; Cybersecurity &#x2022; Infrastructure as a Service (IaaS)
-Supports configuration, integration, migration, testing, and verification of network, system, and software solutions. Develops Python-based automation and data-processing scripts, explores AI/ML and generative AI use cases, and builds AI agents using APIs, tools, RAG, prompt design, evaluation, and safeguards. Collaborates with engineers, documents solutions, troubleshoots issues, and contributes to pre-sales and post-project activities.
-Top Skills:
-Agent Evaluation Ai Agents Ai/Ml APIs Automated Testing Cloud Services Data Pipelines Generative Ai Git Guardrails Java JavaScript Large Language Models Prompt Design Python Retrieval-Augmented Generation (Rag) Software Automation Structured Outputs Tool Calling
 Micron Technology
 Intern - IT Software Engineer
 <age> Saved
@@ -93,8 +93,8 @@ Develop and maintain software that automates semiconductor fabrication equipment
 Top Skills:
 APIs Azure Devops Git Itil Perl Python Splunk Unix
 New
-Track Smarter, Apply Better.
-Ditch the spreadsheets. Organize your job search with our free Application Tracker.
+Cut your apply time in half.
+Use our AI Assistant to automatically fill your job applications.
 Use For Free
 Whatnot
 Software Engineer Intern (Summer 2027)
@@ -168,7 +168,7 @@ Agentic Workflows AWS Azure C C&#x2B;&#x2B; Docker GCP Java Kubernetes Large Lan
 5
 ...
 ...
-78
+77
 Let Your Resume Do The Work
 Upload your resume to be matched with jobs you're a great fit for.
 All Filters

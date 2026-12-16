@@ -89,26 +89,26 @@ Who we&rsquo;re looking for : First-year students or sophomores pursuing a quant
 For more info:&nbsp; Analyst Early Experiences - AnalystEE@capitalone.com &nbsp;
 Check out the Students &amp; Grads event page to find info sessions on the programs and connect with the recruiting teams.
 ALL JOBS
+R248275
+Data Analysis Manager - Analytics &amp; Transformation
+R247753
+Senior Data Analyst - Risk Product Data
 R236894
 Sr. Operations Representative
-R247779
-Senior Manager, Product Management - Governance, Risk, and Compliance
-R247156
-Manager, Product Management - Card Authorizations Platform
-R1005870
-Full-stack Engineer 4 (Risk Tech)
-R1007445
-Staff Full-Stack Engineer
-R1007649
-Sr. Associate, Risk Specialist (Auto- Data Risk)
-R1007644
-Manager, Product Manager - Small Business Bank
-R1007591
-Machine Learning Engineer 4 (Manager, IC)
-R1007637
-Senior Associate, Product Manager - Small Business Bank Money Movement
-R1007628
-Manager, Product Manager-Small Business Bank Associate
+R1007161
+Sr. Director, Technical Program Management - Card Tech
+R1007334
+Senior Associate, Horizontal HR Business Partner
+R1007708
+Principal Data Analyst - US Card
+R1007667
+Business Manager - Card Loss Forecast and Allowance
+R1007510
+Data Engineer 4 (Python/Scala/AWS/Pyspark/Snowflake/Databricks/Claude)
+R1007032
+Full-stack Engineer 4 (EDT)
+R1007615
+Director, Cyber Security (Lending &amp; Payments)
 View all of our available opportunities
 Related Content
 Find your match with our development programs

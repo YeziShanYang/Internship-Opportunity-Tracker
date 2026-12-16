@@ -16,79 +16,24 @@ Sign In
 Discover
 Featured Previous slide
 Next slide
-Dec 15
-Agentic AI Hackathon 2.0
-Tue, Dec 15 · 9:30 AM PST
-AWS Builder Loft
-The 8-hour Agentic AI Hackathon will bring coders, designers, and creative problem-solvers together to build impactful products, with expert mentorship, team challenges, prizes, and project demos for industry leaders. Attendees will also have opportunities to network and learn throughout the event.
 Dec 18
 Agent Marketplace Winterhack
 Fri, Dec 18 · 9:00 AM PST
 San Francisco, CA
 Participants will build AI agents, tools, skills, and mini-projects, then list, trade, and combine their creations using virtual currency. The hackathon will turn AI prototyping into a hands-on creative marketplace.
-Dec 14
-Robots In The Loop
-Mon, Dec 14 · 4:30 PM PST LIVE
-Cooley LLP
-PeKe Labs and Cooley will bring robot builders and backers together for Robots in the Loop, featuring working robots and live demos. Attendees will get the first public look at PeKe’s force-sensing gripper in action, with its force readout shown live.
-Dec 14
-Consumer Founders &amp; VCs
-Mon, Dec 14 · 6:00 PM PST LIVE
-San Francisco, CA
-Consumer founders, consumer-focused VCs, and people behind familiar apps will trade views on how AI reaches everyday users, debate whether agentic AI matters beyond San Francisco, and hear demos from emerging builders. The evening will wrap with a rooftop afterparty and a holiday spread featuring extra sushi.
-Dec 14
-World Mechanics Happy Hour
-Mon, Dec 14 · 6:00 PM PST LIVE
-San Francisco, CA
-World Mechanics will host an intimate gathering for researchers, applied engineers, and operators exploring interpretability in physical-world AI. Discussions will cover detecting errors and risks, understanding internal representations, and developing more interpretable physical foundation models.
-Dec 14
-Design &amp; Be Merry | Holiday Party For Builders
-Mon, Dec 14 · 6:00 PM PST LIVE
-Arcana
-Designers, product leaders, and builders will unwind at a holiday gathering featuring a candid conversation on how AI will expand design’s influence and elevate skills like vision, judgment, and stakeholder alignment. Cris Dobbins, Soffi founder and former HashiCorp founding designer through its IPO, will speak with Melina McLarty, IBM GM leading roughly 900 people across design, product, and engineering and former HashiCorp chief design officer.
-Dec 14
-Why you should found an AI safety startup
-Mon, Dec 14 · 6:30 PM PST LIVE
-501 Folsom St
-AI safety leaders will unpack practical challenges in alignment, verification, monitoring, and resilience, alongside the funding landscape. The event will also spotlight Entrepreneur First’s Fulcrum initiative, which aims to help launch dozens of AI safety startups.
-Dec 14
-Women in Tech, Fintech, AI, Startups, Networking Event &amp; Elevator Pitch SF
-Mon, Dec 14 · 7:00 PM PST LIVE
-Fahy&#x27;s Fog &amp; Barrel
-Attendance will require registration through the official ticket link; a Meetup RSVP alone will not guarantee entry.
-Dec 14
-Women in AI, Tech &amp; Digital Innovation Networking
-Mon, Dec 14 · 7:00 PM PST LIVE
-245 Front St
-The event will spotlight women shaping artificial intelligence, technology, startups, and digital innovation, creating opportunities for meaningful professional connections.
-Dec 14
-December Screening
-Mon, Dec 14 · 7:45 PM PST
-2149 Chestnut St
-Machine Cinema Presents will screen a fresh selection of standout films from the global AI filmmaking community, followed by a guest speaker sharing their creative process. Filmmakers can also submit films up to four minutes for consideration.
 Dec 15
 Agentic AI Hackathon 2.0
-Tue, Dec 15 · 9:30 AM PST
+Tue, Dec 15 · 9:30 AM PST LIVE
 AWS Builder Loft
 The 8-hour Agentic AI Hackathon will bring coders, designers, and creative problem-solvers together to build impactful products, with expert mentorship, team challenges, prizes, and project demos for industry leaders. Attendees will also have opportunities to network and learn throughout the event.
 Dec 15
-Compute Stack Forum: Conversation with Mike Davies, Intel
-Tue, Dec 15 · 11:00 AM PST
-San Francisco, CA
-Mike Davies, Director of Intel’s Neuromorphic Computing Lab and leader of the Loihi processor program, will explain how brain-inspired computing could help Physical AI overcome power and latency limits. He’ll share recent Loihi research spanning language models, robot control, and event-based vision, plus Intel’s efforts to bring neuromorphic systems into real-world machines.
-Dec 15
-Hexa Demo Day
-Tue, Dec 15 · 1:00 PM PST
-325 Pacific Ave
-Hexa Hacker House teams will pitch the products they build during a month-long program, followed by founder conversations and one-on-ones. The program is backed by OpenAI, ElevenLabs, and Rho, and hosted by Hexa, a venture studio with 15 years of experience building companies including Aircall, Front, and Spendesk; attendance will be limited to approved investors.
-Dec 15
-Main Street AI Lab 01: Hands-On AI for Small Business Owners
-Tue, Dec 15 · 2:30 PM PST
-Epic Dumpling 一品香水饺
-Local business owners will spend two hands-on hours using Emergent to build a practical AI tool for their business, with guidance from coaches and no coding experience required. They’ll leave with a working tool, a guide for continuing to build, and new connections with fellow owners.
+Agentic AI Hackathon 2.0
+Tue, Dec 15 · 9:30 AM PST LIVE
+AWS Builder Loft
+The 8-hour Agentic AI Hackathon will bring coders, designers, and creative problem-solvers together to build impactful products, with expert mentorship, team challenges, prizes, and project demos for industry leaders. Attendees will also have opportunities to network and learn throughout the event.
 Dec 15
 AI For Startups - Silicon Valley Entrepreneurs
-Tue, Dec 15 · 3:30 PM PST
+Tue, Dec 15 · 3:30 PM PST LIVE
 OneSpace Work
 SVE’s upcoming AI For Startups event will cover practical ways to build and scale AI ventures, with presentations, a founder-focused panel, startup showcases, and an open mic. Speakers and panelists bring experience from Google, Nagarro, SoftBank Robotics, PandaDoc, venture investing, and AI startup growth.
 Dec 15
@@ -98,31 +43,86 @@ OneSpace
 SVE (Silicon Valley Entrepreneurs &amp; Startups) will host an in-person event on using AI to build and scale startups, with practical insights for founders and startup professionals.
 Dec 15
 CHRISTMAS AI GALA - Investor Dinner - B2B/Enterprise AI, Vertical AI &amp; Infrastructure - Synexis Premium [By Approval Only]
-Tue, Dec 15 · 4:30 PM PST
+Tue, Dec 15 · 4:30 PM PST LIVE
 Mountain View, CA
 Synexis Premium’s 2026 closing gala will bring together 12 curated B2B, Vertical AI, and infrastructure startups with around 50 vetted investor decision-makers, including GPs, angels, CVCs, and family-office CIOs. Hosted by Synexis founder and CEO Dr. Pavel Vinitsky, the evening will feature a year-in-review panel, startup presentations, a fireside conversation, and a holiday prize draw.
 Dec 15
-Scaling Agentic AI in Drug Discovery
-Tue, Dec 15 · 5:00 PM PST
-233 East Grand Avenue
-BayBifx and Ardigen will present a series of talks on AI in drug discovery, hosted by Myriad Genetics. The evening will spotlight how artificial intelligence is shaping drug research and development.
-Dec 15
 Researcher Evening with OpenAI
-Tue, Dec 15 · 5:00 PM PST
+Tue, Dec 15 · 5:00 PM PST LIVE
 San Francisco, CA
 Researchers in robotics, simulation, and embodied AI will explore how simulation and real-world data combine, how to benchmark robot models, and where simulation still falls short. The evening will feature a fireside chat and Q&amp;A with Mikhail Balakhno, a Member of Technical Staff at OpenAI, followed by networking.
 Dec 15
+Scaling Agentic AI in Drug Discovery
+Tue, Dec 15 · 5:00 PM PST LIVE
+233 East Grand Avenue
+BayBifx and Ardigen will present a series of talks on AI in drug discovery, hosted by Myriad Genetics. The evening will spotlight how artificial intelligence is shaping drug research and development.
+Dec 15
 Physical AI Deployers Night: How CVCs Invest and Partner in 2027
-Tue, Dec 15 · 5:30 PM PST
+Tue, Dec 15 · 5:30 PM PST LIVE
 San Francisco, CA
 Raisable, TDK Ventures and First Citizens Bank will bring Physical AI founders, investors and corporate R&amp;D leaders together to explore reliable robot deployments, dexterous manipulation and what’s ahead in 2027. The program will feature a corporate venture and R&amp;D panel with leaders from TDK Ventures, Schaeffler, Mercedes-Benz, Bosch Ventures, LG Technology Ventures and Fusion Fund, plus pitches from five selected startups.
 Dec 15
+Beyond the Node at IEDM 2026
+Tue, Dec 15 · 5:30 PM PST LIVE
+San Francisco, CA
+During IEDM 2026, Zenithon and Strange Ventures will host an informal evening exploring how AI and physics-based simulation could improve plasma etch and deposition for increasingly complex semiconductor devices. Researchers and industry leaders in device engineering, process integration, plasma processing, and modeling will share perspectives on turning these methods into practical fab tools.
+Dec 15
+Learning Layer Paper Reading Club - Week 44 - Freehand: Bitter Lesson for Agent Harnesses
+Tue, Dec 15 · 5:30 PM PST LIVE
+James Flood Building
+This week’s Paper Reading Club will examine Freehand, an agent harness that lets frontier models control their own tools, memory, and usage, and reportedly outperforms Codex, Claude Code, and Gemini CLI across 11 settings at lower cost. The discussion will explore where model autonomy helps, what harnesses still provide weaker models, and the trade-offs for cost, safety, and reliability.
+Dec 15
+THE SF SOFTWARE FACTORY MEETUP: DECEMBER 2026
+Tue, Dec 15 · 5:30 PM PST LIVE
+San Francisco, CA
+The December Software Factory meetup will feature AI startup leaders sharing how their teams build software internally, with talks from Tembo co-founder and CTO Darren Baldwin, Sazabi founder Sherwood Callaway, Falconer co-founder and CEO Dave Nunez, and Dosu founder and CEO Devin Stein. Networking will bookend the talks, bringing together engineers and AI builders for practical insights into software development.
+Dec 15
+Daytona AI Researchers
+Tue, Dec 15 · 5:30 PM PST LIVE
+Stanford, CA
+Daytona and FounderCoHo will host a high-signal evening for AI researchers, featuring short talks and networking with food and beverages. Daytona AI Engineer Lovre Pesut will explore how activation steering can elicit unusual agent behaviors, alongside additional talks and research discussions.
+Dec 15
 Bay Area Frontier Research Club #35 | AI x Bio Series (dinner + research discussion at Amplify Partners)
-Tue, Dec 15 · 5:30 PM PST
+Tue, Dec 15 · 5:30 PM PST LIVE
 San Francisco, CA
 The year’s final Frontier Research Club session will examine how machine learning and biological data can produce trustworthy predictions, and what experimental evidence could change lab or drug-discovery decisions. UCSF Associate Professor Kyle Cromer will discuss genome engineering for rare-disease therapies and cell manufacturing, with a second presenter to be announced; the curated technical discussion will bring researchers together to scrutinize methods, assumptions, and results.
 Dec 15
-Daytona AI Researchers
-Tue, Dec 15 · 5:30 PM PST
-Stanford, CA
-Daytona and FounderCoHo will host a high-signal evening for AI researchers, featuring short talks and networking with food and beverages. Daytona AI Engineer Lovre Pesut will explore how activation steering can elicit unusual agent behaviors, alongside additional talks and research discussions.
+What Stays Human: The Decisions Builder Teams Must Make Now (w/Steve Yegge and Ajit Banerjee)
+Tue, Dec 15 · 5:45 PM PST LIVE
+San Francisco, CA
+Steve Yegge, veteran engineer at Amazon and Google, and Ajit Banerjee, SageOx founder and former builder at AWS, Meta, and Apple, will discuss how agentic engineering is reshaping team roles, hiring, leadership, and burnout. Moderated by SageOx co-founder and CPO Milkana Brace, the fireside chat will bring practical perspectives from experienced builders and founders.
+Dec 15
+Is There Really a Global AI Race?
+Tue, Dec 15 · 6:00 PM PST LIVE
+Manny&#x27;s
+Science communicator Bebo White will deliver a fascinating talk, sharing insights from his work making science accessible.
+Dec 15
+Women in Robotics x Deepgram
+Tue, Dec 15 · 6:00 PM PST LIVE
+505 Howard St
+Attendees will build a talking cardboard robot using Deepgram Voice Studio, no coding or laptop required, and preview a five-week Physical AI Lab launching in January. The program will feature talks from Revati Naik, Women in Robotics Bay Area chapter lead, and Dana from Deepgram, plus a live voice-agent demo, appetizers, and networking.
+Dec 15
+AI Cyber Alliance Meetup
+Tue, Dec 15 · 6:00 PM PST LIVE
+Silicon Valley AI Hub
+The AI Cyber Alliance meetup will feature technical talks and practical discussion on building with AI and navigating cybersecurity challenges. Developers, security practitioners, researchers, and founders will share perspectives; speaker and agenda details will be announced soon.
+Dec 15
+AI Native Holiday Social with MongoDB x Temporal
+Tue, Dec 15 · 6:00 PM PST LIVE
+Kona&#x27;s
+AI-native engineers and builders will wrap up the year with festive food and drinks, mocktails, games, holiday gifts, raffle prizes, and conversations about AI’s latest innovations. The event will be presented by MongoDB, a developer data platform with vector search, and Temporal, an open-source platform for resilient AI agents and business-critical systems.
+Dec 15
+Voice AI Night with G2 &amp; Bluejay
+Tue, Dec 15 · 6:00 PM PST LIVE
+San Francisco, CA
+Bluejay and G2 will share results, methodology, and insights from their voice AI benchmark, which tests platforms on realistic healthcare, legal, and customer-support conversations. Founders, engineers, and operators will discuss what works across use cases and where voice AI is headed.
+Dec 15
+AI Tonight - Open LLMs at risk?
+Tue, Dec 15 · 6:00 PM PST LIVE
+O’Reilly’s Pub
+A developers’ roundtable will examine how the TRACE Act’s proposed registration requirements could affect open-source AI models and whether they offer meaningful protection against misuse. The discussion will also consider what broader policy interests may be at stake.
+Dec 15
+Agent Swarm Dinner
+Tue, Dec 15 · 6:30 PM PST LIVE
+680 2nd St
+Fifteen leading AI researchers, founders, and builders will explore the next frontier in agent swarms, from orchestration and emergent behavior to cost and reliability at scale. Expect candid perspectives on how coordinated multi-agent systems will evolve beyond single-agent workflows.

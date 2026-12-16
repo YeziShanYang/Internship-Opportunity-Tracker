@@ -17,7 +17,7 @@ Series A
 Series B
 Clear all
 Powered by Getro
-Showing 49 jobs
+Showing 44 jobs
 Apprentice Piercer (Full Time)
 Studs
 Location: Houston, TX, USA
@@ -49,7 +49,7 @@ Retail
 View job
 Apprentice Piercer (Full Time)
 Studs
-Location: Charleston, SC, USA
+Location: Santa Clara, CA, USA
 Compensation: USD 19+ / hour
 Posted <age>
 Series B
@@ -78,7 +78,7 @@ Retail
 View job
 Apprentice Piercer (Full Time)
 Studs
-Location: Santa Clara, CA, USA
+Location: Charleston, SC, USA
 Compensation: USD 19+ / hour
 Posted <age>
 Series B
@@ -312,35 +312,6 @@ Retail
 View job
 Apprentice Piercer
 Studs
-Location: Minnesota, USA ; Bloomington, IN, USA
-Compensation: USD 19-19 / hour
-Posted <age>
-Series B
-Internship
-Accessories
-Commerce and Shopping
-Consumer
-Consumer Goods
-Ecommerce
-Internet Retail
-Jewellery
-Jewelry
-Retail
-Series B
-Internship
-Accessories
-Commerce and Shopping
-Consumer
-Consumer Goods
-Ecommerce
-Internet Retail
-Jewellery
-Jewelry
-Retail
-+ 99 more
-View job
-Apprentice Piercer
-Studs
 Location: Newport Beach, CA, USA
 Compensation: USD 19-19 / hour
 Posted <age>
@@ -426,64 +397,6 @@ Manufacturing &amp; Industrial
 Nuclear
 Power Grid
 Science and Engineering
-+ 99 more
-View job
-Apprentice Piercer
-Studs
-Location: Phoenix, AZ, USA ; Scottsdale, AZ, USA
-Compensation: USD 19-19 / hour
-Posted <age>
-Series B
-Internship
-Accessories
-Commerce and Shopping
-Consumer
-Consumer Goods
-Ecommerce
-Internet Retail
-Jewellery
-Jewelry
-Retail
-Series B
-Internship
-Accessories
-Commerce and Shopping
-Consumer
-Consumer Goods
-Ecommerce
-Internet Retail
-Jewellery
-Jewelry
-Retail
-+ 99 more
-View job
-Apprentice Piercer
-Studs
-Location: Paramus, NJ USA ; gardena, ca, usa
-Compensation: USD 19-19 / hour
-Posted <age>
-Series B
-Internship
-Accessories
-Commerce and Shopping
-Consumer
-Consumer Goods
-Ecommerce
-Internet Retail
-Jewellery
-Jewelry
-Retail
-Series B
-Internship
-Accessories
-Commerce and Shopping
-Consumer
-Consumer Goods
-Ecommerce
-Internet Retail
-Jewellery
-Jewelry
-Retail
 + 99 more
 View job
 Apprentice Piercer
@@ -604,9 +517,40 @@ Jewelry
 Retail
 + 99 more
 View job
-Apprentice Piercer
+Summer 2027 Internship - Information Technology
+General Matter
+Location: Los Angeles, CA, USA
+Compensation: USD 28-36 / hour
+Posted <age>
+Pre Seed
+Internship
+Alternative Energy Equipment
+Chemicals
+Energy
+Energy Production
+Fuel
+Manufacturing
+Manufacturing &amp; Industrial
+Nuclear
+Power Grid
+Science and Engineering
+Pre Seed
+Internship
+Alternative Energy Equipment
+Chemicals
+Energy
+Energy Production
+Fuel
+Manufacturing
+Manufacturing &amp; Industrial
+Nuclear
+Power Grid
+Science and Engineering
++ 99 more
+View job
+Apprentice Piercer (Part Time)
 Studs
-Location: California, USA ; Metropolitan City of Venice, Italy ; Kinney County, TX, USA
+Location: Miami, FL, USA
 Compensation: USD 19-19 / hour
 Posted <age>
 Series B
@@ -633,7 +577,69 @@ Jewelry
 Retail
 + 99 more
 View job
-Summer 2027 Internship - Information Technology
+Summer 2027 Internship - Civil Engineering
+General Matter
+Location: Los Angeles, CA, USA
+Compensation: USD 30-40 / hour
+Posted <age>
+Pre Seed
+Internship
+Alternative Energy Equipment
+Chemicals
+Energy
+Energy Production
+Fuel
+Manufacturing
+Manufacturing &amp; Industrial
+Nuclear
+Power Grid
+Science and Engineering
+Pre Seed
+Internship
+Alternative Energy Equipment
+Chemicals
+Energy
+Energy Production
+Fuel
+Manufacturing
+Manufacturing &amp; Industrial
+Nuclear
+Power Grid
+Science and Engineering
++ 99 more
+View job
+Summer 2027 Internship - Business Development
+General Matter
+Location: Los Angeles, CA, USA
+Compensation: USD 28-36 / hour
+Posted <age>
+Pre Seed
+Internship
+Alternative Energy Equipment
+Chemicals
+Energy
+Energy Production
+Fuel
+Manufacturing
+Manufacturing &amp; Industrial
+Nuclear
+Power Grid
+Science and Engineering
+Pre Seed
+Internship
+Alternative Energy Equipment
+Chemicals
+Energy
+Energy Production
+Fuel
+Manufacturing
+Manufacturing &amp; Industrial
+Nuclear
+Power Grid
+Science and Engineering
++ 99 more
+View job
+Summer 2027 Internship - Environmental, Health &amp; Safety (EHS)
 General Matter
 Location: Los Angeles, CA, USA
 Compensation: USD 28-36 / hour

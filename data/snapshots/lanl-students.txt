@@ -320,6 +320,7 @@ ETM/Engineering Technology and Maturation
 Fabrication Manufacturing Science/SIGMA-1
 Facilities &amp; Operations Directorate (F&amp;O)
 Finance Operations (FIN-OPS)
+Finance Weapons (FIN-WP)
 Financial Operations and Reporting (CNTL-AFR)
 Foreign Immigration, Visits &amp; Analysis (OCI-FVA)
 GS-IET/Intelligence &amp; Emerging Threats Program Office
@@ -465,6 +466,7 @@ MSS-WC/Maintenance &amp; Site Services Work Control
 MSS-WC/Maintenance &amp; Site Services- Work Control
 MSS-WC/Maintenance &amp; Site Services-Work Control
 MSS-WFO/Weapons Facilities Operations
+MST-14/Plutonium Materials Performance
 MST-15/ Plutonium Microstructure &amp; Mechanics
 MST-15/Plutonium Microstructure &amp; Mechanics
 MST-15/Plutonium Microstructure and Mechanics
@@ -626,6 +628,7 @@ PT-3/Plutonium Assembly &amp; Welding
 PT-7/Plutonium NDE &amp; Inspection
 PT-8/Plutonium Tooling
 PT-DO/Pit Technologies
+PU Production Quality Engineering &amp; Inspection (PA-1)
 Q-18 / Advanced Systems Development
 Q-18/Advanced Systems Development
 Q-20/W93 Systems Development and Realization
@@ -1018,6 +1021,7 @@ ETM/Engineering Technology and Maturation
 Fabrication Manufacturing Science/SIGMA-1
 Facilities &amp; Operations Directorate (F&amp;O)
 Finance Operations (FIN-OPS)
+Finance Weapons (FIN-WP)
 Financial Operations and Reporting (CNTL-AFR)
 Foreign Immigration, Visits &amp; Analysis (OCI-FVA)
 GS-IET/Intelligence &amp; Emerging Threats Program Office
@@ -1163,6 +1167,7 @@ MSS-WC/Maintenance &amp; Site Services Work Control
 MSS-WC/Maintenance &amp; Site Services- Work Control
 MSS-WC/Maintenance &amp; Site Services-Work Control
 MSS-WFO/Weapons Facilities Operations
+MST-14/Plutonium Materials Performance
 MST-15/ Plutonium Microstructure &amp; Mechanics
 MST-15/Plutonium Microstructure &amp; Mechanics
 MST-15/Plutonium Microstructure and Mechanics
@@ -1324,6 +1329,7 @@ PT-3/Plutonium Assembly &amp; Welding
 PT-7/Plutonium NDE &amp; Inspection
 PT-8/Plutonium Tooling
 PT-DO/Pit Technologies
+PU Production Quality Engineering &amp; Inspection (PA-1)
 Q-18 / Advanced Systems Development
 Q-18/Advanced Systems Development
 Q-20/W93 Systems Development and Realization
