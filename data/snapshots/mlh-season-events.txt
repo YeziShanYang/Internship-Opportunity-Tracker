@@ -22,6 +22,11 @@ DeltaHacks
 JAN 09 - 10
 Hamilton, Ontario, CA
 In-Person
+Chennai , Tamil Nadu
+DeFy&#x27;27
+JAN 09 - 10
+Chennai, Tamil Nadu, IN
+In-Person
 Isla Vista , CA
 SB Hacks XIII
 JAN 09 - 10
@@ -122,11 +127,6 @@ Code for Change
 JAN 30 - 31
 Gainesville, Florida, US
 In-Person Hardware Diversity
-Thrissur , Kerala
-BeachHack Season 8
-FEB 05 - 07
-Thrissur, Kerala, IN
-In-Person
 24 upcoming and 24 past events shown
 Location data © OpenStreetMap contributors
 Footer

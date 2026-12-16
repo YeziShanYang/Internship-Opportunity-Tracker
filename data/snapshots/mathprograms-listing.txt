@@ -39,6 +39,8 @@ Baruch College (CUNY), Mathematics
 [ REU ] NYC Discrete Math REU 2027 &nbsp; Apply
 Carnegie Mellon University, Mathematical Sciences
 [ ANTIRAMSEY ] Workshop on Anti-Ramsey Problems &nbsp; Apply
+DePaul University, Mathematical Sciences
+[ REU ] John O. Nigh Summer Mathematics Scholars Program &nbsp; Apply
 Duke University, Department of Mathematics
 [ PRUV2027 ] Program for Research for Undergraduates (PRUV) 2027 &nbsp; Apply
 The EDGE Foundation
@@ -59,8 +61,6 @@ Institute for Advanced Study/South America
 [ HCA27 ] HIGHER CATEGORIES AND APPLICATIONS (IAS/South America, a Program of the Institute for Advanced Study) &nbsp; Apply
 Ross Mathematics Foundation, Ross Mathematics Program
 [ RP2 ] Mentor / Course Assistant at RP2 &nbsp; (deadline 2026/12/12 11:59PM) &nbsp; Apply
-Simons Laufer Mathematical Sciences Institute (formerly MSRI)
-[ PROOF ] PROOF 2027 (Promoting Research Opportunities and Open Forums) &nbsp; (deadline 2026/10/17 04:00AM) &nbsp; ez Apply
 Texas A&M University, Department of Mathematics
 [ PDESCHOOL27 ] Undergraduate Summer School on Modeling and Simulation with PDEs &nbsp; Apply
 University of California, Irvine, Department of Mathematics

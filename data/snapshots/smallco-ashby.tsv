@@ -21,6 +21,7 @@ axiommath
 barnes
 base-power
 bedrock-robotics
+bestow
 bild-ai
 bridgeneurotech
 brightstar-ai
@@ -91,7 +92,6 @@ skydio
 solace
 spacial
 swarmaero
-telus-digital
 tenex
 terranova
 the-exploration-company
@@ -159,7 +159,7 @@ apex-technology-inc	Mission Integration Engineer Internship (Spring or Summer 20
 apex-technology-inc	Software Engineer, Test Automation Internship (Summer 2027) @ Los Angeles	Type=Intern; URL=https://jobs.ashbyhq.com/apex-technology-inc/2268adcb-a0f6-4e12-a206-8f99e048486d
 apex-technology-inc	Software Engineering Internship, Embedded Systems (Spring or Summer 2027) @ Los Angeles	Type=Intern; URL=https://jobs.ashbyhq.com/apex-technology-inc/4203604c-2330-4c89-8432-37af718a6bda
 apex-technology-inc	Software Engineering Internship, Test & Automation (Summer 2027) @ Los Angeles	Type=Intern; URL=https://jobs.ashbyhq.com/apex-technology-inc/692bb497-59ba-44df-bacf-fffd2f7c6344
-apex-technology-inc	Software Engineering, Operating Systems Internship (Summer 2027) @ Los Angeles	Type=Intern; URL=https://jobs.ashbyhq.com/apex-technology-inc/3ce65300-2818-4601-9ee4-34a3c012d915
+apex-technology-inc	Software Engineering, Flight Software Security (Summer 2027) @ Los Angeles	Type=Intern; URL=https://jobs.ashbyhq.com/apex-technology-inc/3ce65300-2818-4601-9ee4-34a3c012d915
 applied	Cybersecurity Software Engineer - New Grad (2027) @ Sunnyvale	Type=FullTime; URL=https://jobs.ashbyhq.com/applied/a561fff8-aa38-4a5d-8b29-66c191f7328e
 applied	Embedded Software Engineer - New Grad (2027) @ Sunnyvale	Type=FullTime; URL=https://jobs.ashbyhq.com/applied/6971d533-1536-448b-96b8-544ad5383f44
 applied	Forward Deployed Engineer - New Grad (2027) @ Sunnyvale	Type=FullTime; URL=https://jobs.ashbyhq.com/applied/31140958-d768-452c-8498-0b1c7f403943
@@ -241,6 +241,7 @@ bedrock-robotics	2027 Internship Simulation Engineer, Neural Rendering @ San Fra
 bedrock-robotics	2027 Internship Software Engineer, Fleet Platform @ New York, NY	Type=Intern; URL=https://jobs.ashbyhq.com/bedrock-robotics/8927dd7e-a48d-49a2-92eb-09ec059432f4
 bedrock-robotics	2027 Internship State Estimation, Learned Mapping & Semantic SLAM @ San Francisco, CA	Type=Intern; URL=https://jobs.ashbyhq.com/bedrock-robotics/8c7bad61-50e3-4702-be36-72e9b72a9760
 bedrock-robotics	2027 Internship Test Operations Engineer @ Lockhart, TX	Type=Intern; URL=https://jobs.ashbyhq.com/bedrock-robotics/66deac22-a655-413e-8f46-3d956860619a
+bestow	Business Operations and AI Intern @ Dallas, TX	Type=Intern; URL=https://jobs.ashbyhq.com/bestow/df5ebc0c-435d-430b-b0e3-23f36cb0389d
 bild-ai	AI/SWE Intern @ San Francisco	Type=Intern; URL=https://jobs.ashbyhq.com/bild-ai/b333f0f7-0ca6-4509-8697-9303396b5364
 bridgeneurotech	Hardware Engineering Intern @ Redwood City	Type=Intern; URL=https://jobs.ashbyhq.com/bridgeneurotech/01c03769-b8eb-46c1-b668-469832b99c51
 bridgeneurotech	ML Software Engineering Intern (PhD) @ Redwood City	Type=Intern; URL=https://jobs.ashbyhq.com/bridgeneurotech/50041fa1-417b-4269-8675-8c8746ed93bf
@@ -322,7 +323,6 @@ helion	Plasma Diagnostics Summer 2027 Intern @ Everett, WA	Type=Intern; URL=http
 heliux	Software Engineer (Internship, Spring 2027) @ San Francisco, CA (HQ)	Type=Intern; URL=https://jobs.ashbyhq.com/heliux/c71c0650-b6f7-491f-b291-6b280f58ee9c
 heliux	Software Engineer (Internship, Summer 2027) @ San Francisco, CA (HQ)	Type=Intern; URL=https://jobs.ashbyhq.com/heliux/ff2b6f4b-00d0-4afe-b4f5-2dbf443409ef
 ibotta	Business Intelligence Intern @ Hybrid - Denver	Type=FullTime; URL=https://jobs.ashbyhq.com/ibotta/3a27a6fc-5d2c-4b88-8b19-8f9f7094f899
-ibotta	Client Partnerships Intern @ Hybrid - Denver	Type=FullTime; URL=https://jobs.ashbyhq.com/ibotta/f15fb348-99de-441d-91c2-06d9b4c7f70c
 ibotta	Data Engineering Intern @ Hybrid - Denver	Type=FullTime; URL=https://jobs.ashbyhq.com/ibotta/666cac72-9e06-46ee-aea0-576f766338b2
 ibotta	Information Security Intern @ Hybrid - Denver	Type=FullTime; URL=https://jobs.ashbyhq.com/ibotta/bc7c532d-931a-40fb-8c6c-b6939dd98582
 kognitos	Software Engineer Intern (AI-Native) — Fall 2026 @ San Jose - HQ	Type=FullTime; URL=https://jobs.ashbyhq.com/Kognitos/a3c5bd4c-f6fb-4eb0-b943-e0e1a1d878c5
@@ -437,7 +437,6 @@ skydio	Electrical Engineer Intern @ San Mateo, California, United States	Type=In
 skydio	Flight Test Intern - Summer 2027 @ San Mateo, California, United States	Type=Intern; URL=https://jobs.ashbyhq.com/skydio/3eb06d6e-b6f0-4814-a80a-f1c43075873b
 skydio	Frontend Software Engineer Intern @ San Mateo, California, United States	Type=Intern; URL=https://jobs.ashbyhq.com/skydio/89bb6fee-3cd2-4e0b-a1c2-c73de8c1f9bd
 skydio	Hardware In Loop (HIL) Software Engineer Intern - Winter 2027 @ San Mateo, California, United States	Type=Intern; URL=https://jobs.ashbyhq.com/skydio/add7fd86-78e6-483e-98cd-cdfc1029fded
-skydio	Hardware Test and Reliability Intern - Summer 2027 @ San Mateo, California, United States	Type=Intern; URL=https://jobs.ashbyhq.com/skydio/36d75e36-eeb2-4399-8887-37c4a5ff5800
 skydio	Image Quality Intern @ FI Tampere	Type=Intern; URL=https://jobs.ashbyhq.com/skydio/273efaaf-3425-460b-b5ec-8b8739d9a06a
 skydio	Key Account Director, Campus @ US Remote	Type=FullTime; URL=https://jobs.ashbyhq.com/skydio/ebb59c8f-5231-4461-a8c1-f991723f0ed2
 skydio	Key Account Leader, Campus @ US Remote	Type=FullTime; URL=https://jobs.ashbyhq.com/skydio/7ba7379e-0e4b-42dd-93aa-ed1aae41daa4
@@ -458,8 +457,6 @@ solace	Associate Product Manager (College Grad 2027) @ Redwood City, CA	Type=Ful
 solace	Associate Software Engineer (College Grad 2027) @ Redwood City, CA	Type=FullTime; URL=https://jobs.ashbyhq.com/Solace/db008474-d93e-41a7-939e-8d5825eb0d0f
 spacial	Software Engineering Intern (Summer 2026) @ Palo Alto	Type=FullTime; URL=https://jobs.ashbyhq.com/spacial/67b76194-6cc0-4d37-a3e3-c21a14ff4a26
 swarmaero	Legal Intern, Contracts (Part Time) @ Fayetteville	Type=FullTime; URL=https://jobs.ashbyhq.com/swarmaero/22b876dc-c2ba-4002-b10f-b48eea5bd430
-telus-digital	Product Analyst Intern (US) - Summer 2027 @ Columbus	Type=Intern; URL=https://jobs.ashbyhq.com/telus-digital/e1dfd8b7-fb8a-4ce9-957f-0706b13195c7
-telus-digital	Software Engineering Intern (US) - Summer 2027 @ Charlottesville	Type=Intern; URL=https://jobs.ashbyhq.com/telus-digital/32ee6ede-d3cf-4827-b7af-f8d64f2bca11
 tenex	Software Engineer Intern @ San Jose, CA	Type=FullTime; URL=https://jobs.ashbyhq.com/tenex/fbfefd5c-ae95-4a71-8a75-e2b61facb304
 terranova	AI Intern — Part-Time, Temporary (In Person) @ Berkeley	Type=FullTime; URL=https://jobs.ashbyhq.com/Terranova/b6ce03c4-07b6-45e1-94e9-24b3ec17d942
 terranova	Controls/Robotics Intern @ Berkeley	Type=FullTime; URL=https://jobs.ashbyhq.com/Terranova/58b4f28b-80eb-449a-ad41-63469edb8c6d
