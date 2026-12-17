@@ -42,27 +42,8 @@ Series A
 Series B
 Clear all
 Powered by Getro
-Showing 59 jobs
+Showing 58 jobs
 SWE Intern, Autonomy - Rising Senior
-Cobot
-Location: Santa Clara, CA, USA
-Compensation: USD 35-40 / hour
-Posted <age>
-Series B
-Internship
-Artificial Intelligence (AI)
-Hardware
-Machinery Manufacturing
-Robotics
-Series B
-Internship
-Artificial Intelligence (AI)
-Hardware
-Machinery Manufacturing
-Robotics
-+ 99 more
-View job
-SWE Intern, Agentic Robotics - Rising Senior Undergraduate
 Cobot
 Location: Santa Clara, CA, USA
 Compensation: USD 35-40 / hour
@@ -100,10 +81,10 @@ Machinery Manufacturing
 Robotics
 + 99 more
 View job
-Test Engineering Intern
+SWE Intern, Agentic Robotics - Graduate Level
 Cobot
 Location: Santa Clara, CA, USA
-Compensation: USD 20-25 / hour
+Compensation: USD 45-50 / hour
 Posted <age>
 Series B
 Internship
@@ -119,10 +100,29 @@ Machinery Manufacturing
 Robotics
 + 99 more
 View job
-SWE Intern, Agentic Robotics - Graduate
+SWE Intern, Agentic Robotics - Rising Senior
 Cobot
 Location: Santa Clara, CA, USA
-Compensation: USD 45-50 / hour
+Compensation: USD 35-40 / hour
+Posted <age>
+Series B
+Internship
+Artificial Intelligence (AI)
+Hardware
+Machinery Manufacturing
+Robotics
+Series B
+Internship
+Artificial Intelligence (AI)
+Hardware
+Machinery Manufacturing
+Robotics
++ 99 more
+View job
+Test Engineering Intern
+Cobot
+Location: Santa Clara, CA, USA
+Compensation: USD 20-25 / hour
 Posted <age>
 Series B
 Internship
@@ -176,7 +176,7 @@ Machinery Manufacturing
 Robotics
 + 99 more
 View job
-Mechanical Engineering Intern - Rising Freshmen, Sophomores &amp; Juniors
+Mechanical Engineer Intern - Rising Freshmen, Sophomores &amp; Juniors
 Cobot
 Location: Santa Clara, CA, USA
 Compensation: USD 20-25 / hour
@@ -195,7 +195,7 @@ Machinery Manufacturing
 Robotics
 + 99 more
 View job
-SWE Intern, Autonomy
+SWE Intern, Autonomy - Rising Freshmen, Sophomores &amp; Juniors
 Cobot
 Location: Santa Clara, CA, USA
 Compensation: USD 20-25 / hour

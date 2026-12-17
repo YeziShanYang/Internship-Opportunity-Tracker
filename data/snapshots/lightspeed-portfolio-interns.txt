@@ -2,7 +2,7 @@ Jobs at Lightspeed Venture Partners Companies | Lightspeed Venture Partners
 Menu 01 About 02 Team 03 Companies 04 Founder Experience 05 Stories 06 Launch 07 Research Hub
 Faction Gaming LP Login Events Lighthouse Contact Portfolio Jobs
 Careers
-524 companies. 17,510 jobs.
+524 companies. 17,501 jobs.
 Jobs Companies
 Filter jobs by skills and more
 Roles
@@ -23,40 +23,41 @@ Powered by Consider
 10-100 employees, 1-10 employees
 Internships only
 Clear filters
-27 jobs
+28 jobs
+#LI-DNI Handshake Software Engineer Intern
+Always confirm salary details from the job posting.
+Salary USD 49 / hour
+San Francisco, California, United States Posted less than 1 day ago
+Careers Engineering
+HR and Recruiting, Workforce and Employment
+Growth, 1–10 employees
+Artificial Intelligence React.js JavaScript TypeScript Ruby on Rails Python Full Stack Development
+Apply
 #LI-DNI Normalyze Support Enablement Intern
 Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
 Similar jobs pay USD 40,000 - 65,000 / year
 Pittsburgh, PA, United States of America, Draper, UT Posted <age>
 Security
 10–100 employees
-Computer Security Enablement Program Management Instructional Design Attention to Detail Cross-functional Team Leadership Global Teams Artificial Intelligence Troubleshooting Webinars
-Apply
-#LI-DNI Normalyze AI Intern — Education
-Draper, UT, United States of America, Sunnyvale, CA, Pittsburgh, PA Posted <age>
-Security
-10–100 employees
-SharePoint Team Leadership Data Transformation Computer Security Instructional Design Learning Management Systems Attention to Detail Technical Writing Ontologies Artificial Intelligence
+Artificial Intelligence Instructional Design Attention to Detail Content Development Webinars Troubleshooting Written Communication Skills Cross-functional Team Leadership Program Management Enablement
 Apply
 #LI-DNI Normalyze AI Integration Intern
 Toronto, Canada, Canada Posted <age>
 Security
 10–100 employees
-Mentorship Computer Security Conversational AI Process Flow Documentation Global Teams Artificial Intelligence Customer Satisfaction
+Artificial Intelligence Process Flow Documentation Mentorship Customer Satisfaction Global Teams Computer Security Conversational AI
 Apply
 #LI-DNI Normalyze Technical Program Manager Intern
 Sunnyvale, CA, United States of America Posted <age>
 Security
 10–100 employees
-Computer Security Program Management Build Automation Software Attention to Detail Global Teams Artificial Intelligence Confluence Jira Analytics
+Artificial Intelligence Analytics Confluence Attention to Detail Jira Program Management Global Teams Computer Security Build Automation Software
 Apply
-#LI-DNI Normalyze Software Engineer Intern
-Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
-Similar jobs pay USD 30,000 - 115,000 / year
-Draper, UT, United States of America, Toronto, Canada, Pittsburgh, PA Posted <age>
+#LI-DNI Normalyze AI Intern — Education
+Draper, UT, United States of America, Sunnyvale, CA, Pittsburgh, PA Posted <age>
 Security
 10–100 employees
-C# Security Operations Databases JavaScript ASP.NET Algorithms and Data Structures Artificial Intelligence React.js Git Continuous Delivery
+Data Transformation Artificial Intelligence JSON Confluence Team Leadership Ontologies Instructional Design Attention to Detail Learning Management Systems Technical Writing
 Apply
 #LI-DNI Normalyze Accounting Intern
 Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
@@ -64,7 +65,7 @@ Similar jobs pay USD 40,000 - 85,000 / year
 Sunnyvale, CA, United States of America Posted <age>
 Security
 10–100 employees
-Month End Close Audit Finance Mentorship Computer Security Taxes Journal Entries Attention to Detail Corporate Finance General Ledger
+Analytical Skills Finance Artificial Intelligence Attention to Detail Taxes General Ledger Mentorship Financial Accounting Financial Reporting Journal Entries
 Apply
 #LI-DNI Normalyze Customer Success Manager Intern
 Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
@@ -72,13 +73,7 @@ Similar jobs pay USD 40,000 - 65,000 / year
 Draper, UT, United States of America Posted <age>
 Security
 10–100 employees
-Process Improvement Cross-functional Team Leadership Marketing Communications Artificial Intelligence Attention to Detail Customer Retention Programs Organization Skills Customer Satisfaction Analytics Salesforce
-Apply
-#LI-DNI Normalyze AI Program Intern
-Draper, UT, United States of America Posted <age>
-Security
-10–100 employees
-Project Status Reporting Team Leadership SharePoint Computer Security Act-On Attention to Detail Technical Writing Artificial Intelligence Global Teams Confluence
+Artificial Intelligence Analytics Customer Retention Programs Attention to Detail Business Strategy Organizing Customer Satisfaction Marketing Communications Computer Security Process Improvement
 Apply
 #LI-DNI Normalyze Services Sales Operations Intern
 Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
@@ -86,15 +81,15 @@ Similar jobs pay USD 40,000 - 55,000 / year
 Sunnyvale, CA, United States of America Posted <age>
 Security
 10–100 employees
-Salesforce Computer Security Attention to Detail CRM Business Strategy Marketing Communications Global Teams Artificial Intelligence Research Sales Operations
+Artificial Intelligence Sales Operations Analytics Attention to Detail Organization Skills Business Strategy Marketing Communications Research Global Teams Computer Security
 Apply
-#LI-DNI Normalyze AI Platform Engineer Intern - Enterprise AI Enablement
+#LI-DNI Normalyze Software Engineer Intern
 Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
-Similar jobs pay USD 45,000 - 85,000 / year
-Sunnyvale, CA, United States of America Posted <age>
+Similar jobs pay USD 30,000 - 115,000 / year
+Draper, UT, United States of America, Toronto, Canada, Pittsburgh, PA Posted <age>
 Security
 10–100 employees
-Python Bash Active Directory Computer Security Enablement API Integrations Workflow Scheduling Automation Systems Data Governance Global Teams
+C# Artificial Intelligence Analytics Git Continuous Integration AngularJS Databases Computer Security SOA/Microservices Enterprise Software
 Apply
 #LI-DNI Normalyze Professional Services Operations Business Analyst Intern
 Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
@@ -102,7 +97,21 @@ Similar jobs pay USD 40,000 - 90,000 / year
 Sunnyvale, CA, United States of America, Draper, UT, Pittsburgh, PA Posted <age>
 Security
 10–100 employees
-Python Process Improvement Data Visualization Amazon Web Services SQL Artificial Intelligence Automation Jira Attention to Detail Business Intelligence
+Artificial Intelligence Analytics Amazon Web Services Attention to Detail Automation Project Management Computer Security Process Improvement Process Flow Documentation Python
+Apply
+#LI-DNI Normalyze AI Platform Engineer Intern - Enterprise AI Enablement
+Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
+Similar jobs pay USD 45,000 - 85,000 / year
+Sunnyvale, CA, United States of America Posted <age>
+Security
+10–100 employees
+Bash Data Governance Artificial Intelligence Confluence LDAP Active Directory Automation Jira Automation Systems Python
+Apply
+#LI-DNI Normalyze AI Program Intern
+Draper, UT, United States of America Posted <age>
+Security
+10–100 employees
+Project Documentation Artificial Intelligence JSON Confluence Project Status Reporting Team Leadership Attention to Detail Technical Writing YAML Act-On
 Apply
 #LI-DNI Normalyze Technical Account Manager Co-op
 Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
@@ -110,13 +119,13 @@ Similar jobs pay USD 45,000 - 55,000 / year
 Pittsburgh, PA, United States of America Posted <age>
 Security
 10–100 employees
-Computer Security Attention to Detail Software as a Service Global Teams Artificial Intelligence Organization Skills
+Artificial Intelligence Software as a Service Attention to Detail Organization Skills Global Teams Computer Security
 Apply
 #LI-DNI Normalyze AI Research Intern
 Hyderabad, India, India Posted <age>
 Security
 10–100 employees
-Language Models Mentorship Computer Security Machine Learning Experimentation Global Teams Artificial Intelligence Agent Systems Emerging Technologies Research
+Language Models Artificial Intelligence Experimentation Agent Systems Mentorship System Design Emerging Technologies Community Management Research Global Teams
 Apply
 #LI-DNI Normalyze HR Shared Services Intern
 Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
@@ -124,16 +133,7 @@ Similar jobs pay USD 40,000 - 55,000 / year
 Pittsburgh, PA, United States of America Posted <age>
 Security
 10–100 employees
-Computer Security Human Resources Attention to Detail Global Teams Artificial Intelligence Shared Services Organization Skills
-Apply
-#LI-DNI Composio Fullstack Engineering Internship, Product Team (Fall 2026 &amp; Winter 2027)
-Always confirm salary details from the job posting.
-Salary USD 10,000 / month
-San Francisco, California, USA Posted 30+ days ago
-Engineering
-AI
-Series A, 10–100 employees
-HubSpot Salesforce Github TypeScript Tailwind Amazon Web Services Infrastructure SDK React.js Next.js
+Human Resources Artificial Intelligence Attention to Detail Organization Skills Global Teams Computer Security Shared Services
 Apply
 Show more jobs Back to top
 Share these results

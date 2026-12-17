@@ -68,19 +68,6 @@ eCommerce &#x2022; Fashion &#x2022; Retail &#x2022; Sales &#x2022; Wearables &#x
 Analyze supply chain operations data to identify optimization opportunities, create Tableau and BI dashboards, conduct process mining and mapping, support Alteryx migration and MIRA integration, and assist continuous improvement projects through data gathering, requirements analysis, reporting, and workflow design.
 Top Skills:
 Alteryx Excel Microsoft Powerpoint Microsoft Visio Microsoft Word Mira Power BI Python SQL Tableau
-Ahold Delhaize USA
-Demand Systems Analyst Intern
-<age> Saved
-In-Office
-Scarborough, ME, USA
-34K-38K Hourly
-Internship
-34K-38K Hourly
-Internship
-AdTech &#x2022; eCommerce &#x2022; Food &#x2022; Marketing Tech &#x2022; Retail
-Analyze machine-learning settings in the RELEX demand planning module, with emphasis on weather data for retail forecasting. Evaluate forecast performance, assess data integrity and workflows, and develop configuration recommendations for the superuser team. The intern will support demand planning systems, business process improvement, and data-driven decision-making while participating in mentoring, development, networking, and project presentation activities.
-Top Skills:
-Data Analytics Machine Learning Excel MS Office Microsoft Powerpoint Programming Relex
 TransUnion
 Data Analysis Internship - Summer 2027
 One Month Ago Saved
@@ -90,10 +77,6 @@ Internship
 Internship
 Big Data &#x2022; Fintech &#x2022; Information Technology &#x2022; Business Intelligence &#x2022; Financial Services &#x2022; Cybersecurity &#x2022; Big Data Analytics
 Paid 12-week internship reviewing and normalizing driving violation data, researching state and local statutes, classifying DMV values, and updating coverage information in the system of record. The intern will support data accuracy for insurance products through research, basic data querying, and collaboration with data, technology, sales, and acquisition teams. This is a hybrid role requiring at least two days per week in a TransUnion office.
-New
-Cut your apply time in half.
-Use our AI Assistant to automatically fill your job applications.
-Use For Free
 BAE Systems, Inc.
 Customer Analyst Intern - Summer 2027
 One Month Ago Saved
@@ -105,6 +88,10 @@ Internship
 Internship
 Aerospace &#x2022; Hardware &#x2022; Information Technology &#x2022; Security &#x2022; Software &#x2022; Cybersecurity &#x2022; Defense
 Supports customer-focused special projects at BAE Systems under direct supervision, applying basic field knowledge and collaborating with cross-functional teams. The intern participates in the LEAP program, gaining exposure to aerospace and defense operations, career development, networking, and professional projects. The role is intended for an undergraduate student who has completed sophomore year and may continue part-time during the 2027–2028 academic year.
+New
+Track Smarter, Apply Better.
+Ditch the spreadsheets. Organize your job search with our free Application Tracker.
+Use For Free
 Citadel
 Quantitative Research Engineer - PhD Intern (US)
 Reposted One Month Ago Saved
@@ -157,6 +144,19 @@ Software &#x2022; Analytics &#x2022; Hospitality
 Supports cross-channel marketing attribution and influence modeling by documenting data sources, defining business rules, mapping and normalizing interaction data, testing reporting prototypes, and recommending implementation steps. The intern also assists with AWS marketing data organization, segmentation research, data hygiene, process documentation, and stakeholder communications. The role requires analytical thinking, thorough documentation, clear communication, and collaboration across marketing and technical teams.
 Top Skills:
 AWS Data Modeling Data Visualization Hubspot Marketing Automation Salesforce Spreadsheets SQL
+Atlassian
+Data Engineer Intern, 2027 Summer U.S.
+<age> Saved
+In-Office or Remote
+Seattle, WA, USA
+47-64 Hourly
+Internship
+47-64 Hourly
+Internship
+Cloud &#x2022; Information Technology &#x2022; Productivity &#x2022; Security &#x2022; Software &#x2022; App development &#x2022; Automation
+Data Engineering Interns will define metrics, instrument logging, ingest and model data, transform datasets, ensure data quality and governance, and support visualization, reporting, alerting, and scalable systems. They will partner with product, analytics, and data consumers to improve product engagement, efficiency, costs, and strategic decision-making. The 12-week, full-time internship includes technical training, mentorship, and hands-on project experience.
+Top Skills:
+Python Relational Databases SQL
 1
 2
 3

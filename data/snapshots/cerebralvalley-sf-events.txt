@@ -21,103 +21,103 @@ Agent Marketplace Winterhack
 Fri, Dec 18 · 9:00 AM PST
 San Francisco, CA
 Participants will build AI agents, tools, skills, and mini-projects, then list, trade, and combine their creations using virtual currency. The hackathon will turn AI prototyping into a hands-on creative marketplace.
-Dec 16
-Milo’s AI Coffee Club
-Wed, Dec 16 · 8:30 AM PST
-The Grove Restaurant &amp; Bar
-Milo’s weekly AI coffee meetup will bring curious people together to share questions, tools they’ve tried, projects, and practical tips.
-Dec 16
-Antigravity Pit Stop
-Wed, Dec 16 · 9:00 AM PST LIVE
-Motoring Coffee
-Google Antigravity’s team will host a morning of demos, lightning talks, swag, and AI-generated latte art, with drop-in hours from 9 a.m. to 2 p.m. PT.
-Dec 16
-AI Workshop: Build an Open Source App + Agent with your own Coding Agent
-Wed, Dec 16 · 1:00 PM PST
-447 Sutter St
-Beginners will build and deploy a contact-finding AI agent from scratch in a hands-on workshop covering app and agent fundamentals, IDE selection, and deployment. The session will feature Dave Nielsen, Head of DevRel and Head of Events at the AI Alliance, and will suit aspiring builders, founders, students, and career changers.
-Dec 16
-Agentic Commerce &amp; Agentic Marketing Meetup — Stripe Sunnyvale Year-End Celebration and Kick-Off
-Wed, Dec 16 · 4:30 PM PST
-Mountain View, CA
-The Stripe Sunnyvale Community will launch with a practitioner-focused evening on agentic commerce and marketing, featuring a surprise guest talk, product demos, candid peer feedback, and a 2027 planning roundtable. Merchants, founders, engineers, product leaders, and commerce operators will share what they’re building and explore real-world workflows.
-Dec 16
-A Toast to 2026
-Wed, Dec 16 · 5:00 PM PST
-KOTRA Silicon Valley
-AI Nexus Silicon Valley’s 2026 year-end celebration will look ahead to AI’s future and Korea–Silicon Valley ties through two keynote talks, dinner, and networking. Speakers include Jongho Lee, former South Korean Minister of Science and ICT, and Yumi Park, Head of Americas at Korea Investment Corporation.
-Dec 16
-Reception | Holiday Party @Downtown SF
-Wed, Dec 16 · 5:00 PM PST
-447 Sutter St
-TechEquity Ai will host a holiday reception featuring a welcome, networking, and topic-based breakout conversations for people interested in equitable access to AI. The nonprofit’s programs bring together AI builders, leaders, and learners for education, innovation, and hands-on exploration.
-Dec 16
-Bay Area DSPy Meetup &amp; Book Launch
-Wed, Dec 16 · 5:00 PM PST
-Figma
-The Bay Area DSPy Meetup will celebrate Mike Taylor’s new book, *Context Engineering with DSPy*, with lightning talks on AI systems, evaluations, optimizers, and System One models. Speakers will include Taylor, Head of Evals at Every; Shangyin Tan of UC Berkeley; and Nathan LeClaire of TypeSafe and Drew Breunig of Cmpnd.
-Dec 16
-Founders Demo Night: YC &amp; More
-Wed, Dec 16 · 5:30 PM PST
+Dec 17
+TOP 1000 Innovators of Poland in Silicon Valley | Community Day
+Thu, Dec 17 · 9:00 AM PST
+Computer History Museum
+The TOP 1000 Innovators of Poland Summit will connect researchers, entrepreneurs, and Silicon Valley investors through expert talks on AI and deep tech, pitches from around 30 teams, and a showcase of approximately 100 university innovation projects. Organized by the Poland in Silicon Valley Center for Science, Innovation, and Entrepreneurship, the program will spotlight potential research, business, and investment collaborations across biomedicine, energy, space, and dual-use technologies.
+Dec 17
+Agent Builders Breakfast with Agent37
+Thu, Dec 17 · 9:00 AM PST
 San Francisco, CA
-Founders Demo Night will feature three-minute live product demos and investor Q&amp;A from founders, including teams from Y Combinator and other leading accelerators, with networking for pre-seed and seed investors. The event is hosted by Founder Social Club, a 40,000+ member community with more than 100 events, and sponsored by AllCode, an AWS Advanced Tier Consulting Partner with AI and DevOps expertise.
-Dec 16
-[SoMA] Researchers Only
-Wed, Dec 16 · 5:30 PM PST
+Agent37 (YC F26), which gives AI agents persistent cloud computers that sleep when idle, will host a relaxed breakfast for founders building agents to swap notes and hear how other teams run theirs. Breakfast will be on Agent37.
+Dec 17
+Data and AI Hackathon 2.0
+Thu, Dec 17 · 9:30 AM PST
 San Francisco, CA
-Kish and Jack will host a private, off-the-record gathering for Bay Area AI researchers, with candid conversation among frontier-lab researchers, principal scientists and engineers, faculty, and PhDs tackling hard problems. It will be an informal, no-press evening with drinks provided, not a launch or panel.
-Dec 16
-RecSys in production: Faire x Paramount x Anyscale
-Wed, Dec 16 · 5:30 PM PST
+Data and AI Hackathon 2.0 will bring coders, designers, and builders together for an eight-hour challenge focused on creating thoughtful productivity agents, with expert mentorship, prizes, and demos for industry leaders. Teams will hack, present their projects, and network throughout the day; attendees must be 18+ and bring a physical government-issued photo ID.
+Dec 17
+The Agentic Builders&#x27; Table
+Thu, Dec 17 · 12:30 PM PST
+La Mar Cocina Peruana San Francisco
+Coinflow and TrustPixel will host a candid, no-program conversation among founders, builders, operators, and payments teams shaping agentic commerce, with a focus on trusted transactions and payments that settle in seconds. Coinflow hosts Anurag Vuthunuri and Steven Cook, alongside TrustPixel’s Chris Ashley and Pratyush Tiwari, will bring expertise in payments infrastructure and agentic commerce.
+Dec 17
+AI Over Coffee — Investigating Biotech
+Thu, Dec 17 · 12:30 PM PST
+Chromatic Coffee
+Students will explore AI research tools from Genspark, biotechnology, entrepreneurship, and investigative research through a podcast-style conversation about a Stanford-affiliated biotech startup investigation. Complimentary coffee, audience discussion, and networking will round out the event.
+Dec 17
+Silicon Valley Physical AI Meetup: Drones, UAV, USV, UUV &amp; Supply Chains
+Thu, Dec 17 · 3:30 PM PST
+Circuit Launch Mountain View
+An electrifying evening will explore how physical AI is advancing autonomous systems across land, sea, and sky, with a focus on the hardware making it possible. Attendees will hear from expert speakers at the intersection of autonomy and engineering.
+Dec 17
+AI Evals: wine and cheese
+Thu, Dec 17 · 4:00 PM PST
+Plug and Play Tech Center
+Cognida’s Architecture Team will host a practical conversation for engineering managers, Chief AI Officers, and enterprise AI leaders on measuring business impact, catching model errors, evaluating models, and improving AI over time. Attendees will share real-world production challenges and explore evaluation work developed for Cognida customers.
+Dec 17
+AI + DevTool Buyer Pitch Teardown
+Thu, Dec 17 · 5:00 PM PST
+Okta
+Auth0 for Startups and Render.com will host an AI and DevTool pitch teardown, where around 20 selected startups will present to enterprise buyers, including Monica Bajaj, SVP of Engineering at Okta/Auth0. Eight startups will pitch on the main stage, with 12 featured in breakout sessions.
+Dec 17
+Hot Chocolate Maxxing: A Winter Warm-up &amp; Multiplayer AI Mixer
+Thu, Dec 17 · 5:00 PM PST
+576 Folsom St floor 3
+Founders will gather over Dandelion hot chocolate to compare company-building challenges and discuss how teams are experimenting with multiplayer AI. The founders-only meetup will center on practical experiences, shared questions, and connecting with peers.
+Dec 17
+Protest to Stop RSI
+Thu, Dec 17 · 5:00 PM PST
+500 Howard St
+On Thursday, Dec. 17, advocacy group Stop The AI Race will protest Anthropic’s development of AI, urging employees to use their influence to ban recursive self-improvement.
+Dec 17
+Marvelous Talks #03: Special Guest
+Thu, Dec 17 · 5:00 PM PST
+Founders, Inc. | San Francisco Lab
+Marvelous Talks’ third edition will bring a carefully curated group of ambitious founders, investors, and operators together for an intimate conversation with a soon-to-be-revealed guest. The gathering will feature thoughtful introductions and a candid discussion, with attendees selected for their experience building companies and helping founders move forward.
+Dec 17
+CFO Holiday Mixer
+Thu, Dec 17 · 5:30 PM PST
+Palo Alto, CA
+The CFO Executive Forum’s holiday mixer will bring finance leaders together for an off-the-record evening with a festive menu and no slides or vendor pitches. It will offer a welcome pause during year-end close and 2027 planning.
+Dec 17
+Women Tech Meetup: 2026 Wrapped
+Thu, Dec 17 · 5:30 PM PST
 San Francisco, CA
-ML engineers from Faire, Skydance/Paramount, and Anyscale will share practical approaches to scaling recommendation systems across training, embeddings, and inference as classical rankers, deep learning models, LLMs, and personal agents converge. Speakers include Faire ML Platform Infrastructure Engineer Matt Wheeler and Skydance/Paramount Senior VP of ML Engineering Adam Leary, with time for networking afterward.
-Dec 16
-Female Founders: Build with Codex
-Wed, Dec 16 · 5:30 PM PST
+Female founders, investors, executives, and industry leaders will unpack 2026’s defining tech and AI developments, startup funding shifts, career opportunities, and predictions for 2027. The year-end conversation will also celebrate Women Tech Meetup’s fourth anniversary.
+Dec 17
+The Year-End Gathering
+Thu, Dec 17 · 5:30 PM PST
 San Francisco, CA
-Female founders will take part in a hands-on Codex workshop led by OpenAI’s Codex product managers, with the OpenAI women’s team hosting an evening of building, food, and drinks.
-Dec 16
-The AI Deal: Who Bears the Risk? Negotiating AI Vendor Contracts
-Wed, Dec 16 · 5:30 PM PST
-Silicon Valley AI Hub
-The event will explore how enterprise AI procurement is shifting from experimentation to dependency, drawing on Ramp’s analysis of $100 billion in business transactions and a survey of 542 U.S. businesses.
-Dec 16
-X-MAS PARTY: LEAVE WITH CUSTOM SANTA PHONE NUMBER
-Wed, Dec 16 · 6:00 PM PST
-505 Howard St
-Attendees will build a no-code Santa phone line with an elf guiding each step, using Deepgram and Vapi to create a personalized voice experience that remembers kids’ names and captures wish lists. The hands-on workshop will also show how to save call recordings and quickly adapt the setup for another character.
-Dec 16
-Dune: Part Three [Pre-release Screening] - Fireworks x LangChain
-Wed, Dec 16 · 6:00 PM PST
-Alamo Drafthouse Cinema New Mission
-Fireworks and LangChain will host an exclusive early screening of Denis Villeneuve’s *Dune: Part Three*, bringing together engineers, founders, and sci-fi fans for drinks, food, and Dune-inspired swag. Check-in and drinks will begin at 6:00 PM, with the film starting at 6:45 PM.
-Dec 16
-Party: The Robots and AI Holiday Meetup-Angel Launch Partners
-Wed, Dec 16 · 6:00 PM PST
-Circuit Launch
-The Robots and AI Holiday Meetup will take place December 16, bringing founders, investors, and technology leaders together for an evening of conversation, networking, and holiday cheer. A panel on the past, present, and future of robotics and Physical AI will feature leaders from Aexodus Capital, Vine Ventures, Silicon Valley Robotics, and Cisco IIoT.
-Dec 16
-AI Tech &amp; Startup Night
-Wed, Dec 16 · 6:00 PM PST
+House of 434 will close out 2026 with an informal evening bringing together founders, investors, family offices, and technology and venture capital leaders. The gathering will center on conversation and new connections, with light bites and drinks.
+Dec 17
+Hired by an Algorithm
+Thu, Dec 17 · 5:30 PM PST
+181 2nd St
+Three HR and recruiting professionals will explain how AI screens resumes and interviews, where detection tools can misfire, and how candidates can navigate automated hiring filters. Moderated by Darya Kuzniats, the session will also cover AI fluency, work-authorization signals, and building referrals without an established network.
+Dec 17
+Local AI Workshop: Private ChatGPT on Your Own Computer (in person, SF)
+Thu, Dec 17 · 6:00 PM PST
+AI Start Academy
+Jason Stine, a full-stack software engineer who runs local AI workshops, will lead a hands-on, no-code session on setting up a private, offline AI assistant with Unsloth Desktop and an open model. Attendees will learn model basics, privacy and trade-offs, and how to choose a model for their laptop.
+Dec 17
+Make Room to Make: For Founders
+Thu, Dec 17 · 6:00 PM PST
+StartupHQ - 156 2nd St
+Awesomic will host a hands-on workshop for founders and startup leaders to turn business ideas into creative briefs, landing-page or campaign drafts, and repeatable AI-assisted workflows. Participants will explore how AI models and agents can speed up early execution while human expertise shapes creative direction and polish.
+Dec 17
+An Evening of Music at AGI House
+Thu, Dec 17 · 6:00 PM PST
+Hillsborough, CA
+Composer and Wavv founder Ivan Linn, former musical director of the Assassin’s Creed Symphony World Tour, will perform live music at a private AGI House salon, then unpack how each piece is built. The evening will explore what distinguishes human-made music from AI, with conversation and a listening experience.
+Dec 17
+RL &amp; Data Meetup #3
+Thu, Dec 17 · 6:00 PM PST
 San Francisco, CA
-Nomad Global Hub will bring founders, investors, engineers, and tech leaders together for focused networking and live pitches from selected early-stage AI and tech startups, followed by audience Q&amp;A. Its global community has hosted 235+ events across 23 cities, welcomed 5,000+ attendees, and showcased 1,200+ startup pitches.
-Dec 16
-Distribution is Everything #6
-Wed, Dec 16 · 6:00 PM PST
-elaichi co. chai house
-“Distribution Is Everything” will bring marketing and growth professionals together for an intimate conversation about how top marketers use AI, and why distribution is the edge when anyone can build anything. Expect practical questions, peer learning, and chai.
-Dec 16
-Emergent Holiday Mixer
-Wed, Dec 16 · 6:00 PM PST
+The third edition of this popular gathering will keep the momentum going with another relaxed conversation about data.
+Dec 17
+Distribution is Everything: Founders Edition
+Thu, Dec 17 · 6:00 PM PST
 San Francisco, CA
-Emergent’s holiday mixer will bring founders, builders, and friends together for festive drinks, seasonal bites, skyline views, and a custom ornament workshop featuring live laser engraving. The evening will celebrate what attendees have built this year and the ideas still ahead.
-Dec 16
-AI 101 Series: The AI Stack That Survived 2026
-Wed, Dec 16 · 6:00 PM PST
-Shack15
-Arjita Sethi, founder of Build with AI Club, will review a year of publicly tested AI tools, separating lasting value from hype and sharing what to prepare for in early 2027. Attendees will leave with a practical 20-minute tool-evaluation method and a focused AI stack for their work, no technical background required.
-Dec 16
-Infinite Cheer: AGI Holiday Party 2026
-Wed, Dec 16 · 6:00 PM PST
-San Francisco, CA
-A one-year celebration will bring together good food, festive drinks, music, and surprises beneath a disco ball, marking a year of giving people their time back. Plus-ones will be welcome for the festivities.
+Founders who own growth will trade practical insights on distribution strategies and how AI can put products in front of more people. This intimate, invite-only gathering will center on peer learning, candid conversation, and chai.

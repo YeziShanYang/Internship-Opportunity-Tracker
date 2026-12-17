@@ -89,26 +89,26 @@ Who we&rsquo;re looking for : First-year students or sophomores pursuing a quant
 For more info:&nbsp; Analyst Early Experiences - AnalystEE@capitalone.com &nbsp;
 Check out the Students &amp; Grads event page to find info sessions on the programs and connect with the recruiting teams.
 ALL JOBS
+R1007827
+Full Stack Engineer 4
+R1007623
+Full Stack Engineer 4 (Java, AWS)
+R1005970
+Senior Manager, Product Management &#x2013; Platform &amp; Core Personalization
+R1005167
+Area Sales Manager - Jackson, Mississippi
 R248663
 Administrative Assistant III- Network Strategy &amp; Policy, Chief of Staff
-R1007721
-Full-Stack Engineer 4
-R1007647
-Principal Associate, Data Science - Applied AI
-R1007821
-Senior Manager, Marketing Engagement Lead | Retail Bank
-R1007822
-Sr. Business Manager - Global Payment Network
-R1007724
-Senior Associate, Learning Operations, Analytics, and Program Delivery (Corporate Functions and Compliance)
-R1007754
-Principal Associate, Data Scientist - Applied AI
-R1007717
-Senior Manager, Full-stack Engineer
-R1007804
-Deal Desk Manager, Revenue Operations - Capital One Software (Remote)
-R1007595
-Senior Manager, Product Manager - In Person Transactions
+R1007799
+Mobile Engineer 4
+R1007768
+Senior Recruiting Manager- Capital One Technology
+R1007866
+Manager Recruiting Pod Lead - Professional TA
+R1007865
+Director, Chief of Staff
+R1007654
+Principal Associate - Marketing &amp; Brand Strategy
 View all of our available opportunities
 Related Content
 Find your match with our development programs
