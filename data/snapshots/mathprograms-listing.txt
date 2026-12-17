@@ -35,6 +35,8 @@ American Mathematical Society, Programs and Travel Grants
 Association for Women in Mathematics
 [ ESSAY27 ] 2027 AWM/MfA Essay Contest &nbsp; Apply
 Baruch College (CUNY), Mathematics
+[ GRADMENTOR ] Polymath Jr - Graduate mentor &nbsp; Apply
+[ HIGHSCHOOL ] Polymath Jr - High schooler &nbsp; Apply
 [ POLYMATHU ] Polymath Jr - Undergraduate Participant &nbsp; Apply
 [ REU ] NYC Discrete Math REU 2027 &nbsp; Apply
 Carnegie Mellon University, Mathematical Sciences
@@ -81,7 +83,5 @@ University of Southern California, Mathematics
 [ MSRP ] USC RTG Mathematics Summer Research Program &nbsp; Apply
 Williams College, Mathematics and Statistics
 [ BREAKDIVISORS ] Williams College SMALL REU 2027: Generalized Break Divisors and Triangulations &nbsp; Apply
-[ COMMUTATIVEALGEBRA ] Williams College SMALL REU 2027: Commutative Algebra &nbsp; Apply
-[ ERGODIC ] Williams College SMALL REU 2027: Ergodic Theory &nbsp; Apply
 next... all...
 &copy; 2026 MathPrograms.Org, American Mathematical Society. All Rights Reserved.

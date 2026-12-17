@@ -47,6 +47,11 @@ uOttaHack 9
 JAN 15 - 17
 Ottawa, Ontario , CA
 In-Person
+Santa Cruz , California
+Cruzhacks
+JAN 15 - 17
+Santa Cruz, California, US
+In-Person Beginner AI
 La Jolla , California
 DataHacks
 JAN 16 - 17
@@ -107,6 +112,11 @@ Makeathon 9.0
 JAN 30 - 31
 Patiala, Punjab, IN
 In-Person Hardware Beginner AI
+Riverside , California
+RoseHack
+JAN 30 - 31
+Riverside, California, US
+In-Person Diversity Beginner
 College Station , TX
 TAMUhack 2027
 JAN 30 - 31
@@ -117,16 +127,6 @@ HackBU
 JAN 30 - 31
 Vestal, NY, US
 In-Person
-Leeds , West Yorkshire
-LeedsHack 2027
-JAN 30 - 31
-Leeds, West Yorkshire, GB
-In-Person
-Gainesville , Florida
-Code for Change
-JAN 30 - 31
-Gainesville, Florida, US
-In-Person Hardware Diversity
 24 upcoming and 24 past events shown
 Location data © OpenStreetMap contributors
 Footer

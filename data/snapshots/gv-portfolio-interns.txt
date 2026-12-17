@@ -36,7 +36,7 @@ New York City Posted <age>
 Engineering
 Developer Tools
 Series A
-C Scheduling Advertising Developer Experience Full Stack Development Github Infrastructure CockroachDB Networking Technologies Product Engineering
+Product Engineering Github Distributed Systems Marketing Strategy Scheduling Developer Experience Continuous Integration Storage CockroachDB Full Stack Development
 Apply
 #LI-DNI Armadin Security Summer 2027 Internship - Member of Technical Staff - Frontend
 Always confirm salary details from the job posting.
@@ -45,7 +45,7 @@ Palo Alto, California, United States Posted 30+ days ago
 Internships
 AI, Computer &amp; Network Security
 Growth
-Python D3.js Data Visualization Artificial Intelligence Rendering User Experience
+Rendering Artificial Intelligence User Experience D3.js Python Data Visualization
 Apply
 #LI-DNI Inertia Summer 2027 Internship
 Always confirm salary details from the job posting.
@@ -54,7 +54,7 @@ Livermore, California, United States Posted 30+ days ago
 Design and Engineering
 Energy, Renewables &amp; Environment
 Series A, 10–100 employees
-Python Data Acquisition Optics Matlab Classification Algorithms Machining Export Controls Automation CAD Diagnostics
+Optics Diagnostics Analytics Tools Access Control Export Controls Automation Clearance Matlab CAD Python
 Apply
 #LI-DNI Odyssey Research Internship
 Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
@@ -63,7 +63,7 @@ Palo Alto, California, United States, Zurich, Zurich, Switzerland, London, Engla
 Engineering
 AI
 Growth, 10–100 employees
-Mentorship Robotics Online Gaming Infrastructure Artificial Intelligence Research
+Artificial Intelligence Online Gaming Mentorship Research Robotics Infrastructure
 Apply
 #LI-DNI Armadin Security Summer 2027 Internship - Member of Technical Staff - Agent Systems
 Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
@@ -72,7 +72,7 @@ Palo Alto, California, United States Posted 30+ days ago
 Internships
 AI, Computer &amp; Network Security
 Growth
-Python D3.js Data Visualization Agent Systems Artificial Intelligence Rendering
+Rendering Artificial Intelligence Agent Systems D3.js Python Data Visualization
 Apply
 #LI-DNI Flick GTM Intern
 Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.

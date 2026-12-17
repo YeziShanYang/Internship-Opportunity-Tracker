@@ -582,6 +582,7 @@ Plutonium Facilities Engineering (PFE)
 Plutonium Facilities Engineering (PFE) Division
 Plutonium Facilities Engineering Division (PFE-DO)
 Plutonium Facilities Engineering Division (PFE-DO) and Waste Facilities (PFE-WF)
+Plutonium Facilities Engineering Division (PFE-DO), TA-55 Designer/Drafter group (PFE-DD)
 Plutonium Facilities Engineers (PFE-DO)
 Plutonium Facilities Enineering - Waste Facilities (PFE-WF)
 Plutonium Foundry/PT-4
@@ -617,6 +618,7 @@ PSD-DO/Plutonium Supply and Disposition
 PSP-5/Power Supply Production
 PSP-6/PS Assembly &amp; Product Characterization
 PSP-6/PS Assembly and Product Characterization
+PSP-7/PS Planning and Integration
 PSP-DO/Power Supply Production
 PSS-1/Manufacturing Systems &amp; Infrastructure Support
 PSS-2/Operational Safety &amp; Compliance Programs
@@ -674,6 +676,7 @@ SIGMA -1
 Sigma 2/Finishing Manufacturing Science Group
 SIGMA-1
 SIGMA-1/ Fabrication Manufacturing Science
+SIGMA-1/Fabrication Manufacturing Science
 SIGMA-1/Fabrication Manufacturing Science Group
 Sigma-1/Fabrication Manufacturing Sciences
 SIGMA-1/Fabrication Manufacturing Sciences Group
@@ -767,6 +770,7 @@ W-2/W76 Systems Engineering Group
 W-3/W78 Systems Engineering Group
 W-4/W88 Systems Engineering
 W-4/W88 Systems Engineering Group
+W-8/Production Liaison
 W-8/Production Liaison Engineering
 W-8/Production Liaison Group
 W-9/Weapon Systems Surveillance
@@ -1286,6 +1290,7 @@ Plutonium Facilities Engineering (PFE)
 Plutonium Facilities Engineering (PFE) Division
 Plutonium Facilities Engineering Division (PFE-DO)
 Plutonium Facilities Engineering Division (PFE-DO) and Waste Facilities (PFE-WF)
+Plutonium Facilities Engineering Division (PFE-DO), TA-55 Designer/Drafter group (PFE-DD)
 Plutonium Facilities Engineers (PFE-DO)
 Plutonium Facilities Enineering - Waste Facilities (PFE-WF)
 Plutonium Foundry/PT-4
@@ -1321,6 +1326,7 @@ PSD-DO/Plutonium Supply and Disposition
 PSP-5/Power Supply Production
 PSP-6/PS Assembly &amp; Product Characterization
 PSP-6/PS Assembly and Product Characterization
+PSP-7/PS Planning and Integration
 PSP-DO/Power Supply Production
 PSS-1/Manufacturing Systems &amp; Infrastructure Support
 PSS-2/Operational Safety &amp; Compliance Programs
@@ -1378,6 +1384,7 @@ SIGMA -1
 Sigma 2/Finishing Manufacturing Science Group
 SIGMA-1
 SIGMA-1/ Fabrication Manufacturing Science
+SIGMA-1/Fabrication Manufacturing Science
 SIGMA-1/Fabrication Manufacturing Science Group
 Sigma-1/Fabrication Manufacturing Sciences
 SIGMA-1/Fabrication Manufacturing Sciences Group
@@ -1471,6 +1478,7 @@ W-2/W76 Systems Engineering Group
 W-3/W78 Systems Engineering Group
 W-4/W88 Systems Engineering
 W-4/W88 Systems Engineering Group
+W-8/Production Liaison
 W-8/Production Liaison Engineering
 W-8/Production Liaison Group
 W-9/Weapon Systems Surveillance
@@ -1556,7 +1564,7 @@ Filter Jobs
 Join Our Talent Network
 Talent Network
 ×
-Showing 12 out of 32
+Showing 12 out of 30
 Job Title
 Job Number
 Organization
@@ -1571,10 +1579,10 @@ RFID Undergraduate Student [Hardware Engineer, Software Engineer, Systems Analys
 PSS-4 Undergraduate Student-Computer Science IRC147090 PSS-4 / Factory Operations &amp; Industrial Engineering Los Alamos, NM
 PSS-4 Data, Insight, and Visualization Undergraduate Student IRC147075 PSS-4 / Factory Operations &amp; Industrial Engineering Los Alamos, NM
 ESH&amp;Q Undergraduate Student IRC147045 ALDESHQ / Associate Laboratory Directorate Environment, Safety, Health, and Quality Los Alamos, NM
-LANL LAESF Scholars Technical Internship Program IRC147038 PAT / Production Analysis and Transformation Los Alamos, NM
 A-4 Undergraduate Student IRC147019 A-4 / Advanced Research in Cyber Systems Los Alamos, NM
+Plasma Physics Undergraduate Students IRC146637 T-5/ Applied Mathematics And Plasma Physics Los Alamos, NM
 Load more jobs Load more jobs
-Showing 12 out of 32
+Showing 12 out of 30
 Los Alamos National Laboratory
 P.O. Box 1663
 Los Alamos, NM 87545

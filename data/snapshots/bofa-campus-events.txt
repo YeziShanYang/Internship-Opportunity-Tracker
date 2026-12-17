@@ -2,6 +2,48 @@ https://bankcampuscareers.tal.net/vx/mobile-0/candidate/jobboard/vacancy/2/feed
 Campus Events
 Bank of America
 <timestamp>
+https://bankcampuscareers.tal.net/vx/mobile-0/brand-4/candidate/so/pm/1/pl/2/opp/15379-APAC-Singapore-Global-Banking-and-Global-Markets-Insights-Day/en-GB
+APAC | Singapore | Global Banking and Global Markets Insights Day
+<timestamp>
+<timestamp>
+~~DATADICT_OPTGROUP_POSTING_LIST_OPP_ID~~:15379
+Title:APAC | Singapore | Global Banking and Global Markets Insights Day
+Event Date:2 Mar 2027 10:00 AM +08
+Region:Asia Pacific
+Country:Singapore
+Line of Business:GLOBAL MARKETS
+Program (Event):Enterprise Credit Program,Global Capital Markets Program,Global Corporate Banking Program,Global Equities Program,Global FICC Program,Global Investment Banking Program,Global Payments Solutions Program,Global Research Program
+Event description:Discover your future at Bank of America! Interested in exploring a career in banking and financial markets? Join us for an exclusive in-person Global Banking and Global Markets Insights Day at Bank of America Singapore, where you'll gain firsthand insight
+Event address / venue details:In-person
+Event Timezone:Singapore
+https://bankcampuscareers.tal.net/vx/mobile-0/brand-4/candidate/so/pm/1/pl/2/opp/15380-APAC-Singapore-Global-Technology-Insights-Day/en-GB
+APAC | Singapore | Global Technology Insights Day
+<timestamp>
+<timestamp>
+~~DATADICT_OPTGROUP_POSTING_LIST_OPP_ID~~:15380
+Title:APAC | Singapore | Global Technology Insights Day
+Event Date:5 Mar 2027 10:00 AM +08
+Region:Asia Pacific
+Country:Singapore
+Line of Business:GLOBAL TECHNOLOGY
+Program (Event):Global Technology Program
+Event description:Discover your future at Bank of America! Interested in exploring a career in technology within financial services? Join us for an exclusive in-person Global Technology Insights Day at Bank of America Singapore, where you'll gain firsthand insights into ho
+Event address / venue details:In-person
+Event Timezone:Singapore
+https://bankcampuscareers.tal.net/vx/mobile-0/brand-4/candidate/so/pm/1/pl/2/opp/15381-APAC-Hong-Kong-Global-Banking-and-Global-Markets-Insights-Day/en-GB
+APAC | Hong Kong | Global Banking and Global Markets Insights Day
+<timestamp>
+<timestamp>
+~~DATADICT_OPTGROUP_POSTING_LIST_OPP_ID~~:15381
+Title:APAC | Hong Kong | Global Banking and Global Markets Insights Day
+Event Date:9 Mar 2027 10:00 AM HKT
+Region:Asia Pacific
+Country:Hong Kong
+Line of Business:GLOBAL MARKETS
+Program (Event):Enterprise Credit Program,Global Capital Markets Program,Global Corporate Banking Program,Global Equities Program,Global FICC Program,Global Investment Banking Program,Global Payments Solutions Program,Global Research Program
+Event description:Discover your future at Bank of America! Interested in exploring a career in banking and financial markets? Join us for an exclusive in-person Global Banking and Global Markets Insights Day at Bank of America Hong Kong, where you'll gain firsthand insight
+Event address / venue details:In-person
+Event Timezone:Asia/Hong_Kong
 https://bankcampuscareers.tal.net/vx/mobile-0/brand-4/candidate/so/pm/1/pl/2/opp/15286-2029%E5%B9%B4%E5%9B%BD%E5%86%85%E5%A4%A7%E5%AD%A6-%E5%A4%A7%E5%AD%A6%E9%99%A2%E5%8D%92%E6%A5%AD%E3%81%8A%E3%82%88%E3%81%B3%E4%BF%AE%E4%BA%86%E4%BA%88%E5%AE%9A%E8%80%85-%E3%83%9E%E3%82%A4%E3%83%9A%E3%83%BC%E3%82%B8%E7%99%BB%E9%8C%B2%E7%94%A8URL/en-GB
 2029年国内大学・大学院卒業および修了予定者 マイページ登録用URL
 <timestamp>

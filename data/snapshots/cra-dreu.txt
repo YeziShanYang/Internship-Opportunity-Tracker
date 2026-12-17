@@ -68,18 +68,16 @@ No prior research experience is required.
 Program Mission
 NSF DREU expands access to undergraduate computing research and helps prepare the next generation of computing researchers.
 By connecting students with research mentors at institutions across the United States, the program provides opportunities that students may not otherwise have access to at their home institutions.
-With anticipated new NSF funding, NSF DREU plans to expand in 2027 to support 200 undergraduate researchers, including a goal of engaging 40–60 community college students. This planned expansion will help strengthen the nation&#8217;s computing research workforce in areas of national importance.
+With new funding from the U.S. National Science Foundation, NSF DREU is expanding in 2027 to support 200 undergraduate researchers, including a goal of engaging 40-60 community college students. This expansion will help strengthen the nation’s computing research workforce in areas of national importance.
 Research Opportunities in Computing
-Research Opportunities in Computing
-For summer 2027, NSF DREU plans to offer opportunities to explore research in areas of national importance to computing science and engineering.
+For summer 2027, NSF DREU offers opportunities to explore a broad range of computing research areas, with an emphasis on areas of national importance to computing science and engineering.
 Artificial Intelligence (AI)
 Explore research in areas such as machine learning, trustworthy AI, and AI systems.
 Quantum Information Science (QIS)
 Explore research in areas such as quantum algorithms, quantum computing systems, and hybrid quantum-classical approaches.
 Other Computing Research Areas
-Explore opportunities in cybersecurity, next-generation networks, and other priority areas of the NSF Directorate for Computer and Information Science and Engineering (CISE).
+Explore opportunities in cybersecurity, next-generation networks, and other areas across computing science and engineering.
 Students are matched with research mentors based on their interests, academic preparation, and available research opportunities. All participants benefit from hands-on research, structured mentorship, and a national cohort experience.
-Who Can Participate?
 Who Can Participate?
 Undergraduate Students
 Students pursuing undergraduate degrees at community colleges, four-year colleges, and universities in the United States and its territories.
@@ -88,12 +86,11 @@ Students with or without prior research experience.
 Community college students and students attending institutions with limited research opportunities are especially encouraged to apply.
 Learn more about student eligibility and application requirements.
 Research Mentors
-Faculty and researchers at U.S. universities and national laboratories conducting research in AI, QIS, cybersecurity, networking, or related computing research areas.
+Faculty and researchers at U.S. universities and national laboratories conducting research in any area of computing, including AI, QIS, cybersecurity, and networking.
 Mentors who can provide a supportive, active research environment for undergraduate students.
 Learn more about mentor eligibility and participation requirements.
 Program Benefits and Key Features
-Program Benefits and Key Features
-Anticipated Financial Support
+Financial Support
 A $9,000 stipend for 10 weeks of full-time summer research.
 Up to $1,000 in additional support for eligible relocation expenses.
 Hands-On Research
@@ -109,7 +106,6 @@ Connect with undergraduate researchers across the United States.
 Participate in weekly research skills and research discussion sessions.
 Explore graduate school and computing research career pathways.
 Share your research at a culminating virtual symposium.
-What to Expect from NSF DREU
 What to Expect from NSF DREU
 Research is a process of asking questions, exploring ideas, testing approaches, and learning from results. You don&#8217;t need to arrive knowing all the answers.
 During your 10-week research experience, you&#8217;ll work alongside experienced researchers who will help you develop your skills, navigate challenges, and contribute to a research project.
@@ -136,10 +132,9 @@ Discovering opportunities to contribute to cutting-edge computing research.
 Learning to Think Like a Researcher: Steven Sanchez’s DREU Experience
 Developing the skills and mindset of a computing researcher.
 Program History and Support
-Program History and Support
 Established in 1994, the program has connected undergraduate students with computing research mentors for more than three decades.
 Since its inception, the program has supported 1,190 undergraduate students from more than 350 institutions and engaged 437 research mentors.
-The 2027 NSF DREU program is being developed through a partnership between Trivium Consulting and the Computing Research Association&#8217;s Committee on Widening Participation (CRA-WP), with anticipated funding from the U.S. National Science Foundation.
+The 2027 NSF DREU program is a partnership between the Computing Research Association&#8217;s Committee on Widening Participation (CRA-WP) and Trivium Consulting, supported by funding from the U.S. National Science Foundation.
 Learn More
 Learn More
 Interested in participating as a student?
@@ -149,8 +144,6 @@ Interested in becoming a research mentor?
 Learn about mentor eligibility, participation expectations, and how to apply.
 Learn More for Mentors
 For questions, contact dreu@cra.org.
-NSF Funding Status
-Summer 2027 research placements and associated student financial support are contingent upon anticipated funding from the U.S. National Science Foundation.
 Past Participants
 2026
 DREU-AI
@@ -2540,6 +2533,9 @@ Beth Tsai (Swarthmore College)
 Jennifer Welch; Nancy Amato (Texas A&#038;M University)
 Claurissa Tuttle (University of Utah)
 Elaine Cohen (University of Utah)
+Funding and Acknowledgment
+This material is based upon work supported by the U.S. National Science Foundation under Award No. 2706279 .
+Any opinions, findings and conclusions or recommendations expressed in this material are those of the author(s) and do not necessarily reflect the views of the U.S. National Science Foundation.
 Program Chairs
 Ming Lin
 Univ. of Maryland at College Park
@@ -2556,7 +2552,7 @@ Univ. of Michigan
 Bio | Website
 Partners &#038; Sponsors
 &nbsp;
-This material is based upon work supported by the U.S. National Science Foundation under Grants No. 2417847, 2620474, and 2620473.
+This material is based upon work supported by the U.S. National Science Foundation under Award Nos. 2417847, 2620474, 2620473, and 2706279.
 Any opinions, findings, conclusions, or recommendations expressed are those of the authors and do not necessarily reflect the views of the NSF.
 CRA Home | Contact Us | Unsubscribe/Removal of Information | Terms of Use &nbsp; &nbsp; &nbsp; &nbsp; &copy; Copyright 2025 - CRA
 Scroll to top
