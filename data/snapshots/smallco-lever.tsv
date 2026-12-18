@@ -13,6 +13,7 @@ ekimetrics
 hermeus
 hightechhigh
 ifm-us
+immuta
 kitware
 layup
 masterborn-2
@@ -53,7 +54,6 @@ acronaviation	Sustaining Engineer Intern - Grand Rapids Site @ Grand Rapids, MI	
 acronaviation	Systems Engineer Intern - St. Pete Site @ St Petersburg, FL	URL=https://jobs.lever.co/acronaviation/eaebe6c7-a38f-404f-ba93-210861faf184
 advancedagrilytics	Illinois Field Specialist Intern - (Summer 2027) @ Illinois	Type=Intern; URL=https://jobs.lever.co/advancedagrilytics/de6bf9d4-8eaa-4347-b0dc-5578a8e6c19a
 advancedagrilytics	Indiana Field Specialist Intern - (Summer 2027) @ Indiana	Type=Intern; URL=https://jobs.lever.co/advancedagrilytics/11fa3d9c-0194-440a-9f49-019e3a83c220
-advancedagrilytics	Research Field Specialist Intern - Ames (Summer 2027) @ Ames, IA	Type=Intern; URL=https://jobs.lever.co/advancedagrilytics/c827fdd0-350c-466d-af54-4aca5212aa2b
 ae-2	Automation engineer - Interne IT @ Heverlee - tot 60% telewerk	Type=full-time; URL=https://jobs.lever.co/ae-2/4905f507-113b-4012-ba9e-b12978b304dc
 ae-2	Junior Data & AI Consultant - sept 2027 @ Heverlee - Berchem - Gent - Hasselt - Groot-Bijgaarden - klantencontext	Type=full-time; URL=https://jobs.lever.co/ae-2/c1fe49b1-56a1-454a-b97e-3c4ee62230c1
 ae-2	Junior Functional/Business Analyst- Start September 2027 @ Heverlee - Berchem - Gent - Hasselt - Groot-Bijgaarden - klantencontext	Type=full-time; URL=https://jobs.lever.co/ae-2/606fd99e-425c-4a0e-8cfc-ea4f86dd6b6e
@@ -105,6 +105,7 @@ hightechhigh	Education Specialist, Grades 6-8  Moderate/Severe (2026 -2027 Schoo
 hightechhigh	School-based Mental Health Intern @ All Schools, California	Type=Hourly Classified (Non-Contract); URL=https://jobs.lever.co/hightechhigh/05652bf2-def3-4bd7-8e57-0b19c9af8538
 ifm-us	AI Research Internship - LLM @ Sunnyvale, CA	Type=Intern | Summer; URL=https://jobs.lever.co/ifm-us/5342e333-61b9-406d-bfea-61a687a94d1f
 ifm-us	AI Research Internship - WM @ Sunnyvale, CA	Type=Intern | Summer; URL=https://jobs.lever.co/ifm-us/3eec355c-6dde-4a3e-8cdf-b2a8930d5678
+immuta	Platform & Site Reliability Engineering Internship - Summer 2027 @ Columbus, OH	Type=Intern; URL=https://jobs.lever.co/immuta/3c4cb235-6138-4a50-add2-666a5216427e
 kitware	AI Research Internship @ Clifton Park, New York	Type=Intern; URL=https://jobs.lever.co/kitware/ff25a349-a362-45d2-b1e4-2487c1df4f75
 kitware	Physics-Based Modeling Research Internship @ Carrboro, North Carolina	Type=Intern; URL=https://jobs.lever.co/kitware/db050983-7500-4b6d-96f5-19b75d5d7515
 layup	Composites Technician @ Huntington Beach, CA	Type=Intern; URL=https://jobs.lever.co/layup/d7014326-cb56-4566-847d-808bbca0fe0e
@@ -132,7 +133,6 @@ palantir	Forward Deployed Software Engineer, New Grad - US Government @ Washingt
 palantir	Forward Deployed Software Engineer, New Grad - Warp Speed @ New York, NY	Type=Full-time; URL=https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7
 palantir	Information Security Engineer, Internship @ New York, NY	Type=Internship; URL=https://jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb
 palantir	Meritocracy Fellowship @ New York, NY	Type=Internship; URL=https://jobs.lever.co/palantir/7fa0ceca-c30e-48de-9b27-f98469c374f3
-palantir	Privacy & Civil Liberties Engineer - New Grad @ New York, NY	Type=Full-time; URL=https://jobs.lever.co/palantir/95e0d2b0-437a-4096-a5c6-0f247f426c90
 palantir	Privacy and Civil Liberties Software Engineer, Internship @ New York, NY	Type=Internship; URL=https://jobs.lever.co/palantir/09846827-b931-4a9f-bd64-c3bb8860187b
 palantir	Product Designer, Internship - US Government @ New York, NY	Type=Internship; URL=https://jobs.lever.co/palantir/8f7bbffa-92aa-4d25-9586-943b3322a27d
 palantir	Product Designer, Internship - US Government @ Palo Alto, CA	Type=Internship; URL=https://jobs.lever.co/palantir/9db71277-3a9a-481b-a2a3-25c3125b0e8a
@@ -164,6 +164,7 @@ palantir	Software Engineer, New Grad - Defense @ Palo Alto, CA	Type=Full-time; U
 palantir	Software Engineer, New Grad - Defense @ Washington, D.C.	Type=Full-time; URL=https://jobs.lever.co/palantir/18d901fc-93bb-4d18-9f04-c72031e20d79
 palantir	Software Engineer, New Grad - Infrastructure @ New York, NY	Type=Full-time; URL=https://jobs.lever.co/palantir/4abf26b4-795c-420a-bf22-1ab98db268b4
 palantir	Software Engineer, New Grad - Infrastructure @ Palo Alto, CA	Type=Full-time; URL=https://jobs.lever.co/palantir/7d75bed5-45d8-4876-840a-2d92ea79c98d
+palantir	Software Engineer, New Grad - Privacy & Civil Liberties Engineering @ New York, NY	Type=Full-time; URL=https://jobs.lever.co/palantir/95e0d2b0-437a-4096-a5c6-0f247f426c90
 palantir	Software Engineer, New Grad - Production Infrastructure @ New York, NY	Type=Full-time; URL=https://jobs.lever.co/palantir/e1a6c138-98bf-45e2-97f7-2c70371cc38a
 palantir	Software Engineer, New Grad - Production Infrastructure @ Seattle, WA	Type=Full-time; URL=https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af
 palantir	Software Engineer, New Grad - Production Infrastructure @ Washington, D.C.	Type=Full-time; URL=https://jobs.lever.co/palantir/15844944-fb69-4b57-9531-e988650b20c6

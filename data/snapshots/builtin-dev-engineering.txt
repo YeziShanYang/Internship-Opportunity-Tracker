@@ -31,6 +31,17 @@ Save Job Alert
 Save Alert
 Maximum of 25 job preferences reached.
 Top Internship Software Engineer Jobs
+Realtor.com
+Summer 2027 Internship - Software Engineering Tracks
+<age> Saved
+Hybrid
+Austin, TX, USA
+Internship
+Internship
+Big Data &#x2022; Real Estate &#x2022; Software
+Summer 2027 software engineering internship involving real-world technical projects, scalable systems, full-stack applications, and collaboration with engineering, data science, product, and UX teams. Interns participate in technical workshops, mentorship, networking, and community activities. Candidates should be pursuing a relevant bachelor's degree, graduating between December 2027 and June 2028, and available for 11 consecutive weeks. Strong foundations in AI, programming, algorithms, and system design are required.
+Top Skills:
+AI Machine Learning
 Air Space Intelligence
 Software Engineer Intern (Summer &#x27;27)
 <age> Saved
@@ -42,30 +53,6 @@ Aerospace &#x2022; Artificial Intelligence &#x2022; Logistics &#x2022; Machine L
 Software Engineering Intern contributing to mission-critical software for aerospace, energy, logistics, and defense operations. Responsibilities include optimizing routes, detecting anomalies, improving operational efficiency, and collaborating with experienced engineers. Interns will gain hands-on experience with Python, Rust, React, Kubernetes, cloud infrastructure, and data platforms while working onsite in Boston during a 12-week summer engagement.
 Top Skills:
 AWS BigQuery Dataflow Google Cloud Platform Helm Kubernetes Python React Rust Terraform
-Light &amp; Wonder
-Intern Software Engineering
-<age> Saved
-In-Office
-Las Vegas, NV, USA
-Internship
-Internship
-Gaming
-Supports a global engineering team by maintaining and improving build, packaging, deployment, testing, and software supply-chain automation. Completes development and scripting tasks, troubleshoots internal tools, supports technical operations, researches technologies, collaborates with engineers, and documents work. The role offers hands-on exposure to DevOps tools, version control, databases, virtual environments, and software development while working five days per week in the office.
-Top Skills:
-Asp.Net Awk Bash C# C&#x2B;&#x2B; Chocolatey Docker Git HTML JavaScript Jenkins Lua Ms Sql Server Packer Perforce Perl Powershell Python Vbscript Virtual Environments
-T-Mobile
-Summer 2027 Software Engineering Internship
-<age> Saved
-In-Office
-Overland Park, KS, USA
-27-50 Hourly
-Internship
-27-50 Hourly
-Internship
-Other &#x2022; Utilities
-This 11-week internship provides hands-on software engineering experience building APIs, microservices, cloud-native applications, and enterprise platforms. Interns may develop AI-enabled automation, improve platform reliability, research emerging technologies, build prototypes, and collaborate with engineers, architects, product owners, and cross-functional teams. Projects may involve REST APIs, databases, cloud technologies, DevOps, CI/CD, containers, Kubernetes, and observability tools.
-Top Skills:
-Ai Agents AWS Azure Ci/Cd Containers Databases DevOps GCP Generative Ai Git Java JavaScript Kubernetes Llms Microservices Monitoring And Observability Tools Python Rest Apis
 Genius Sports
 Summer Engineering Internship 2027
 <age> Saved
@@ -92,10 +79,6 @@ Artificial Intelligence &#x2022; Hardware &#x2022; Information Technology &#x202
 Develop and maintain software that automates semiconductor fabrication equipment and integrates with internal systems. Responsibilities include coding, testing, debugging, implementing enhancements, troubleshooting issues, documenting specifications, researching technologies, and participating in code reviews. The intern will collaborate with software engineers and other team members while gaining experience with scripting, Unix systems, APIs, version control, testing, DevOps, and monitoring tools.
 Top Skills:
 APIs Azure Devops Git Itil Perl Python Splunk Unix
-New
-Track Smarter, Apply Better.
-Ditch the spreadsheets. Organize your job search with our free Application Tracker.
-Use For Free
 Whatnot
 Software Engineer Intern (Summer 2027)
 <age> Saved
@@ -107,6 +90,10 @@ Consumer Web &#x2022; eCommerce &#x2022; Mobile &#x2022; Retail &#x2022; Social 
 Software Engineering Interns will join cross-functional teams for a 12–16 week hybrid internship, contributing code and ideas to live-streaming features, buyer and seller growth flows, and scalable systems supporting a trusted marketplace. Interns will collaborate on project ideation, management, and delivery while building products used by more than 1 million users. Candidates should be pursuing a related degree, have industry software engineering experience, and be able to learn new technologies quickly.
 Top Skills:
 Live-Streaming Platforms Marketplace Systems Software Engineering
+New
+Cut your apply time in half.
+Use our AI Assistant to automatically fill your job applications.
+Use For Free
 Coinbase
 Forward Deployed Engineer Intern (HR Technology)
 <age> Saved
@@ -161,6 +148,19 @@ Artificial Intelligence &#x2022; Machine Learning
 Ten-week Forward Deployed Engineer internship combining software engineering, applied AI development, solution design, and customer-facing collaboration. Interns will write code, build AI systems, support high-stakes customer environments, and gain experience with the Domino platform across regulated industries. Responsibilities involve applying technologies such as RAG pipelines, agentic workflows, model evaluation, containers, and cloud platforms while working closely with customers and internal teams.
 Top Skills:
 Agentic Workflows AWS Azure C C&#x2B;&#x2B; Docker GCP Java Kubernetes Large Language Models Python R Retrieval-Augmented Generation (Rag)
+BAE Systems, Inc.
+Software Developer Intern III, Summer 2027
+<age> Saved
+Hybrid
+Durham, NC, USA
+48K-65K Annually
+Internship
+48K-65K Annually
+Internship
+Aerospace &#x2022; Hardware &#x2022; Information Technology &#x2022; Security &#x2022; Software &#x2022; Cybersecurity &#x2022; Defense
+Software Developer Interns will build and enhance web, cloud, server, desktop, and embedded software for processing and visualizing imagery, video, and sensor data. Responsibilities may include feature development, technology integration, software design, profiling, optimization, testing, and problem resolution. Interns will work with Python, C++, Java, or JavaScript while learning development practices through mentorship and participating in the LEAP program.
+Top Skills:
+C&#x2B;&#x2B; Cloud Computing Cmake Computer Vision Git Image Processing Java JavaScript Lens Machine Learning Maven Netbeans Python Restful Web Services Visual Studio
 1
 2
 3

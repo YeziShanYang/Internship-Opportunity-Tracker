@@ -28,11 +28,11 @@ Clear filters
 #LI-DNI Handshake Software Engineer Intern
 Always confirm salary details from the job posting.
 Salary USD 49 / hour
-San Francisco, California, United States Posted less than 1 day ago
+San Francisco, California, United States Posted <age>
 Careers Engineering
 HR and Recruiting, Workforce and Employment
 Growth, 1–10 employees
-Artificial Intelligence React.js JavaScript TypeScript Ruby on Rails Python Full Stack Development
+JavaScript React.js TypeScript Python Full Stack Development Artificial Intelligence Ruby on Rails
 Apply
 Back to top
 Share these results
