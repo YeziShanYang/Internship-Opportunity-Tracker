@@ -39,6 +39,8 @@ Baruch College (CUNY), Mathematics
 [ HIGHSCHOOL ] Polymath Jr - High schooler &nbsp; Apply
 [ POLYMATHU ] Polymath Jr - Undergraduate Participant &nbsp; Apply
 [ REU ] NYC Discrete Math REU 2027 &nbsp; Apply
+Boston University, PROMYS
+[ CA27 ] PROMYS Counselors 2027 &nbsp; Apply
 Carnegie Mellon University, Mathematical Sciences
 [ ANTIRAMSEY ] Workshop on Anti-Ramsey Problems &nbsp; (deadline 2026/12/15 11:59PM) &nbsp; Apply
 DePaul University, Mathematical Sciences
@@ -81,7 +83,5 @@ University of Michigan, Mathematics
 [ UMREU ] 2027 Mathematics REU Program - University of Michigan &nbsp; ez Apply
 University of Southern California, Mathematics
 [ MSRP ] USC RTG Mathematics Summer Research Program &nbsp; Apply
-Williams College, Mathematics and Statistics
-[ BREAKDIVISORS ] Williams College SMALL REU 2027: Generalized Break Divisors and Triangulations &nbsp; Apply
 next... all...
 &copy; 2026 MathPrograms.Org, American Mathematical Society. All Rights Reserved.

@@ -31,6 +31,28 @@ Save Job Alert
 Save Alert
 Maximum of 25 job preferences reached.
 Top Internship Finance Jobs
+Liberty Mutual Insurance
+Underwriting Internship Program - Commercial Lines - Summer 2027
+<age> Saved
+Hybrid
+5 Locations
+25K-27K Hourly
+Internship
+25K-27K Hourly
+Internship
+Artificial Intelligence &#x2022; Fintech &#x2022; Insurance &#x2022; Marketing Tech &#x2022; Software &#x2022; Analytics
+Participate in an 11-week commercial lines underwriting internship, learning to evaluate business operations, assess risk, develop insurance solutions, and support underwriting decisions. Interns gain exposure to commercial insurance products, relationship management, analytical projects, and professional development while working with experienced underwriters. The role requires full-time availability, strong analytical and interpersonal skills, continued insurance education, and at least one semester remaining in a relevant bachelor's degree program.
+Rocket
+Securitization Intern - Summer 2027
+<age> Saved
+In-Office
+Detroit, MI, USA
+Internship
+Internship
+Fintech &#x2022; Real Estate &#x2022; Sales &#x2022; Financial Services
+Supports live securitization transactions from diligence and loan-tape checks through pricing and closing. Responsibilities include tracking fixed-income markets, analyzing issuance and investor activity, building Excel pricing models, monitoring deal performance, preparing investor communications, and coordinating transaction workstreams. The intern will use approved AI tools and automated checks while validating outputs against source documents and following sensitive-data handling procedures.
+Top Skills:
+Ai Tools Bloomberg Claude Data Visualization Tools Excel Python SQL
 TransUnion
 Financial Planning &amp; Analysis Internship - Summer 2027
 <age> Saved
@@ -42,17 +64,6 @@ Big Data &#x2022; Fintech &#x2022; Information Technology &#x2022; Business Inte
 Supports Global Solutions Finance through contribution margin analysis, monthly close activities, budgeting and forecasting, financial reporting, product factsheets, and Power BI dashboard validation. The intern reviews expense data, investigates margin drivers, validates reports against source data, and handles ad hoc finance projects. This is a paid 12-week hybrid internship requiring at least two days per week in an assigned office.
 Top Skills:
 Excel Microsoft Powerpoint Onestream Peoplesoft Power BI
-TransUnion
-Global Audit and Advisory (GAA) Internship - Summer 2027
-<age> Saved
-Hybrid
-Chicago, IL, USA
-Internship
-Internship
-Big Data &#x2022; Fintech &#x2022; Information Technology &#x2022; Business Intelligence &#x2022; Financial Services &#x2022; Cybersecurity &#x2022; Big Data Analytics
-Support internal audit and advisory work through risk assessment, process walkthroughs, audit testing, documentation, issue identification, reporting, and process improvement. Prepare process narratives, flows, workpapers, and reports while collaborating with stakeholders and supporting special projects in a hybrid environment.
-Top Skills:
-MS Office
 EchoStar
 Finance &amp; Accounting Intern
 <age> Saved
@@ -77,6 +88,10 @@ Insurance &#x2022; Financial Services
 Supports the Internal Audit team with audit program preparation, client and auditor interviews, control testing, workpapers, Sarbanes-Oxley compliance, audit findings, recommendations, and SQL-based data analysis. This on-site internship runs for 10 weeks in McKinney, Texas, and requires full-time availability during Summer 2027.
 Top Skills:
 Excel Microsoft Office Suite Microsoft Word SQL
+New
+Cut your apply time in half.
+Use our AI Assistant to automatically fill your job applications.
+Use For Free
 JPMorganChase
 2027 Corporate Tax Internship - Emerging Talent Program
 <age> Saved
@@ -88,21 +103,6 @@ Financial Services
 Supports Corporate Tax professionals with financial analysis, tax return preparation, state apportionment, controlled foreign corporation earnings analysis, and tax reporting. The intern will organize financial data, use Alteryx and Tableau for automation and visualization, collaborate across teams, and assist with special projects. This fixed-term program runs for up to one year, part time during classes and full time during breaks, with an office assignment in Jersey City, Columbus, or Chicago.
 Top Skills:
 Alteryx Excel Microsoft Powerpoint Microsoft Word Tableau
-New
-Track Smarter, Apply Better.
-Ditch the spreadsheets. Organize your job search with our free Application Tracker.
-Use For Free
-Liberty Mutual Insurance
-Surety Underwriting Internship - Summer 2027
-<age> Saved
-Hybrid
-5 Locations
-27K-29K Hourly
-Internship
-27K-29K Hourly
-Internship
-Artificial Intelligence &#x2022; Fintech &#x2022; Insurance &#x2022; Marketing Tech &#x2022; Software &#x2022; Analytics
-Participate in an 11-week surety underwriting internship focused on financial analysis, risk assessment, relationship management, and business decision-making. Work alongside experienced underwriters, evaluate financial strength and business risk, support bonding decisions, and develop knowledge of surety underwriting through training, mentorship, job shadowing, and the AFSB curriculum.
 Baird
 Internship - Investment Banking Analyst, Debt Advisory, New York and Chicago (Summer 2028)
 <age> Saved
@@ -151,21 +151,6 @@ Artificial Intelligence &#x2022; Cloud &#x2022; HR Tech &#x2022; Information Tec
 Finance Interns will support financial decision-making through data analysis, financial modeling, budgeting, forecasting, reporting, variance analysis, and month-end and quarter-close processes. Interns will partner cross-functionally, explore AI applications in finance, and participate in professional development and networking activities during a 12-week summer internship.
 Top Skills:
 Ai Tools Automated Workflows Excel Microsoft Office Suite Microsoft Outlook Microsoft Powerpoint Microsoft Word
-MongoDB
-2027 - Tax Intern, New York City
-<age> Saved
-Easy Apply
-Hybrid
-New York City, NY, USA
-Easy Apply
-45K-91K Annually
-Internship
-45K-91K Annually
-Internship
-Big Data &#x2022; Cloud &#x2022; Software &#x2022; Database
-Supports MongoDB’s worldwide tax department through US tax return schedules, international tax forms, audit preparation, accounting data collection, agreement updates, and journal entry booking. Collaborates with payroll, accounting, stock administration, and global tax teams while developing foundational corporate tax knowledge. The internship is full-time for 12 weeks and follows a hybrid schedule requiring office attendance three to five days per week.
-Top Skills:
-Excel Microsoft Powerpoint Microsoft Word Slack
 1
 2
 3

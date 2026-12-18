@@ -89,26 +89,26 @@ Who we&rsquo;re looking for : First-year students or sophomores pursuing a quant
 For more info:&nbsp; Analyst Early Experiences - AnalystEE@capitalone.com &nbsp;
 Check out the Students &amp; Grads event page to find info sessions on the programs and connect with the recruiting teams.
 ALL JOBS
-R1007827
-Full Stack Engineer 4
-R1007623
-Full Stack Engineer 4 (Java, AWS)
-R1005970
-Senior Manager, Product Management &#x2013; Platform &amp; Core Personalization
-R1005167
-Area Sales Manager - Jackson, Mississippi
-R248663
-Administrative Assistant III- Network Strategy &amp; Policy, Chief of Staff
-R1007799
-Mobile Engineer 4
-R1007768
-Senior Recruiting Manager- Capital One Technology
-R1007866
-Manager Recruiting Pod Lead - Professional TA
-R1007865
-Director, Chief of Staff
-R1007654
-Principal Associate - Marketing &amp; Brand Strategy
+R999019
+Sr. Business Analyst, Incentive Compensation Risk Management
+R249523
+Director, Agency Closing Officer (Remote-Eligible)
+R238000
+Principal Associate, Data Scientist - Cash Flow Underwriting
+R243593
+Manager, Data Scientist, Travel Intelligence, Hotels
+R232575
+Product Design Manager
+R1007869
+Risk Manager, Card Credit Policy Controls
+R1007244
+Principal Risk Specialist
+R1006666
+Director, Enterprise SaaS Sales - Capital One Software (Remote)
+R1007353
+Director, Technical Program Management
+R1007760
+Senior Manager, Strategy &amp; Operations
 View all of our available opportunities
 Related Content
 Find your match with our development programs

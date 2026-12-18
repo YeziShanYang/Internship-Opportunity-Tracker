@@ -192,6 +192,7 @@ ASD-VVT/ASD V&amp;V Testing
 ASM Projects &amp; Initiatives (ASM-PI)
 Associate Laboratory Director for Facilities and Operations (ALDFO)
 Associate Laboratory Directorate for Environment, Safety, Health and Quality (ALDESHQ)
+Associate Laboratory Directorate for Facilities and Operations/ALDFO
 Automation, Robotics &amp; Controls
 B-DO / Bioscience
 B-DO Bioscience
@@ -328,10 +329,12 @@ Foreign Immigration, Visits &amp; Analysis (OCI-FVA)
 GS-IET/Intelligence &amp; Emerging Threats Program Office
 Health Physics Measurements
 HPC-DES/ HPC Design
+HPC-DES/HPC Design
 HPC-DO/ High Performance Computing
 HPC-DO/ High Performance Computing Division
 HPC-DO/High Performance Computing
 HPC-ENV/ High Performance Computer Systems
+HPC-ENV/High Performance Computer Systems
 HPC-ENV/High Performance Computing Environments Group
 HPC-ENV/HPC Environments
 HPC-ENV/HPC Environments Group
@@ -544,6 +547,7 @@ PCR-CE/PCR - Cost Estimating
 P-DO/Physics
 PF-AM/Prototype Fabrication - Applied Metrology
 PF-AM/Prototype Fabrication-Applied Metrology
+PFD-DD/Desigers and Drafters
 PF-DO/Prototype Fabrication
 PFE-AUX
 PFE-AUX/AUXILIARY SYSTEMS
@@ -637,6 +641,7 @@ Q-18 / Advanced Systems Development
 Q-18/Advanced Systems Development
 Q-20/W93 Systems Development and Realization
 Q-20-PO/Program Office
+Q-20-PO/W93 Program Office
 Q-20-QTE/W93 Qualification, Test, and Evaluation
 Q-20-QTE/W93 Systems Development and Realization Group
 Q-20-SE/W93 Systems Engineering
@@ -680,6 +685,7 @@ SIGMA-1/Fabrication Manufacturing Science
 SIGMA-1/Fabrication Manufacturing Science Group
 Sigma-1/Fabrication Manufacturing Sciences
 SIGMA-1/Fabrication Manufacturing Sciences Group
+Sigma-2
 SIGMA-2 / Finishing Manufacturing Science
 SIGMA-2/ Finishing Manufacturing Science
 SIGMA-2/Finishing Manufacturing Science
@@ -693,6 +699,7 @@ SIGMA-DO/SIGMA-DIvision Office
 SIGMA-OPS/SIGMA Operations
 SIGMA-OPS/Sigma Operations Group
 SIGMA-PO/ SIGMA Program Office
+SIGMA-PO/SIGMA Program Office
 SO-PS/Personal Security
 SO-PS/Personnel Security Group
 SO-SS/Security Systems
@@ -774,6 +781,7 @@ W-8/Production Liaison
 W-8/Production Liaison Engineering
 W-8/Production Liaison Group
 W-9/Weapon Systems Surveillance
+W-9/Weapons Surveillance Oversight
 W-9/Weapons Systems Surveillance
 Waste Management-Nuclear Waste Operations (WM-NWO)
 Waste Management-Waste Generator Services (WM-WGS)
@@ -900,6 +908,7 @@ ASD-VVT/ASD V&amp;V Testing
 ASM Projects &amp; Initiatives (ASM-PI)
 Associate Laboratory Director for Facilities and Operations (ALDFO)
 Associate Laboratory Directorate for Environment, Safety, Health and Quality (ALDESHQ)
+Associate Laboratory Directorate for Facilities and Operations/ALDFO
 Automation, Robotics &amp; Controls
 B-DO / Bioscience
 B-DO Bioscience
@@ -1036,10 +1045,12 @@ Foreign Immigration, Visits &amp; Analysis (OCI-FVA)
 GS-IET/Intelligence &amp; Emerging Threats Program Office
 Health Physics Measurements
 HPC-DES/ HPC Design
+HPC-DES/HPC Design
 HPC-DO/ High Performance Computing
 HPC-DO/ High Performance Computing Division
 HPC-DO/High Performance Computing
 HPC-ENV/ High Performance Computer Systems
+HPC-ENV/High Performance Computer Systems
 HPC-ENV/High Performance Computing Environments Group
 HPC-ENV/HPC Environments
 HPC-ENV/HPC Environments Group
@@ -1252,6 +1263,7 @@ PCR-CE/PCR - Cost Estimating
 P-DO/Physics
 PF-AM/Prototype Fabrication - Applied Metrology
 PF-AM/Prototype Fabrication-Applied Metrology
+PFD-DD/Desigers and Drafters
 PF-DO/Prototype Fabrication
 PFE-AUX
 PFE-AUX/AUXILIARY SYSTEMS
@@ -1345,6 +1357,7 @@ Q-18 / Advanced Systems Development
 Q-18/Advanced Systems Development
 Q-20/W93 Systems Development and Realization
 Q-20-PO/Program Office
+Q-20-PO/W93 Program Office
 Q-20-QTE/W93 Qualification, Test, and Evaluation
 Q-20-QTE/W93 Systems Development and Realization Group
 Q-20-SE/W93 Systems Engineering
@@ -1388,6 +1401,7 @@ SIGMA-1/Fabrication Manufacturing Science
 SIGMA-1/Fabrication Manufacturing Science Group
 Sigma-1/Fabrication Manufacturing Sciences
 SIGMA-1/Fabrication Manufacturing Sciences Group
+Sigma-2
 SIGMA-2 / Finishing Manufacturing Science
 SIGMA-2/ Finishing Manufacturing Science
 SIGMA-2/Finishing Manufacturing Science
@@ -1401,6 +1415,7 @@ SIGMA-DO/SIGMA-DIvision Office
 SIGMA-OPS/SIGMA Operations
 SIGMA-OPS/Sigma Operations Group
 SIGMA-PO/ SIGMA Program Office
+SIGMA-PO/SIGMA Program Office
 SO-PS/Personal Security
 SO-PS/Personnel Security Group
 SO-SS/Security Systems
@@ -1482,6 +1497,7 @@ W-8/Production Liaison
 W-8/Production Liaison Engineering
 W-8/Production Liaison Group
 W-9/Weapon Systems Surveillance
+W-9/Weapons Surveillance Oversight
 W-9/Weapons Systems Surveillance
 Waste Management-Nuclear Waste Operations (WM-NWO)
 Waste Management-Waste Generator Services (WM-WGS)
@@ -1564,7 +1580,7 @@ Filter Jobs
 Join Our Talent Network
 Talent Network
 ×
-Showing 12 out of 30
+Showing 12 out of 28
 Job Title
 Job Number
 Organization
@@ -1577,12 +1593,12 @@ Student Design and Drafting Assistant IRC147225 ES-UI / Facility System Engineer
 Undergraduate Student Internship IRC147160 MST-8 / Structure/Property Relations Los Alamos, NM
 RFID Undergraduate Student [Hardware Engineer, Software Engineer, Systems Analyst, Business Liaison] IRC147169 NEN-1 / Safeguards Science and Techno Los Alamos, NM
 PSS-4 Undergraduate Student-Computer Science IRC147090 PSS-4 / Factory Operations &amp; Industrial Engineering Los Alamos, NM
-PSS-4 Data, Insight, and Visualization Undergraduate Student IRC147075 PSS-4 / Factory Operations &amp; Industrial Engineering Los Alamos, NM
-ESH&amp;Q Undergraduate Student IRC147045 ALDESHQ / Associate Laboratory Directorate Environment, Safety, Health, and Quality Los Alamos, NM
 A-4 Undergraduate Student IRC147019 A-4 / Advanced Research in Cyber Systems Los Alamos, NM
 Plasma Physics Undergraduate Students IRC146637 T-5/ Applied Mathematics And Plasma Physics Los Alamos, NM
+Applied Mathematics Undergraduate Students IRC146635 T-5/ Applied Mathematics And Plasma Physics Los Alamos, NM
+RFID Software Developer - Undergraduate Student IRC146481 NEN-1 / Safeguards Science and Techno Los Alamos, NM
 Load more jobs Load more jobs
-Showing 12 out of 30
+Showing 12 out of 28
 Los Alamos National Laboratory
 P.O. Box 1663
 Los Alamos, NM 87545
