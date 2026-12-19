@@ -6,7 +6,7 @@ a16z
 Software Is Eating the World
 X LinkedIn Substack
 © 2026 Andreessen Horowitz . All Portfolio Jobs Companies Disclosures
-718 companies. 18,345 jobs. It’s time to build.
+719 companies. 18,286 jobs. It’s time to build.
 All Portfolio Jobs Jobs by Company a16z Jobs
 Filter jobs by role and more
 Roles
@@ -21,7 +21,12 @@ Internships only Remote options All jobs
 Salary Any
 Posted <age>
 Country:us Seed Venture Clear filters
-39 jobs
+37 jobs
+Exowatt
+Physical Systems &amp; AI Spring Intern (Austin)
+Austin, TX, Miami, FL · Posted <age>
+American Dynamism · Series A · 51–200 employees
+Apply Interested
 Cowboy Space Corporation
 Intern, Launch &amp; Satellite 2027
 Kent, Washington, United States · Posted <age>
@@ -51,11 +56,6 @@ Neighbor
 Local Growth Intern – Marketing Operations (Part-Time, Full-Time in Summer)
 Lehi, UT · Posted <age>
 Consumer · Series B · 51–200 employees
-Apply Interested
-Senra Systems
-Emerging Talent - Supply Chain Operations Intern 2027
-USD 30 (Pay range) · Cypress, California, United States · Posted <age>
-American Dynamism · Series B · 51–200 employees
 Apply Interested
 Heron Power
 Intern, Supply Chain Management (Co-op)
@@ -132,19 +132,19 @@ Intern, Power Electronics Controls Engineer (Spring /Summer 2027)
 Scotts Valley, California, United States · Posted <age>
 American Dynamism · Series B · 51–200 employees
 Apply Interested
-Heron Power
-Intern, Graphic Design
-Scotts Valley, California, United States · Posted <age>
-American Dynamism · Series B · 51–200 employees
-Apply Interested
 Pangram
 AI Research Intern
 $8K – $11K per month · Brooklyn, New York City, New York, United States · Posted <age>
 Consumer · Series A · 11–50 employees
 Apply Interested
-Heron Power
-Intern, Medium Voltage Test Engineering
-Scotts Valley, California, United States · Posted <age>
-American Dynamism · Series B · 51–200 employees
+Pure
+Product Engineering Intern
+$6K - $10K / monthly · Los Angeles, CA, US, Remote (US) · Posted <age>
+Consumer · Series A · 2–10 employees
+Apply Interested
+Ventrilo
+Software Engineer Intern
+Salary range USD 30 - 40 / hour · Palo Alto, CA · Posted <age>
+Enterprise, Infra · Seed · 2–10 employees
 Apply Interested
 Show more jobs

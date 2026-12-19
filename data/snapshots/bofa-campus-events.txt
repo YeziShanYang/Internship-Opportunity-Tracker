@@ -2,6 +2,20 @@ https://bankcampuscareers.tal.net/vx/mobile-0/candidate/jobboard/vacancy/2/feed
 Campus Events
 Bank of America
 <timestamp>
+https://bankcampuscareers.tal.net/vx/mobile-0/brand-4/candidate/so/pm/1/pl/2/opp/15386-Canada-Global-Corporate-Investment-Banking-Summer-2028-Virtual-Information-Session/en-GB
+Canada | Global Corporate &amp; Investment Banking | Summer 2028 Virtual Information Session
+<timestamp>
+<timestamp>
+~~DATADICT_OPTGROUP_POSTING_LIST_OPP_ID~~:15386
+Title:Canada | Global Corporate &amp; Investment Banking | Summer 2028 Virtual Information Session
+Event Date:12 Jan 2027 05:00 PM EST
+Region:U.S. and Canada
+Country:Canada
+Line of Business:GLOBAL CORPORATE &amp; INVESTMENT BANKING
+Program (Event):Global Corporate Banking Program,Global Investment Banking Program
+Event description:At Bank of America, you have the power to make a difference and shape the future that we live in. We are looking for Summer Analysts who can demonstrate energy, a drive to succeed and a strong desire to make a difference — is that you? We’re pleased to in
+Event address / venue details:This event will be virtual; Additional details &amp; event link to be sent to those eligible to attend 1 day prior to the event.
+Event Timezone:America/Toronto
 https://bankcampuscareers.tal.net/vx/mobile-0/brand-4/candidate/so/pm/1/pl/2/opp/15379-APAC-Singapore-Global-Banking-and-Global-Markets-Insights-Day/en-GB
 APAC | Singapore | Global Banking and Global Markets Insights Day
 <timestamp>

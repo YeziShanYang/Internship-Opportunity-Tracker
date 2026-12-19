@@ -17,15 +17,49 @@ Plan, code, and compete throughout the month of January for a chance at more tha
 Learn more about Battlecode →
 Schedule &amp; FAQ
 Schedule
-DECEMBER 1
-Registration opens
-Sign up to participate in Battlecode 2027!
 JANUARY 4
 Competition begins
-The competition officially kicks off. Start building and competing!
+The first day of IAP kicks off Battlecode 2027 with the first lecture!
+JANUARY 5 – 8
+Week 1 of Lectures
+Lectures and office hours to help teams get started.
+Food and live streaming will be available!
+JANUARY 11
+Sprint 1
+Live stream of Sprint 1.
+Submission deadline: January 10 at midnight.
+JANUARY 12 – 15
+Week 2 of Lectures
+More lectures and office hours to prepare for the next sprint.
+Food and live streaming will be available!
+JANUARY 18
+Sprint 2
+Live stream of Sprint 2.
+Submission deadline: January 17 at midnight.
+JANUARY 23
+International Qualifiers
+International teams compete for a spot in the final tournament!
+JANUARY 25
+US Qualifier
+US teams compete for a spot in the final tournament!
+JANUARY 26
+Novice and High School Qualifier
+Novice and high school teams compete for a spot in the final tournament!
+JANUARY 29
+Finalist Dinner
+A dinner celebrating the teams advancing to the final tournament!
+JANUARY 30
+Platinum Talk 1: Amplitude
+Hear from our returning Platinum sponsor, Amplitude!
+JANUARY 30
+Platinum Talk 2: Jump
+Hear from our Platinum sponsor, Jump!
 JANUARY 31
-Final tournament
-The top teams compete in the final tournament, culminating in the championship finals on January 31.
+Career Fair
+Meet recruiters and representatives from our sponsors!
+JANUARY 31
+Final Tournament
+The top teams face off in the final tournament to determine the Battlecode 2027 champion!
 FAQ
 Select a question to learn more.
 01
@@ -56,10 +90,15 @@ Platinum Sponsor
 Silver Sponsor
 Gold Sponsor
 Silver Sponsor
+Silver Sponsor
 Platinum Sponsor
+Bronze Sponsor
 Silver Sponsor
 Silver Sponsor
 Spotter AI
+Wilkens Family
+&times;
+Visit website &rarr;
 MIT's premier programming competition. Write a bot, command a robot army, and compete every January.
 Explore
 About
