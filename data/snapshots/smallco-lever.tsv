@@ -17,7 +17,6 @@ immuta
 kitware
 layup
 masterborn-2
-musixmatch
 neighbor
 oneimpression
 palantir
@@ -29,13 +28,8 @@ veeva
 whiterabbit
 xcimer
 # rows
-CesiumAstro	Summer 2027 - Electrical Engineering Internship, FPGA @ Melbourne, FL	Type=Internship/Co-op; URL=https://jobs.lever.co/CesiumAstro/fc86b32c-9320-4da0-80ae-18f02bc37316
-CesiumAstro	Summer 2027 - Electrical Engineering Internship, Hardware @ Melbourne, FL	Type=Internship/Co-op; URL=https://jobs.lever.co/CesiumAstro/8f54cb68-5803-4fbe-93a9-da5873a67435
 CesiumAstro	Summer 2027 - Electrical Engineering Internship, Hardware @ Westminster, CO	Type=Internship/Co-op; URL=https://jobs.lever.co/CesiumAstro/ccb0f99f-0cc7-4517-8d1c-faeca53b5e5c
 CesiumAstro	Summer 2027 - Electrical Engineering Internship, RF @ Westminster, CO	Type=Internship/Co-op; URL=https://jobs.lever.co/CesiumAstro/8eb71502-4374-45aa-82fa-2b62a42cd8e9
-CesiumAstro	Summer 2027 - Embedded Software Engineering Internship @ Melbourne, FL	Type=Internship/Co-op; URL=https://jobs.lever.co/CesiumAstro/e3abc815-107d-4206-8a83-dd02932e2361
-CesiumAstro	Summer 2027 - Flight Dynamics Internship @ Huntsville, AL	Type=Internship/Co-op; URL=https://jobs.lever.co/CesiumAstro/385a6217-7931-4bb4-861a-1e5651e3a998
-CesiumAstro	Summer 2027 - GNC Internship @ Huntsville, AL	Type=Internship/Co-op; URL=https://jobs.lever.co/CesiumAstro/cc0469fd-0e86-4d39-88ce-2dfc4ede1cc8
 CesiumAstro	Summer 2027 - Manufacturing Internship @ Austin, TX	Type=Internship/Co-op; URL=https://jobs.lever.co/CesiumAstro/79d56d02-19bb-42fa-a7c6-ae19659120d6
 CesiumAstro	Summer 2027 - Mechanical Engineering Internship @ Austin, TX	Type=Internship/Co-op; URL=https://jobs.lever.co/CesiumAstro/042f3a1d-5fc1-44ef-8f12-57044eaa4db2
 CesiumAstro	Summer 2027 - Mechanical Engineering Internship @ El Segundo, CA	Type=Internship/Co-op; URL=https://jobs.lever.co/CesiumAstro/6bbaaee4-2d16-4fcf-89ba-f6791960a099
@@ -111,7 +105,6 @@ kitware	Physics-Based Modeling Research Internship @ Carrboro, North Carolina	Ty
 layup	Composites Technician @ Huntington Beach, CA	Type=Intern; URL=https://jobs.lever.co/layup/d7014326-cb56-4566-847d-808bbca0fe0e
 layup	Manufacturing Engineer Intern @ Huntington Beach, CA	Type=Intern; URL=https://jobs.lever.co/layup/4522257e-bac4-4937-b0b0-88d7ebbb6583
 masterborn-2	Intern Product Owner - Join our Product Squad! @ Remote	Type=Part-Time; URL=https://jobs.lever.co/masterborn-2/7ed42d18-dc36-410b-911f-b175a6f88fb9
-musixmatch	Frontend Intern @ Bologna	Type=Intern; URL=https://jobs.lever.co/musixmatch/0f23c905-8595-4a2e-b33a-d79723b4b753
 neighbor	FP&A Intern (Summer 2027) @ Lehi, UT	Type=Intern; URL=https://jobs.lever.co/neighbor/7ed377a8-69c3-4882-8b91-10ff6c891c50
 neighbor	Local Growth Intern – Marketing Operations (Part-Time, Full-Time in Summer) @ Lehi, UT	Type=Intern; URL=https://jobs.lever.co/neighbor/9921fdd1-c773-430f-a8fc-4b2b1b409032
 oneimpression	AI Generalist Intern @ Remote	Type=Intern; URL=https://jobs.lever.co/oneimpression/738a8d2e-a51c-4f04-99ac-a91710060a23
@@ -133,7 +126,6 @@ palantir	Forward Deployed Software Engineer, New Grad - US Government @ Washingt
 palantir	Forward Deployed Software Engineer, New Grad - Warp Speed @ New York, NY	Type=Full-time; URL=https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7
 palantir	Information Security Engineer, Internship @ New York, NY	Type=Internship; URL=https://jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb
 palantir	Meritocracy Fellowship @ New York, NY	Type=Internship; URL=https://jobs.lever.co/palantir/7fa0ceca-c30e-48de-9b27-f98469c374f3
-palantir	Privacy and Civil Liberties Software Engineer, Internship @ New York, NY	Type=Internship; URL=https://jobs.lever.co/palantir/09846827-b931-4a9f-bd64-c3bb8860187b
 palantir	Product Designer, Internship - US Government @ New York, NY	Type=Internship; URL=https://jobs.lever.co/palantir/8f7bbffa-92aa-4d25-9586-943b3322a27d
 palantir	Product Designer, Internship - US Government @ Palo Alto, CA	Type=Internship; URL=https://jobs.lever.co/palantir/9db71277-3a9a-481b-a2a3-25c3125b0e8a
 palantir	Product Designer, Internship - US Government @ Washington, D.C.	Type=Internship; URL=https://jobs.lever.co/palantir/fa060d94-f85d-4d02-be58-b81787fe57e5
@@ -150,6 +142,7 @@ palantir	Software Engineer, Internship - Defense Tech @ Palo Alto, CA	Type=Inter
 palantir	Software Engineer, Internship - Defense Tech @ Washington, D.C.	Type=Internship; URL=https://jobs.lever.co/palantir/f17e98d0-046a-4e6e-9d65-ed0b12dd0ff7
 palantir	Software Engineer, Internship - Infrastructure @ New York, NY	Type=Internship; URL=https://jobs.lever.co/palantir/b229baac-494b-4a0d-9a13-2e38806e06f3
 palantir	Software Engineer, Internship - Infrastructure @ Palo Alto, CA	Type=Internship; URL=https://jobs.lever.co/palantir/f221738b-e97c-4ce3-a12a-17ada2b855e4
+palantir	Software Engineer, Internship - Privacy & Civil Liberties Engineering @ New York, NY	Type=Internship; URL=https://jobs.lever.co/palantir/09846827-b931-4a9f-bd64-c3bb8860187b
 palantir	Software Engineer, Internship - Production Infrastructure @ New York, NY	Type=Internship; URL=https://jobs.lever.co/palantir/37964982-9b4c-471e-a1d8-fb8f45d7f116
 palantir	Software Engineer, Internship - Production Infrastructure @ Seattle, WA	Type=Internship; URL=https://jobs.lever.co/palantir/373367a9-3160-49d8-b7af-2efec062fad1
 palantir	Software Engineer, Internship - Production Infrastructure @ Washington, D.C.	Type=Internship; URL=https://jobs.lever.co/palantir/3ab9e715-1ea9-4c6c-ad50-7340eac14e86

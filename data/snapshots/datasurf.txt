@@ -86,12 +86,12 @@ Prepare a poster and lightning talk, and present at a final poster session durin
 Stipend
 Students will receive a stipend of $9,000, with a needs-based supplement of up to $1,500 for eligible students. (Updated for Summer 2027.)
 How to Apply
-2027 application coming soon!
+Apply now for Summer 2027!
 Students must be logged in through their Stanford account to access the application.
 Applications for DataSURF 2027 are due by February 7, 2027 at 11:59pm (PST).
 Questions about DataSURF may be directed to datasciencemajor-inquiries [at] lists.stanford.edu ( datasciencemajor-inquiries[at]lists[dot]stanford[dot]edu ) .
 What are students saying about DataSURF?
-We surveyed participants from the summer 2023, 2024, and 2025 cohorts -- when the program was still known as SURP-Stats. Each year,&nbsp; all &nbsp;respondents reported that their research experience was intellectually interesting, meaningful, and beneficial, and they&nbsp; all&nbsp; said they would recommend SURP-Stats to a friend.
+We surveyed participants from the summer 2023, 2024, 2025 (SURP-Stats) and 2026 (DataSURF) cohorts. Each year,&nbsp; all &nbsp;respondents reported that their research experience was intellectually interesting, meaningful, and beneficial, and they&nbsp; all&nbsp; said they would recommend the program to a friend.
 SURP-Stats is a great way for people who have experience in data science in the classroom to get exposed to research. You end up learning a lot about what research is and how to go about it.
 -- 2025 Participant&nbsp;
 “[SURP-Stats] is a program to allow students to apply many of the statistical concepts they may have learned about (and some they haven't) to completely new situations that require more problem solving and understanding. I would recommend it to anyone who has an interest in any field that data science could be applied in, and it allows for people to gain real experience from a data-based side of whatever field they're working in.”&nbsp;
