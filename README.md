@@ -1,11 +1,10 @@
 # Internship Opportunity Tracker
 
 Daily GitHub Actions job that watches ~300 sources (about 600 job boards, program
-pages and internship lists in all) for new internship postings. Each morning it reads
-what changed overnight, drops postings the user can't apply to, ranks the rest, and
-sends one table as a GitHub Issue and an HTML email through
-[Resend](https://resend.com). Running daily since 2026-09-06. Model calls cost a median
-$0.19 a day.
+pages and internship lists in all) for new internship postings. Each morning it finds
+the postings that changed overnight and sends the ones the user can apply to, ranked,
+as a GitHub Issue and an HTML email through [Resend](https://resend.com). Running daily
+since 2026-09-06. Model calls cost a median $0.19 a day.
 
 ```
 Opportunity digest — 2026-11-18
@@ -47,21 +46,18 @@ Real postings from 2026-11-18 and 11-19, in the current tier format.
 - [Overview](#overview)
 - [How It Works](#how-it-works)
 - [Results](#results)
-- [Reflection](#reflection)
+- [Design decisions](#design-decisions)
 - [Resources](#resources)
 - [Appendix](#appendix)
 - [Running locally](#running-locally)
 
 ## Overview
 
-First-year opportunities are easy to miss until they've closed. Most are a named
-underclassman program (Jane Street FTTP, IMC Launchpad, Akuna Academy) or a Summer 2027
-posting on some firm's job board, and neither is announced. Programs open on no fixed
-schedule, quant firms fill before their stated deadlines, and the aggregator repos most
-students use are wide but late. Checking 150 pages by hand every morning doesn't scale.
-
-The core is a snapshot of every source, diffed against yesterday's. Most later work
-fixed the ways that diff went wrong ([Reflection](#reflection)).
+Most internships open to first-years are named programs (Jane Street FTTP, IMC
+Launchpad, Akuna Academy) or Summer 2027 postings on a firm's own job board. Programs
+open on their own schedules, and quant firms often fill roles before the posted
+deadline. Aggregator repos pick these up later and with less detail. The tracker
+instead snapshots every source each morning and diffs it against the day before.
 
 What the project involved:
 
@@ -71,7 +67,7 @@ What the project involved:
 3. HTTP against real job sites: `httpx`, circuit breakers, `robots.txt`, User-Agent
    policy, a Cloudflare check, six ATS vendor APIs.
 4. Messy input: markdown tables, HTML boards and JSON feeds, with emoji, relative dates
-   and headings that change for no reason.
+   and headings that change from one day to the next.
 5. An LLM as one part of a program: a deterministic screen first, a JSON schema on the
    output, and without an API key everything still reaches the digest unclassified.
 6. Git as a database, with byte-identical CSV writes so `git log` stays readable.
@@ -85,11 +81,11 @@ Files worth reading, roughly in order:
    gets debugged.
 2. [`jobs/daily.py`](jobs/daily.py): the stages composed into the morning digest, on one
    screen.
-3. [`process/parse_readme.py`](process/parse_readme.py): the noise problem. Almost every
-   rule traces back to one bad morning.
+3. [`process/parse_readme.py`](process/parse_readme.py): parsing the aggregator repos,
+   and the rules that keep their formatting changes out of the diff.
 4. [`classify.py`](classify.py): the model call and the nine rules its prompt enforces.
-5. [`deliver/urgency.py`](deliver/urgency.py): what goes at the top. It has been wrong in
-   both directions.
+5. [`deliver/urgency.py`](deliver/urgency.py): ranking, and what goes at the top of the
+   digest.
 6. [`data/`](data/): the database. 369 programs, 279 sources, the board lists behind the
    three bulk sources, and a snapshot per source, committed every run.
 7. [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md): the long version, with every failure
@@ -98,9 +94,9 @@ Files worth reading, roughly in order:
 ### Sources
 
 - Aggregators (12): someone else's curated list, like the SimplifyJobs internship repo.
-  Wide, late and thin on detail, but they catch firms nobody would think to look up. 16
-  VC portfolio boards do the same for startups, and a company is on Sequoia's or
-  Khosla's board only because the firm invested in it.
+  They list postings later than employers' own boards, but they cover firms the
+  watchlist doesn't name. 16 VC portfolio boards do the same for startups, and a company
+  is on Sequoia's or Khosla's board only because the firm invested in it.
 - A named employer's whole board, filtered here. 99 through an ATS API (Greenhouse,
   Workday, Ashby, Lever, Phenom, Eightfold), 356 small employers' boards in bulk, and
   firms on no public ATS (Hudson River Trading, Headlands, Renaissance) as page text.
@@ -116,7 +112,7 @@ and second-year discovery programs.
 
 ## How It Works
 
-Eight stages in a fixed order. Each writes a file the next one reads, so any stage can
+Eight stages in a fixed order. Each writes a file the next one reads, and any stage can
 re-run on its own.
 
 ```
@@ -150,12 +146,24 @@ Most of what is read gets thrown away, in this order:
 |:---|:---|:---|
 | Student and US screens | deterministic | Drop non-student and non-US postings: about 30,000 and 600 rows on a typical day |
 | `screen/rules.py` | deterministic | Rule a posting out on a phrase it can quote ("rising junior", "PhD candidates"). Never rules one in. Removed 36% of model calls with no wrong rule-outs |
-| `classify.py` | model | Judge what the screen had no opinion on. JSON out: eligibility, class year, location, deadline, and labels for firm field, firm size and role field. A fixed table turns the labels into a tier or a rule-out |
+| `classify.py` | model | Judge what the screen had no opinion on. JSON out: eligibility, class year, location, deadline, and labels for firm field, firm size and role field |
 
 Text that couldn't be fetched is never grounds for a rule-out. Every filter's count is in
 HEALTH, and every classifier rule-out is listed with a short reason in a collapsed RULED
-OUT section. A filter that removes things silently is how a source goes blind unnoticed,
-which has happened twice here.
+OUT section, because silent filters have twice hidden a broken source here.
+
+The model's labels become a tier through a fixed table in
+[`process/tiers.py`](process/tiers.py):
+
+| Firm | Quant or ML/AI role | SWE, data science or cybersecurity role | Other role |
+|:---|:---|:---|:---|
+| Quant or ML/AI firm | SS if small, S if large | S | QA or ops counts as in-field, otherwise ruled out |
+| Big tech or AI-heavy (near-target) | S | S | ruled out |
+| Other tech or finance | A if small, B if large | A if small, B if large | ruled out |
+| Non-tech | B (ML/AI or data roles only) | ruled out | ruled out |
+
+Startups, growth-stage companies and firms the model doesn't recognize count as small.
+Postings built for first- and second-years go in their own block above the table.
 
 ### Tunable constants
 
@@ -172,7 +180,7 @@ which has happened twice here.
 | `MAX_ISSUE_BODY_CHARS` | 65,536 | GitHub's limit. Over it, the API returns 422 and opens nothing, so the issue drops its least urgent rows. A row is ~577 bytes, so about 126 changes fit |
 | `MAX_EMAIL_CHARS` | 250,000 | HTML and text parts together. A 342,689-character email was quarantined by the receiving mail filter on 2026-12-03, and a 204,741 one arrived the day before. Over the ceiling, the email drops rule-outs first, then its least urgent rows |
 | `MAX_CLASSIFICATIONS_PER_RUN` | 250 | Spend ceiling, counted after the screen. Hit on 17 of 35 days from 2026-10-10 to 11-13, with rows past it printed unjudged. Since judgments are reused per posting, runs from 2026-11-15 have used 86 to 146 calls |
-| `CLASSIFY_REASONING_EFFORT` | `low` | Was `minimal`. See [classifier reasoning effort](#classifier-reasoning-effort) |
+| `CLASSIFY_REASONING_EFFORT` | `low` | Was `minimal` (see [design decisions](#design-decisions)) |
 | `REQUEST_DELAY_SECONDS` | 1.0 | One request at a time, under an honest User-Agent |
 
 ## Results
@@ -185,6 +193,7 @@ which has happened twice here.
 | Programs in the database | 369 |
 | Digests delivered | Every day from 2026-09-06 to 2026-11-18, 74 days |
 | Cost | Median $0.19 a day over 64 digests (2026-09-16 to 11-18), range $0.007 to $0.30, $11.18 in total |
+| Classifier labels | 23 of 27 held-out postings with all three labels right, 25 of 27 in the expected tier ([`tests/eval/`](tests/eval/), 109 hand-labeled postings in all) |
 | Tests | 470, of which 6 skip without an API key |
 | Code | About 13,000 lines across 56 modules, plus 7,500 lines of tests |
 | Runtime | Median 21 minutes on the Actions runner (13 to 31 over the last 30 runs), almost all of it `gather` |
@@ -245,154 +254,38 @@ has been recorded in `data/sources.csv` since 2026-11-20.
 
 Median hours from an employer publishing a Greenhouse posting to it being listed,
 measured 2026-10-01: Simplify 4.1, tracker 17.1. The digest is read once a day, so
-faster polling wouldn't change what reaches the user. The advantage is coverage.
+faster polling wouldn't change what the user sees.
 
 Other measurements:
 
 - About 1,300 of 7,059 posting links appear on more than one source (2026-11-13). The
   overlap is deliberate, so one new role at a well-covered firm can arrive as three or
-  four changes ([deduplication](#deduplication)).
+  four changes, which are merged on the posting link.
 - Of the 1,181 rows read from the biggest aggregator, none mention a class year, so
   urgency has to read the posting itself.
 
-## Reflection
+## Design decisions
 
-Most of the better design decisions exist because something broke first.
-
-### The 2026-09-14 outage
-
-The job reported 469 changes across about 480 rows whose text hadn't changed. The digest
-passed GitHub's 65,536-character limit, the issue API returned 422, and since the crash
-came before the state commit there was no snapshot either. The day lost its digest and
-its record.
-
-The cause was one aggregator's section headings, which carry a count:
-
-```markdown
-## Summer 2027 (300 employer-stated)
-```
-
-Row identities include the section heading on purpose, because two repos list the same
-company under more than one heading. So the count was part of every key beneath it. One
-new posting changed the count, and all ~300 rows reported as removed and added at once.
-
-Three fixes:
-
-1. `stable_heading` strips a trailing parenthetical that starts with a digit, so
-   `Quantitative Finance (Advanced)` is kept.
-2. The digest trims to fit instead of failing to send. The table is built in priority
-   order, so dropping rows from the end removes the least urgent, and the digest says how
-   many it dropped.
-3. A repo that changes too much of itself at once collapses into one line. The ATS
-   parsers had this guard from the start and the README parsers didn't.
-
-The third matters most because it covers sources not added yet. Before it, each repo's
-decorations (emoji, relative-age columns, "recently posted" flames) were listed by hand,
-and one repo with three markers configured still churned 39 postings on a fourth. The
-collapse guard doesn't need to know what changed.
-
-### Urgency ranking
-
-The top tier is only useful if it's short. It took five versions:
-
-1. Every relevant, confidently classified row: 22 generic rows, and an empty tier below.
-2. Two regexes on the row text. On 2026-09-13 the block held 27 rows, 18 of them real,
-   none of the 18 urgent. Both versions read only the snapshot row (title, location,
-   links), while the deadline sat in the posting body.
-3. Rolling review, or a close date within 21 days. By 2026-10-08 "rolling" had put 10 of
-   the 18 High rows there, because most postings say it.
-4. No deadlines. Applications go out the morning a posting appears, so a close date
-   doesn't change the order of work, and 80 to 90% of rows had read "Medium · no deadline
-   stated". High became a discovery program, a posting naming first-years, or a small
-   firm. The deadline is still printed in Notes.
-5. No value judgment from the model (2026-11-20). Asked whether an employer was worth a
-   first-year's time, it had ruled out D. E. Shaw as a "large finance employer" and kept
-   Little Caesars. Now it only labels firm field, role field and firm size, and a fixed
-   table in [`process/tiers.py`](process/tiers.py) assigns the tier:
-
-| Firm | Quant or ML/AI role | SWE, data science or cybersecurity role | Other role |
-|:---|:---|:---|:---|
-| Quant or ML/AI firm | SS if small, S if large | S | QA or ops counts as in-field, otherwise ruled out |
-| Big tech or AI-heavy (near-target) | S | S | ruled out |
-| Other tech or finance | A if small, B if large | A if small, B if large | ruled out |
-| Non-tech | B (ML/AI or data roles only) | ruled out | ruled out |
-
-Startups, growth-stage companies and firms the model doesn't recognize count as small.
-Postings built for first- and second-years are SS, in their own block above the table,
-once they pass the field check. A firm's first labels are stored in `data/employers.csv`
-and reused, so one employer's postings can't land in different tiers, and two columns
-there override the model by hand. Changed program pages are listed under the table.
-Cybersecurity sits with software engineering until the rules are rewritten for a
-second-year applicant (`profile.RULES_CYCLE`).
-
-### Deduplication
-
-Posting text can't be trusted to match across sources. One PIMCO role read "Software
-Engineering Intern - Technology Analyst" on one aggregator and "2027 Summer Intern -
-Technology Analyst, Software Engineering" on another, and "Aquatic / QR" and
-"Quantitative Researcher, Intern (Summer 2027)" were the same job with no words in
-common.
-
-Identity comes from the link instead: a Greenhouse job number, a Workday requisition, a
-Lever or Ashby UUID. Only a posting link counts, never the company page next to it,
-which would have merged every PIMCO row into one. A row with no posting link is never
-merged.
-
-### Classifier reasoning effort
-
-At `effort=minimal`, on the first morning of a rule filtering generic software
-internships at large non-tech firms, the classifier ruled out Figma twice, Robinhood
-three times and Datadog once, each time answering "is this firm quant?" instead of the
-question asked. Raising effort to `low` and naming real companies in the prompt fixed it.
-
-Since 2026-11-20 the model only labels, and the tier table does the ruling out. A
-ruled-out row is still printed with its reason in RULED OUT. Every eligibility question
-leans toward keeping, because a false negative costs a real opportunity and a false
-positive costs a glance.
-
-The labels are checked against 109 hand-labeled real postings in
-[`tests/eval/`](tests/eval/), with posting text frozen. On a set the prompt was never
-tuned on, 23 of 27 got all three labels right and 25 of 27 landed in the expected tier.
-Nearly every miss was the field of a company the model didn't know. The script makes live
-model calls, so it's run by hand before a prompt change.
-
-Judgments are stored per posting (employer plus title) and reused under the same prompt
-version, and a non-tech employer's verdict is reused for its generic titles. Replayed
-over 30 days, that avoided 36% of model calls.
-
-### Limitations
-
-1. Citadel returns 403 to the tracker's User-Agent and 200 to a browser's. Spoofing would
-   take one line, and the tracker doesn't lie about its client. Sources like this are
-   `manual` and show up as monthly calendar reminders. Citadel's internships arrive
-   through the speedyapply Quant lists, but Discover Citadel, a first-year program, is
-   still a blind spot.
-2. Workday's Cloudflare check (from about 2026-11-14) answered `httpx` with a "Security
-   Check" page and `urllib` and `curl` normally, all under the same User-Agent. From the
-   Actions runner, `httpx` got through on 8 of 27 boards and `urllib` on 27 of 27, so
-   Workday requests now use `urllib`. If that's refused too, those boards go to `manual`.
-3. Pages that render entirely in JavaScript. Workday postings are read through the JSON
-   endpoint behind the page, and other pages through headless Chromium under the same
-   User-Agent. About one changed posting in ten still can't be read, mostly Workday
-   employers whose endpoint refuses the tracker. Those are judged on the row alone and
-   never ruled out on class year.
-4. GitHub drops scheduled runs with no log, and starts the rest late (3.5 to 5 hours in
-   September, 7 to 10 in November). The job is scheduled at midnight Pacific as headroom,
-   and the code doesn't assume runs arrive on time or in order.
-5. The user's interests are one paragraph passed to the model on every judgment. If it
-   goes stale nothing fails, and digests are sorted against old interests while still
-   looking fine. A review date puts a reminder in the digest.
-6. It's built for one person. Generalizing the profile, eligibility rules and watchlist
-   would be a rewrite.
-
-### Lessons
-
-The collapse guard should have come before the parsers, not after the incident. Any diff
-over a list someone else controls needs a limit on how much of it can change at once.
-
-Read the error page before naming the cause. When the Workday boards started failing
-with 429, a retry-after-a-pause was built for rate limiting. The response body said
-"Security Check" the whole time, and the retry was refused on every board.
+- On 2026-09-14 one aggregator's section heading carried a row count ("Summer 2027 (300
+  employer-stated)"). A new posting changed the count, which changed the key of every
+  row beneath it, and the job reported 469 changes that weren't real. Counts and
+  decorations now come off the keys, and a repo that changes more than 25% of itself at
+  once collapses to one line.
+- Deadlines don't affect the tier. Applications go out the morning a posting appears,
+  so a close date doesn't change the order of work.
+- The model labels each posting, and the tier table under [Filters](#filters) assigns
+  the tier. When the model judged employers itself, it ruled out D. E. Shaw as a "large finance employer" and
+  kept Little Caesars.
+- Duplicates merge on the posting link (a Greenhouse job number, a Workday requisition,
+  a Lever or Ashby UUID). Titles don't work for this. "Aquatic / QR" and "Quantitative
+  Researcher, Intern (Summer 2027)" were the same job.
+- Classifier effort is `low`. At `minimal` it ruled out Figma, Robinhood and Datadog by
+  answering "is this firm quant?" instead of the question asked.
+- Requests always use the tracker's own User-Agent. Citadel refuses it and is checked
+  by hand. Workday's Cloudflare check blocks `httpx` but lets `urllib` through under the
+  same User-Agent, and Workday requests now go through `urllib`.
+- The job is scheduled at midnight Pacific because GitHub starts scheduled runs hours
+  late (7 to 10 hours in November).
 
 ## Resources
 
@@ -422,7 +315,7 @@ with 429, a retry-after-a-pause was built for rate limiting. The response body s
 
 ### Git as the database
 
-State lives in the repo as CSVs, committed back every run, so `git log` shows which page
+State lives in the repo as CSVs committed back every run, and `git log` shows which page
 changed on which morning. Two commit messages tell the cases apart:
 
 ```
@@ -441,30 +334,29 @@ save.
 
 ### Failure reporting
 
-A failure must never look like a quiet day. "The fetch failed" and "the fetch worked and
-nothing changed" are different results, reported differently. Zero rows parsed is an
-alert, and an HTTP 200 with the wrong shape (`{"error": "rate limited", "jobs": []}`) is
-a failure, not an empty board.
+Failed fetches and quiet days are reported differently. Every source check returns a
+result object, and zero rows parsed is an alert. An HTTP 200 with the wrong shape
+(`{"error": "rate limited", "jobs": []}`) counts as a failure, not an empty board.
 
 A digest goes out every day, and a quiet day is just the title plus the calendar and
-health blocks. Mailing only on changes made a missing email ambiguous. Now it always
+health blocks. When the job mailed only on changes, a missing email was ambiguous. Now it
 means the job is broken.
 
 The circuit breaker stops fetching a source that keeps failing, but HEALTH still lists it
-as SOURCE BLIND. A source the job stopped checking is the one a user is least likely to
-notice.
+as SOURCE BLIND.
 
 ### Applicant tracking systems
 
 An applicant tracking system (Greenhouse, Workday, Ashby, Lever and others) is the
-software behind a company's careers page, usually a thin layer over a JSON feed that is
-reachable, often documented, and more stable than the HTML. That's why 99 sources are
-ATS rows, giving structured titles, locations, requisition IDs and often full
-descriptions instead of prose to diff.
+software behind a company's careers page. The page is usually a thin layer over a JSON
+feed, which is often documented and changes less than the HTML. That's why 99 sources are
+ATS rows. They give structured titles, locations, requisition IDs and often full
+descriptions.
 
-A JavaScript shell doesn't mean a site can't be read. Susquehanna was on the manual list
-(221 characters of text from 402KB of HTML) until `careers.sig.com/api/jobs` turned up,
-answering the tracker's ordinary User-Agent with 263 postings, descriptions included.
+Some JavaScript-only careers pages have an API behind them. Susquehanna was on the
+manual list (221 characters of text from 402KB of HTML) until `careers.sig.com/api/jobs`
+turned up, answering the tracker's ordinary User-Agent with 263 postings, descriptions
+included.
 
 A weekly pass checks every watched page for known ATS vendor domains and proposes what it
 finds. A keyword version produced ten false positives out of twenty-four hits, nine on
@@ -472,20 +364,17 @@ the word "leverage".
 
 ### Source discovery
 
-A weekly job proposes sources not yet watched, into a CSV and the digest. It never edits
-the live watchlist. Each candidate gets one model call for high or low priority with a
-one-sentence reason, and only an explicit "low" is discarded.
-
-Discarded candidates are still written down, marked as the model's call rather than the
-user's, and the discard count goes in the digest. No API key, a failed call, or any
-answer other than exactly `low` keeps the candidate. A wrong discard is effectively
-permanent, and a wrong keep costs one line.
+A weekly job writes proposed new sources to a CSV and the digest, and never edits the
+live watchlist. Each candidate gets one model call for high or low
+priority with a one-sentence reason, and only an explicit "low" is discarded. A missing
+API key, a failed call or any other answer keeps the candidate. Discarded candidates are
+still recorded, and their count goes in the digest.
 
 The strongest test is whether a board was found inside an aggregator already watched,
 since its postings arrive anyway. That rule cut a re-judged batch from 18 proposals to 5.
-Quantitative finance is the exception, where the tracker reads every posting a firm has.
-Without it, Chicago Trading Company's Summer 2027 quant internships would have been
-discarded.
+Quantitative finance is the exception, because the tracker reads every posting a quant
+firm has. Without it, Chicago Trading Company's Summer 2027 quant internships would have
+been discarded.
 
 ### Layering
 
