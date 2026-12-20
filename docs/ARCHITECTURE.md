@@ -23,7 +23,7 @@ surface as calendar reminders instead.
 
 Sources divide by *intake path*, not by tier: aggregator lists that someone else
 curates, and named employers. For a named employer the watcher points either at the
-whole jobs board or at a specific programme's own page — never at an individual
+whole jobs board or at a specific program's own page — never at an individual
 posting, since those URLs expire inside the year.
 
 ---
@@ -235,7 +235,7 @@ rows on a busy morning — simplify-2027 moved 38 of 625 on the morning zshah-20
 diffs against today rather than replaying the storm.
 
 `tests/test_acceptance.py::NoiseRegressionTests` and `RepoCollapseTests` lock all of
-these behaviours down.
+these behaviors down.
 
 ### Reading the git log
 
