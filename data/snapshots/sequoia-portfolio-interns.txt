@@ -26,15 +26,15 @@ Series A 10–100 employees Renewables &amp; Environment Los Angeles, California
 Reflect Orbital is developing technology to sell sunlight to those who need it. We imagine a future where sunlight continues powering solar farms and providing lighting after the sun sets. We’re a small team of engineers who make progress by building things quickly and iteratively. Time is our greatest constraint. Join us.
 #LI-DNI Embedded Firmware Engineering Intern
 Hawthorne, California, United States Posted 30+ days ago Engineering
-UART Troubleshooting Ethernet SPI Communication Protocols I2C Firmware Device Drivers Power Supplies C
-Apply
-#LI-DNI IT Support Specialist Intern
-Hawthorne, California, United States Posted 30+ days ago Engineering
-VPC Knowledge Management CloudWatch Laptops Networking Technologies Amazon EC2 Computer Repair Identity &amp; Access Management (IAM) Linux Amazon S3
+Communication Protocols Python C/C++ Device Drivers Ethernet Power Supplies Troubleshooting SPI UART I2C
 Apply
 #LI-DNI Ground Software Engineering Intern
 Hawthorne, California, United States Posted 30+ days ago Engineering
-Research Volunteer Management Networking Technologies Python Full Stack Development Aerospace
+Python Full Stack Development Research Aerospace Volunteer Management Networking Technologies
+Apply
+#LI-DNI IT Support Specialist Intern
+Hawthorne, California, United States Posted 30+ days ago Engineering
+Laptops Knowledge Management Amazon EC2 Amazon S3 Computer Repair CloudWatch VPC Identity &amp; Access Management (IAM) Networking Technologies Technical Support
 Apply
 5 matching jobs at Reflect Orbital All jobs at Reflect Orbital
 Share these results

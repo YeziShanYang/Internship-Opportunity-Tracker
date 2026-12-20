@@ -89,26 +89,26 @@ Who we&rsquo;re looking for : First-year students or sophomores pursuing a quant
 For more info:&nbsp; Analyst Early Experiences - AnalystEE@capitalone.com &nbsp;
 Check out the Students &amp; Grads event page to find info sessions on the programs and connect with the recruiting teams.
 ALL JOBS
-R1007986
-Project Manager (HR)
-R1007967
-Senior Data Analyst - Enterprise Services
-R1007982
-Manager, US Talent Acquisition
-R1007639
-Director, Project Management
-R999019
-Sr. Business Analyst, Incentive Compensation Risk Management
-R249523
-Director, Agency Closing Officer (Remote-Eligible)
+R247696
+Compliance Advisor Manager
 R238000
 Principal Associate, Data Scientist - Cash Flow Underwriting
-R243593
-Manager, Data Scientist, Travel Intelligence, Hotels
-R232575
-Product Design Manager
-R1007922
-Senior Principal Relationship Manager (Remote Eligible)
+R1008071
+Senior Manager, Product Manager- Risk Management, Compliance and Ethics
+R1007975
+Manager, Product Management- Card Account Participant Services
+R1007806
+Sr. Manager, Consumer Risk Advisory | Retail Bank
+R1008017
+Business Director, Digital Product Strategy and Analytics (Enterprise Consumer Product)
+R1008042
+Risk Manager - Analytics, Reporting &amp; Strategy
+R1007722
+Senior Manager (IC), Content Designer
+R1008049
+Associate- Students &amp; Grads Analyst Program Operations
+R1008048
+Machine Learning Engineer 5 - Finance Tech
 View all of our available opportunities
 Related Content
 Find your match with our development programs

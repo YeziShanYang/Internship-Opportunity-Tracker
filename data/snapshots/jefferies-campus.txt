@@ -62,12 +62,6 @@ https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl
 <timestamp>
 ID:2060
 Title:2028 Equity Sales &amp; Trading Quantitative Summer Analyst - New York
-https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/2064-Class-of-2029-U-S-Stock-Pitch-Competition-Equity-Research-New-York/en-GB
-Class of 2029: U.S. Stock Pitch Competition, Equity Research - New York
-<timestamp>
-<timestamp>
-ID:2064
-Title:Class of 2029: U.S. Stock Pitch Competition, Equity Research - New York
 https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/1858-2027-Investment-Banking-Analyst-Houston-Energy-Group-February-Start/en-GB
 2027 Investment Banking Analyst - Houston, Energy Group (February Start)
 <timestamp>
@@ -134,12 +128,6 @@ https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl
 <timestamp>
 ID:2013
 Title:2027 Investment Banking Off Cycle Internship Programme - Saudi Arabia, MENA (January - June)
-https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/2002-2027-Fixed-Income-Off-Cycle-Internship-Programme-Dubai-MENA-January-February-2027/en-GB
-2027 Fixed Income Off-Cycle Internship Programme - Dubai, MENA (January/February 2027)
-<timestamp>
-<timestamp>
-ID:2002
-Title:2027 Fixed Income Off-Cycle Internship Programme - Dubai, MENA (January/February 2027)
 https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/2010-2027-Investment-Banking-Off-Cycle-Internship-Milan-Q1-February-Start/en-GB
 2027 Investment Banking Off-Cycle Internship – Milan (Q1) February Start
 <timestamp>

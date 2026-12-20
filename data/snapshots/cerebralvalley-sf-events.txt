@@ -16,44 +16,9 @@ Sign In
 Discover
 Dec 19
 Make-A-Present
-Sat, Dec 19 · 9:00 AM PST
+Sat, Dec 19 · 9:00 AM PST LIVE
 San Francisco, CA
 Participants will use text-to-3D AI to design and refine a personalized Christmas gift, then bring it to life with 3D printers and potentially other machines. Hands-on helpers will support makers of all experience levels, and attendees can bring their own hardware and devices.
-Dec 19
-Bay Area AI War Room - SF Edition - Saturday, 10:00 AM
-Sat, Dec 19 · 10:00 AM PST
-JOE &amp; THE JUICE
-This Berkeley AI War Room–inspired meetup will explore what 2026 may bring across AI models, agents, systems, ethics, law, business, and art. Attendees will share projects and discuss emerging trends, including whether Claude Code will become a tool for everything.
-Dec 19
-Canvassing for AI Safety
-Sat, Dec 19 · 11:00 AM PST
-Mox
-Volunteers will pilot street canvassing as a way to build public support for AI safety, tracking conversations and march sign-ups across four sites to assess whether the approach should scale ahead of a major spring march. No canvassing experience will be needed, just concern about AI risks and a belief in the impact of public advocacy.
-Dec 19
-Weekly New Founders Meetup: Welcome to SF
-Sat, Dec 19 · 11:00 AM PST
-San Francisco, CA
-This weekly Saturday meetup will offer new and soon-to-arrive founders a relaxed space to swap city tips and build connections, without pitches or sales talk. Host Dylan Zhang, Pond AI founder and CEO who raised a $7.5M seed round with more than 30 angel investors, will keep the small, nonprofit gathering welcoming and low-key.
-Dec 19
-Top AI Researchers Roundtable &amp; Rooftop BBQ Party
-Sat, Dec 19 · 3:00 PM PST
-San Francisco, CA
-The seventh closed-door AI Researchers Roundtable will bring together frontier-lab researchers and industry leaders to discuss AI agents’ path to mass adoption, agent architecture, model safety, and security for autonomous systems. Attendees will include experienced researchers from OpenAI, Google DeepMind, Anthropic, xAI, and other leading institutions.
-Dec 19
-chat-snack-demo! Come try our new AI phone!!
-Sat, Dec 19 · 3:00 PM PST
-San Francisco, CA
-Attendees will be able to test an AI phone built by professional engineers, share feedback, and potentially claim one of five remaining alpha-user spots. Homemade baked goods and drinks will round out the casual tech-and-AI hangout.
-Dec 19
-Robotics Workshop: Build Your Own Robot
-Sat, Dec 19 · 3:00 PM PST
-1769 15th St
-A hands-on robotics workshop will guide participants through designing, building, and testing custom robots with modular kits and real prototypes, no prior experience required. Pacifis Robotics co-founders Derek Tao, an Amazon hardware and chip-design engineer, and Linli Wang, an Amazon software engineer specializing in AI, will lead the session with AIC and AI START Academy.
-Dec 19
-AI Pre-Mortem Night: Stress-Test Your Q1 Workflow
-Sat, Dec 19 · 6:00 PM PST
-Humanmade
-A timely session will unpack why AI automation fails and what warning signs to watch for before the next breakdown.
 Dec 20
 Above the Fog Salon No. 03 · AI Builders
 Sun, Dec 20 · 10:30 AM PST
@@ -80,15 +45,20 @@ Mon, Dec 21 · 4:00 PM PST
 San Francisco, CA
 AngelList and Founders Cafe will host a 2.5-hour AI-building challenge where founders, engineers, designers, and first-time builders create and demo a practical startup tool, with $350+ in prizes for the top three. A live demo will help participants of all skill levels get started, and judges will score each project after a 60-second presentation.
 Dec 21
-Degrees of Freedom: Embodied AI Builders Night
-Mon, Dec 21 · 6:00 PM PST
-San Francisco, CA
-Embodied AI builders and robotics developers will spend an evening advancing hands-on projects, from grippers and hardware-tested simulations to learned policies, with peer troubleshooting and progress demos. The three-hour session will pair practical work time with brief show-and-tells.
+ImagineArt | MultiModel Content Christmas Party
+Mon, Dec 21 · 5:00 PM PST
+45 Belden Pl
+ImagineArt will celebrate a year of milestones and its San Francisco expansion with an evening bringing together founders, AI researchers, creators, and innovators to explore creative AI, multimodal tools, and new collaborations. Attendees will exchange ideas across image and video generation, music, voice, and digital storytelling, with $10 in ImagineArt credits available to create with.
 Dec 21
 AI Filmmaking - Level 1: Create Your Own AI Film in a Series of Workshops (for Beginners)
 Mon, Dec 21 · 6:00 PM PST
 SF LGBT Center
 Internationally award-winning filmmaker Yulia Matsiy will lead a workshop on the filmmaking process, followed by a hands-on opportunity to create the opening scene of a future film using AI. Participants will need a laptop.
+Dec 21
+Degrees of Freedom: Embodied AI Builders Night
+Mon, Dec 21 · 6:00 PM PST
+San Francisco, CA
+Embodied AI builders and robotics developers will spend an evening advancing hands-on projects, from grippers and hardware-tested simulations to learned policies, with peer troubleshooting and progress demos. The three-hour session will pair practical work time with brief show-and-tells.
 Dec 21
 Christmas Party Edition Of The Future Of Compilers And Programming Languages (Session 4)
 Mon, Dec 21 · 7:00 PM PST
@@ -99,6 +69,11 @@ AI Workflow Lalbe: Practical Work Design
 Tue, Dec 22 · 1:30 PM PST
 Decentered Arts Studio
 Attendees will explore practical ways to use AI to design smarter, more efficient workflows.
+Dec 22
+ARENA (Technical AI Safety) Study Group
+Tue, Dec 22 · 5:30 PM PST
+Mox
+Participants will work through the ARENA curriculum at their own pace, using laptops and peer accountability to stay focused. The session will be informal and self-directed, with no instructor-led programming.
 Dec 22
 Short Timelines Impact Night: Reach-out-athon to Frontier Lab Friends
 Tue, Dec 22 · 6:30 PM PST
@@ -114,3 +89,28 @@ Milo’s AI Coffee Club
 Wed, Dec 23 · 8:30 AM PST
 The Grove Restaurant &amp; Bar
 Milo’s weekly AI coffee will feature practical tips, questions, tool recommendations, and project demos in a casual peer-to-peer discussion.
+Dec 23
+Personal AI Agents Builders Meetup # 8
+Wed, Dec 23 · 4:00 PM PST
+San Francisco, CA
+A selective meetup for personal AI agent builders will bring together people pushing the field forward to share ideas and learn from one another. Attendees must be 21 or older and bring valid ID.
+Dec 23
+AI &amp; Tech Networking Event by Ascent Valley
+Wed, Dec 23 · 7:00 PM PST
+Toy Soldier
+AI builders, tech founders, and operators will compare product ideas, share practical ways to use AI, and explore potential collaborations.
+Dec 24
+Generative AI Social
+Thu, Dec 24 · 7:00 PM PST
+Mountain View, CA
+A relaxed conversation will explore generative AI applications, with attendees comparing tools and models and sharing what they’re building.
+Dec 26
+Christmas Rooftop party | AI&amp;Robotics Industry Mixer, BBQ,hotpot,board game
+Sat, Dec 26 · 7:00 PM PST
+San Jose, CA
+An invite-only Christmas soirée will bring together AI researchers from Tesla, Meta, Google, and NVIDIA, alongside robotics founders, investors, and public-company executives for rooftop BBQ, hot pot, a gift exchange, and a spirited game of Mafia. The evening will pair lively conversation about AI and robotics with cocktails, games, and a late-night rooftop hangout.
+Dec 27
+Get paired with someone new
+Sun, Dec 27 · 2:00 PM PST
+Salesforce Park
+Attendees will be paired by shared platonic interests through an AI-powered matching service, then meet their match and choose an activity together. The event is powered by meets.chat, with support from Build Club, a collaborative AI community, and Bond AI, an in-person AI events community.
