@@ -7,6 +7,11 @@ Filter events This Month Next Month Diversity Focused Region Sort: Date
 Sponsored
 Upcoming Events
 2027
+Montreal , Quebec
+BrébeufHx 10.0
+JAN 08 - 09
+Montreal, Quebec, CA
+In-Person Beginner
 Toronto , Ontario
 Hack Canada 2027
 JAN 08 - 10
@@ -77,6 +82,11 @@ HackBI X
 JAN 16 - 17
 Alexandria, Virginia, US
 In-Person High School
+Jaipur , Rajasthan
+LNMHacks 9.0
+JAN 22 - 24
+Jaipur, Rajasthan, IN
+In-Person
 Washington , DC
 Hoya Hacks
 JAN 22 - 24
@@ -92,6 +102,11 @@ TechNova
 JAN 22 - 24
 Waterloo, Ontario, CA
 In-Person Hardware Diversity Beginner +1 : AI
+Pune , maharashtra
+Innerve 11.0
+JAN 29 - 30
+Pune, maharashtra, IN
+In-Person Hardware AI Healthcare
 North York , Ontario
 ElleHacks
 JAN 29 - 31
@@ -112,21 +127,6 @@ Makeathon 9.0
 JAN 30 - 31
 Patiala, Punjab, IN
 In-Person Hardware Beginner AI
-Riverside , California
-RoseHack
-JAN 30 - 31
-Riverside, California, US
-In-Person Diversity Beginner
-College Station , TX
-TAMUhack 2027
-JAN 30 - 31
-College Station, TX, US
-In-Person
-Montreal , Quebec
-PolyHacks 2027
-JAN 30 - 31
-Montreal, Quebec, CA
-In-Person Beginner
 24 upcoming and 24 past events shown
 Location data © OpenStreetMap contributors
 Footer

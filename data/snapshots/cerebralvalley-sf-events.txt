@@ -14,21 +14,6 @@ Events
 Submit Event
 Sign In
 Discover
-Dec 19
-Make-A-Present
-Sat, Dec 19 · 9:00 AM PST LIVE
-San Francisco, CA
-Participants will use text-to-3D AI to design and refine a personalized Christmas gift, then bring it to life with 3D printers and potentially other machines. Hands-on helpers will support makers of all experience levels, and attendees can bring their own hardware and devices.
-Dec 20
-Above the Fog Salon No. 03 · AI Builders
-Sun, Dec 20 · 10:30 AM PST
-San Francisco, CA
-A curated 45–60-minute coffee salon will bring together five AI founders, engineers, researchers, GTM leaders, and investors for focused conversation without pitches or stage time. It will be hosted by James Huang, an AI engineer with Seed-to-Series A experience at two AI startups and a FAANG background.
-Dec 20
-Breaking Models AI Security
-Sun, Dec 20 · 2:30 PM PST
-Hacker Dojo
-Breaking Models will unpack real attacks on AI models and agents, with practical defenses and possible live demos or hands-on exercises; the topic will be announced closer to the session. Beginners are welcome, and no machine-learning background is required.
 Dec 21
 What is Artificial Intelligence? (An intro to AI)
 Mon, Dec 21 · 10:00 AM PST
@@ -50,15 +35,20 @@ Mon, Dec 21 · 5:00 PM PST
 45 Belden Pl
 ImagineArt will celebrate a year of milestones and its San Francisco expansion with an evening bringing together founders, AI researchers, creators, and innovators to explore creative AI, multimodal tools, and new collaborations. Attendees will exchange ideas across image and video generation, music, voice, and digital storytelling, with $10 in ImagineArt credits available to create with.
 Dec 21
-AI Filmmaking - Level 1: Create Your Own AI Film in a Series of Workshops (for Beginners)
-Mon, Dec 21 · 6:00 PM PST
-SF LGBT Center
-Internationally award-winning filmmaker Yulia Matsiy will lead a workshop on the filmmaking process, followed by a hands-on opportunity to create the opening scene of a future film using AI. Participants will need a laptop.
+Software Factories: Who Still Writes the Code? (Drinks &amp; Debate #2)
+Mon, Dec 21 · 5:00 PM PST
+San Francisco, CA
+An informal evening will examine whether AI software factories, from autonomous coding agents to self-improving engineering workflows, are delivering in production, how startups are adopting them, and what teams may look like in 2027. Founders, engineers, engineering leaders, researchers, and investors will share practical wins, failures, and lessons from real-world experiments.
 Dec 21
 Degrees of Freedom: Embodied AI Builders Night
 Mon, Dec 21 · 6:00 PM PST
 San Francisco, CA
 Embodied AI builders and robotics developers will spend an evening advancing hands-on projects, from grippers and hardware-tested simulations to learned policies, with peer troubleshooting and progress demos. The three-hour session will pair practical work time with brief show-and-tells.
+Dec 21
+AI Filmmaking - Level 1: Create Your Own AI Film in a Series of Workshops (for Beginners)
+Mon, Dec 21 · 6:00 PM PST
+SF LGBT Center
+Internationally award-winning filmmaker Yulia Matsiy will lead a workshop on the filmmaking process, followed by a hands-on opportunity to create the opening scene of a future film using AI. Participants will need a laptop.
 Dec 21
 Christmas Party Edition Of The Future Of Compilers And Programming Languages (Session 4)
 Mon, Dec 21 · 7:00 PM PST
@@ -74,6 +64,11 @@ ARENA (Technical AI Safety) Study Group
 Tue, Dec 22 · 5:30 PM PST
 Mox
 Participants will work through the ARENA curriculum at their own pace, using laptops and peer accountability to stay focused. The session will be informal and self-directed, with no instructor-led programming.
+Dec 22
+AI Software Projects
+Tue, Dec 22 · 6:30 PM PST
+Hacker Dojo
+The discussion will explore how AI tools and harnesses can support software projects, featuring practical examples with Claude Code, ChatGPT Codex, and more.
 Dec 22
 Short Timelines Impact Night: Reach-out-athon to Frontier Lab Friends
 Tue, Dec 22 · 6:30 PM PST
@@ -94,6 +89,11 @@ Personal AI Agents Builders Meetup # 8
 Wed, Dec 23 · 4:00 PM PST
 San Francisco, CA
 A selective meetup for personal AI agent builders will bring together people pushing the field forward to share ideas and learn from one another. Attendees must be 21 or older and bring valid ID.
+Dec 23
+Connecting with ai founders, VCs and angels
+Wed, Dec 23 · 6:00 PM PST
+San Francisco, CA
+Friendbanq AI founder will share the vision for the emerging AI-native social network, personal assistant, and superapp during a brief, informal meet-and-greet.
 Dec 23
 AI &amp; Tech Networking Event by Ascent Valley
 Wed, Dec 23 · 7:00 PM PST
