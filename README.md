@@ -1,7 +1,7 @@
 # Internship Opportunity Tracker
 
 Daily GitHub Actions job that watches ~300 sources (about 600 job boards, program
-pages and internship lists in all) for new internship postings. Each morning it finds
+pages, and internship lists in all) for new internship postings. Each morning it finds
 the postings that changed overnight and sends the ones the user can apply to, ranked,
 as a GitHub Issue and an HTML email through [Resend](https://resend.com). Running daily
 since 2026-09-06. Model calls cost a median $0.19 a day.
@@ -66,7 +66,7 @@ What the project involved:
 2. Failures that don't crash, like a source quietly returning zero rows for months.
 3. HTTP against real job sites: `httpx`, circuit breakers, `robots.txt`, User-Agent
    policy, a Cloudflare check, six ATS vendor APIs.
-4. Messy input: markdown tables, HTML boards and JSON feeds, with emoji, relative dates
+4. Messy input: markdown tables, HTML boards, and JSON feeds, with emoji, relative dates,
    and headings that change from one day to the next.
 5. An LLM as one part of a program: a deterministic screen first, a JSON schema on the
    output, and without an API key everything still reaches the digest unclassified.
@@ -107,8 +107,8 @@ Adding one makes the tool climb to the employer's board and watch that instead.
 
 The firm list came from published lists of quant firms, not memory. A version built from
 recall missed WH Trading, GTS, Bluefin, Eschaton, Kore, Vector, Freestone Grove, Laurion,
-Rokos, Quantbot, Trexquant, Mako and BlackEdge, and the whole category of named first-
-and second-year discovery programs.
+Rokos, Quantbot, Trexquant, Mako, and BlackEdge. It also missed the whole category of named
+first- and second-year discovery programs.
 
 ## How It Works
 
@@ -146,7 +146,7 @@ Most of what is read gets thrown away, in this order:
 |:---|:---|:---|
 | Student and US screens | deterministic | Drop non-student and non-US postings: about 30,000 and 600 rows on a typical day |
 | `screen/rules.py` | deterministic | Rule a posting out on a phrase it can quote ("rising junior", "PhD candidates"). Never rules one in. Removed 36% of model calls with no wrong rule-outs |
-| `classify.py` | model | Judge what the screen had no opinion on. JSON out: eligibility, class year, location, deadline, and labels for firm field, firm size and role field |
+| `classify.py` | model | Judge what the screen had no opinion on. JSON out: eligibility, class year, location, deadline, and labels for firm field, firm size, and role field |
 
 Text that couldn't be fetched is never grounds for a rule-out. Every filter's count is in
 HEALTH, and every classifier rule-out is listed with a short reason in a collapsed RULED
@@ -155,14 +155,14 @@ OUT section, because silent filters have twice hidden a broken source here.
 The model's labels become a tier through a fixed table in
 [`process/tiers.py`](process/tiers.py):
 
-| Firm | Quant or ML/AI role | SWE, data science or cybersecurity role | Other role |
+| Firm | Quant or ML/AI role | SWE, data science, or cybersecurity role | Other role |
 |:---|:---|:---|:---|
 | Quant or ML/AI firm | SS if small, S if large | S | QA or ops counts as in-field, otherwise ruled out |
 | Big tech or AI-heavy (near-target) | S | S | ruled out |
 | Other tech or finance | A if small, B if large | A if small, B if large | ruled out |
 | Non-tech | B (ML/AI or data roles only) | ruled out | ruled out |
 
-Startups, growth-stage companies and firms the model doesn't recognize count as small.
+Startups, growth-stage companies, and firms the model doesn't recognize count as small.
 Postings built for first- and second-years go in their own block above the table.
 
 ### Tunable constants
@@ -207,7 +207,7 @@ internship list, and records each week in [`data/coverage.csv`](data/coverage.cs
 
 | Scope | Tracker | Simplify | Tracker has, Simplify doesn't | Of those, on no public list |
 |:---|---:|---:|---:|---:|
-| Open US internships in quant, math, CS, data and ML | 2,644 | 1,670 | 1,300 (+78%) | 63 |
+| Open US internships in quant, math, CS, data, and ML | 2,644 | 1,670 | 1,300 (+78%) | 63 |
 | Quant only | 198 | 157 | 73 (+46%) | 16 |
 
 "On no public list" means the posting came from an employer's own board and is on none
@@ -230,7 +230,7 @@ Why the figure is a floor:
 ### Selectivity
 
 Over 59 digests (2026-09-16 to 11-13), half the changed postings (6,775 of 13,621) were
-ruled out on class year, field or employer, each listed in RULED OUT. A median of 72 rows
+ruled out on class year, field, or employer, each listed in RULED OUT. A median of 72 rows
 a day reached the table and 9 the underclassman block. As the watchlist grew, the table
 median rose to 131 over the last 30 of those days. About 92% of job-board postings are
 dropped as non-student roles before any diff (30,295 of 33,082 on 2026-11-13).
@@ -279,7 +279,7 @@ Other measurements:
 - Duplicates merge on the posting link (a Greenhouse job number, a Workday requisition,
   a Lever or Ashby UUID). Titles don't work for this. "Aquatic / QR" and "Quantitative
   Researcher, Intern (Summer 2027)" were the same job.
-- Classifier effort is `low`. At `minimal` it ruled out Figma, Robinhood and Datadog by
+- Classifier effort is `low`. At `minimal` it ruled out Figma, Robinhood, and Datadog by
   answering "is this firm quant?" instead of the question asked.
 - Requests always use the tracker's own User-Agent. Citadel refuses it and is checked
   by hand. Workday's Cloudflare check blocks `httpx` but lets `urllib` through under the
@@ -289,11 +289,11 @@ Other measurements:
 
 ## Resources
 
-- [GitHub Actions docs](https://docs.github.com/en/actions) for scheduling, permissions
+- [GitHub Actions docs](https://docs.github.com/en/actions) for scheduling, permissions,
   and the state-commit pattern. Measured here, `schedule:` was less reliable than the
   docs suggest.
 - [httpx](https://www.python-httpx.org/), and the API docs for Greenhouse, Lever, Ashby,
-  Workday, Phenom and Eightfold. Each of those boards has a JSON endpoint behind the
+  Workday, Phenom, and Eightfold. Each of those boards has a JSON endpoint behind the
   rendered page, and a JavaScript shell usually does too.
 - [Anthropic's](https://docs.anthropic.com/) and
   [OpenAI's](https://platform.openai.com/docs) API docs for structured output. The
@@ -347,10 +347,10 @@ as SOURCE BLIND.
 
 ### Applicant tracking systems
 
-An applicant tracking system (Greenhouse, Workday, Ashby, Lever and others) is the
+An applicant tracking system (Greenhouse, Workday, Ashby, Lever, and others) is the
 software behind a company's careers page. The page is usually a thin layer over a JSON
 feed, which is often documented and changes less than the HTML. That's why 99 sources are
-ATS rows. They give structured titles, locations, requisition IDs and often full
+ATS rows. They give structured titles, locations, requisition IDs, and often full
 descriptions.
 
 Some JavaScript-only careers pages have an API behind them. Susquehanna was on the
@@ -367,7 +367,7 @@ the word "leverage".
 A weekly job writes proposed new sources to a CSV and the digest, and never edits the
 live watchlist. Each candidate gets one model call for high or low
 priority with a one-sentence reason, and only an explicit "low" is discarded. A missing
-API key, a failed call or any other answer keeps the candidate. Discarded candidates are
+API key, a failed call, or any other answer keeps the candidate. Discarded candidates are
 still recorded, and their count goes in the digest.
 
 The strongest test is whether a board was found inside an aggregator already watched,
@@ -391,7 +391,7 @@ Eight levels. A module may import only the levels at or below its own.
 | 6 | `classify.py` | One model call per change the screen had no opinion on |
 | 7 | `deliver/` | Every string the user sees is composed here, and the issue and email are sent from here |
 
-Only `gather`, `enrich` and `deliver` may import `httpx`, and only `persist` may write a
+Only `gather`, `enrich`, and `deliver` may import `httpx`, and only `persist` may write a
 file. [`tests/test_layering.py`](tests/test_layering.py) checks all three by parsing each
 module's source instead of importing it, because an import inside a function is
 invisible to an import-time check. It caught one that way during the refactor.
@@ -409,7 +409,7 @@ python -m venv .venv && .venv/bin/pip install -r requirements.txt
 ```
 
 `--dry-run` still requests every source, so a full run takes a while. It opens no issue,
-sends no email and writes no state. The email it would have sent goes to
+sends no email, and writes no state. The email it would have sent goes to
 `.run/digest.html`, and the full digest to `.run/digest_full.html`. Six tests skip
 without `ANTHROPIC_API_KEY` or `AZURE_OPENAI_API_KEY`. Neither key is needed to run the
 job. Without one, every change reaches the digest unclassified.
@@ -426,7 +426,7 @@ Classifier score against the labeled postings (about 110 model calls):
 AZURE_OPENAI_ENDPOINT=... .venv/bin/python tests/eval/classifier_eval.py
 ```
 
-The email needs three repository secrets: `RESEND_API_KEY`, `DIGEST_EMAIL_FROM` and
+The email needs three repository secrets: `RESEND_API_KEY`, `DIGEST_EMAIL_FROM`, and
 `DIGEST_EMAIL_TO`. Without them the issue is the only delivery.
 
 Python 3.14. Dependencies: `httpx`, `openpyxl`, `anthropic`, `openai`, `playwright`,
