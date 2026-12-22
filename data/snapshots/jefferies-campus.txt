@@ -68,6 +68,12 @@ https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl
 <timestamp>
 ID:1858
 Title:2027 Investment Banking Analyst - Houston, Energy Group (February Start)
+https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/2042-2028-Investment-Banking-Summer-Analyst-Program-Toronto/en-GB
+2028 Investment Banking Summer Analyst Program – Toronto
+<timestamp>
+<timestamp>
+ID:2042
+Title:2028 Investment Banking Summer Analyst Program – Toronto
 https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/2026-2026-Human-Resources-Analyst-New-York-Campus-Recruiting/en-GB
 2026 Human Resources Analyst - New York, Campus Recruiting
 <timestamp>

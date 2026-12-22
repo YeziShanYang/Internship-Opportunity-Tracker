@@ -42,7 +42,7 @@ Series A
 Series B
 Clear all
 Powered by Getro
-Showing 55 jobs
+Showing 54 jobs
 Growth Strategy Intern
 Podqi
 Location: San Francisco, CA, USA
@@ -200,45 +200,7 @@ Machinery Manufacturing
 Robotics
 + 99 more
 View job
-AI Research Engineer Intern
-Cobot
-Location: Santa Clara, CA, USA
-Compensation: USD 50-55 / hour
-Posted <age>
-Series B
-Internship
-Artificial Intelligence (AI)
-Hardware
-Machinery Manufacturing
-Robotics
-Series B
-Internship
-Artificial Intelligence (AI)
-Hardware
-Machinery Manufacturing
-Robotics
-+ 99 more
-View job
 Mechanical Engineer Intern - Rising Freshmen, Sophomores &amp; Juniors
-Cobot
-Location: Santa Clara, CA, USA
-Compensation: USD 20-25 / hour
-Posted <age>
-Series B
-Internship
-Artificial Intelligence (AI)
-Hardware
-Machinery Manufacturing
-Robotics
-Series B
-Internship
-Artificial Intelligence (AI)
-Hardware
-Machinery Manufacturing
-Robotics
-+ 99 more
-View job
-SWE Intern, Autonomy - Rising Freshmen, Sophomores &amp; Juniors
 Cobot
 Location: Santa Clara, CA, USA
 Compensation: USD 20-25 / hour
@@ -261,6 +223,44 @@ Mechanical Engineer Intern — Rising Senior
 Cobot
 Location: Santa Clara, CA, USA
 Compensation: USD 35-40 / hour
+Posted <age>
+Series B
+Internship
+Artificial Intelligence (AI)
+Hardware
+Machinery Manufacturing
+Robotics
+Series B
+Internship
+Artificial Intelligence (AI)
+Hardware
+Machinery Manufacturing
+Robotics
++ 99 more
+View job
+AI Research Engineer Intern
+Cobot
+Location: Seattle, WA, USA
+Compensation: USD 50-55 / hour
+Posted <age>
+Series B
+Internship
+Artificial Intelligence (AI)
+Hardware
+Machinery Manufacturing
+Robotics
+Series B
+Internship
+Artificial Intelligence (AI)
+Hardware
+Machinery Manufacturing
+Robotics
++ 99 more
+View job
+SWE Intern, Autonomy - Rising Freshmen, Sophomores &amp; Juniors
+Cobot
+Location: Santa Clara, CA, USA
+Compensation: USD 20-25 / hour
 Posted <age>
 Series B
 Internship

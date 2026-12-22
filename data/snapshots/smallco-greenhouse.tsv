@@ -44,13 +44,13 @@ hpiq
 hrttalentcommunity
 hudl
 idmeuniversityrecruiting
-instead
 integra
 integrainterns
 internrecruiting
 ixllearning
 jomboymedia
 judihealth
+kodiak
 lilasciences
 lyft
 machindustries
@@ -64,6 +64,7 @@ neuralink
 newsbreak
 nisc
 northmarq
+nuro
 olsson
 pacificfusion
 perpay
@@ -252,10 +253,8 @@ astranis	PCBA Associate Manufacturing Engineer (Winter 2027) @ San Francisco, CA
 astranis	Power Electronics Intern (Winter 2027) @ San Francisco	URL=https://job-boards.greenhouse.io/astranis/jobs/4706427006
 astranis	Procurement Intern (Winter 2027) @ San Francisco	URL=https://job-boards.greenhouse.io/astranis/jobs/4725805006
 astranis	Propulsion Manufacturing Intern (Summer 2027) @ San Francisco	URL=https://job-boards.greenhouse.io/astranis/jobs/4705648006
-astranis	Propulsion Test Intern (Summer 2027) @ San Francisco	URL=https://job-boards.greenhouse.io/astranis/jobs/4705640006
 astranis	Radiation Effects Associate Engineer (Winter 2027) @ San Francisco	URL=https://job-boards.greenhouse.io/astranis/jobs/4704282006
 astranis	Radiation Effects Engineer Intern (Winter 2027) @ San Francisco	URL=https://job-boards.greenhouse.io/astranis/jobs/4704335006
-astranis	Software Engineer - Enterprise Systems Intern (Summer 2027) @ San Francisco, CA	URL=https://job-boards.greenhouse.io/astranis/jobs/4705610006
 astranis	Software Engineer Backend Intern (Summer 2027) @ San Francisco, CA	URL=https://job-boards.greenhouse.io/astranis/jobs/4705214006
 billiontoone	Research Associate Intern @ Menlo Park, CA	URL=https://job-boards.greenhouse.io/billiontoone/jobs/4747865005
 botauto	Algorithm Engineer, Deep Learning & Vision (New Grad) @ Houston, TX	URL=https://job-boards.greenhouse.io/botauto/jobs/5371947008
@@ -286,7 +285,6 @@ cloudflare	Software Engineer Intern (2027) - Austin, TX @ In-Office	URL=https://
 cloudflare	Software Engineer Intern (2027) - London, UK @ In-Office	URL=https://boards.greenhouse.io/cloudflare/jobs/8245211?gh_jid=8245211
 cloudflare	Software Engineer Intern (2027) @ In-Office	URL=https://boards.greenhouse.io/cloudflare/jobs/8245197?gh_jid=8245197
 coinbase	Accounting Intern @ Hybrid - New York, NY	URL=https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991
-coinbase	Analytics Engineer Intern @ Hybrid - New York, NY	URL=https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471
 coinbase	Associate Product Manager Intern @ Hybrid - San Francisco, CA	URL=https://www.coinbase.com/careers/positions/8168322?gh_jid=8168322
 coinbase	Forward Deployed Engineer Intern (HR Technology) @ Hybrid - New York, NY	URL=https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510
 coinbase	Institutional Operations Intern @ Hybrid - New York, NY	URL=https://www.coinbase.com/careers/positions/8175569?gh_jid=8175569
@@ -361,7 +359,7 @@ equipmentsharecom	Intern: Accounting @ Columbia, MO (Headquarters) #2	Type=inter
 equipmentsharecom	Intern: Accounting @ Columbia, MO (Headquarters) #3	Type=internship, non-exempt; URL=https://www.equipmentshare.com/careers/openings/?gh_jid=8446717
 equipmentsharecom	Intern: Accounting @ Columbia, MO (Headquarters) #4	Type=internship, non-exempt; URL=https://www.equipmentshare.com/careers/openings/?gh_jid=8446892
 equipmentsharecom	Intern: Fleet Corporate Sales @ Columbia, MO (Headquarters)	Type=internship, non-exempt; URL=https://www.equipmentshare.com/careers/openings/?gh_jid=8327152
-equipmentsharecom	Intern: Human Resources Rotational @ Columbia, MO (Headquarters)	Type=internship, non-exempt; URL=https://www.equipmentshare.com/careers/openings/?gh_jid=8371968
+equipmentsharecom	Intern: Human Resources Rotational @ Columbia, MO (Headquarters)	Type=internship, non-exempt; URL=https://www.equipmentshare.com/careers/openings/?gh_jid=8509120
 equipmentsharecom	Intern: IT Project Coordinator @ Columbia, MO (Headquarters)	Type=internship, non-exempt; URL=https://www.equipmentshare.com/careers/openings/?gh_jid=8463380
 equipmentsharecom	Intern: Mechanical Design @ Columbia, MO (Headquarters)	Type=internship, non-exempt; URL=https://www.equipmentshare.com/careers/openings/?gh_jid=8384286
 equipmentsharecom	Intern: Mechanical Design @ Columbia, MO (Headquarters) #2	Type=internship, non-exempt; URL=https://www.equipmentshare.com/careers/openings/?gh_jid=8385820
@@ -385,7 +383,6 @@ figma	PhD Intern, Data Science (2027) @ San Francisco, CA • New York, NY	URL=h
 figma	PhD Intern, Security Engineer (2027) @ San Francisco, CA • New York, NY	URL=https://boards.greenhouse.io/figma/jobs/6238015004?gh_jid=6238015004
 figma	Product Design Intern (2027) @ San Francisco, CA • New York, NY	URL=https://boards.greenhouse.io/figma/jobs/6180005004?gh_jid=6180005004
 figma	Software Engineer Intern (Summer 2027) @ San Francisco, CA • New York, NY	URL=https://boards.greenhouse.io/figma/jobs/6143238004?gh_jid=6143238004
-figureai	Commercial Operations Intern [Winter 2027] @ San Jose, CA	URL=https://job-boards.greenhouse.io/figureai/jobs/4719591006
 figureai	Developer Productivity Intern [Summer 2027] @ San Jose, CA	URL=https://job-boards.greenhouse.io/figureai/jobs/4736955006
 figureai	Embedded Software Engineering Intern [Summer 2027] @ San Jose, CA	URL=https://job-boards.greenhouse.io/figureai/jobs/4736969006
 figureai	Firmware Engineering Intern [Winter 2027] @ San Jose, CA	URL=https://job-boards.greenhouse.io/figureai/jobs/4601309006
@@ -419,7 +416,6 @@ formlabs	Industrial Design Intern (Summer 2027) @ Somerville, MA	Type=Intern; UR
 formlabs	Legal Intern (Summer 2027) @ Somerville, MA	Type=Intern; URL=https://careers.formlabs.com/job/8319490/apply/?gh_jid=8319490
 formlabs	Makerspace Fellow (Winter/Spring 2027) @ Milwaukee, WI	Type=Intern; URL=https://careers.formlabs.com/job/8328598/apply/?gh_jid=8328598
 formlabs	Makerspace Fellow (Winter/Spring 2027) @ Somerville, MA	Type=Intern; URL=https://careers.formlabs.com/job/8315981/apply/?gh_jid=8315981
-formlabs	Manufacturing Engineering Intern (Summer 2027) @ Somerville, MA	Type=Intern; URL=https://careers.formlabs.com/job/8186604/apply/?gh_jid=8186604
 formlabs	Manufacturing Engineering Intern (Winter/Spring 2027) @ Somerville, MA	Type=Intern; URL=https://careers.formlabs.com/job/8161817/apply/?gh_jid=8161817
 formlabs	Marketing Events Logistics Intern (Summer 2027) @ Somerville, MA	Type=Intern; URL=https://careers.formlabs.com/job/8400561/apply/?gh_jid=8400561
 formlabs	Marketing Events Logistics Intern (Winter/Spring 2027) @ Somerville, MA	Type=Intern; URL=https://careers.formlabs.com/job/8439195/apply/?gh_jid=8439195
@@ -436,6 +432,7 @@ formlabs	SLS Materials Scientist - June 2027 Grads @ Boston, MA	Type=Full-time; 
 formlabs	SLS Materials Scientist - June 2027 Grads @ Somerville, MA	Type=Full-time; URL=https://careers.formlabs.com/job/8241542/apply/?gh_jid=8241542
 formlabs	Social Media Intern (Summer 2027) @ Somerville, MA	Type=Intern; URL=https://careers.formlabs.com/job/8400491/apply/?gh_jid=8400491
 formlabs	Software Engineer Intern (Full stack) @ Budapest, Hungary	Type=Intern; URL=https://careers.formlabs.com/job/8416639/apply/?gh_jid=8416639
+formlabs	Talent Brand Intern (Summer 2027) @ Somerville, MA	Type=Intern; URL=https://careers.formlabs.com/job/8488495/apply/?gh_jid=8488495
 formlabs	Technical Sales Representative (December 2026 Grad) @ Milwaukee, WI	Type=Full-time; URL=https://careers.formlabs.com/job/8469422/apply/?gh_jid=8469422
 formlabs	Technical Sales Representative (December 2026 Grad) @ Somerville, MA	Type=Full-time; URL=https://careers.formlabs.com/job/8469392/apply/?gh_jid=8469392
 formlabs	Technical Sales Representative (June 2027 Start) @ Milwaukee, WI	Type=Full-time; URL=https://careers.formlabs.com/job/8367801/apply/?gh_jid=8367801
@@ -519,7 +516,6 @@ idmeuniversityrecruiting	Summer Intern 2027 - Analytics Engineer Intern @ Mounta
 idmeuniversityrecruiting	Summer Intern 2027 - General Program @ Mountain View, CA	URL=https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/7986697003
 idmeuniversityrecruiting	Summer Intern 2027 - Product Intern @ Mountain View, CA	URL=https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/7986695003
 idmeuniversityrecruiting	Summer Intern 2027 - Product Security Engineering Intern @ Mountain View, CA	URL=https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/8076649003
-instead	Software Engineering Intern @ San Francisco	URL=https://job-boards.greenhouse.io/instead/jobs/7761472003
 integra	(SPRING) Data Analyst Intern @ Austin, Texas	URL=https://job-boards.greenhouse.io/integra/jobs/5406100008
 integra	(SPRING) Data Scientist Intern - PhD @ Austin, Texas	URL=https://job-boards.greenhouse.io/integra/jobs/5406092008
 integra	(SPRING) Research Analyst Intern @ Austin, Texas	URL=https://job-boards.greenhouse.io/integra/jobs/5406115008
@@ -550,6 +546,8 @@ jomboymedia	Content Research Intern- Summer 2027 @ New York, New York, United St
 jomboymedia	E-commerce Strategy Internship- Spring 2027 @ New York, New York, United States	URL=https://job-boards.greenhouse.io/jomboymedia/jobs/4528678009
 jomboymedia	Social Graphics Internship- Summer 2027 @ New York, New York, United States	URL=https://job-boards.greenhouse.io/jomboymedia/jobs/4478071009
 judihealth	AI Solutions Intern @ New York, New York, United States	URL=https://job-boards.greenhouse.io/judihealth/jobs/5477146008
+kodiak	Hardware Internships - General Application @ Mountain View, CA	URL=https://job-boards.greenhouse.io/kodiak/jobs/4562504009
+kodiak	Software Internships - General Application @ Mountain View, CA	URL=https://job-boards.greenhouse.io/kodiak/jobs/4560162009
 lilasciences	Co-Op, AI Nucleic Acid Design @ San Francisco, CA USA	URL=https://job-boards.greenhouse.io/lilasciences/jobs/4465061009
 lilasciences	Co-Op, Automated Systems Engineer @ Cambridge, MA USA	URL=https://job-boards.greenhouse.io/lilasciences/jobs/4462594009
 lilasciences	Co-Op, IT/OT Security Analyst @ Cambridge, MA USA	URL=https://job-boards.greenhouse.io/lilasciences/jobs/4477308009
@@ -607,6 +605,7 @@ nationallifeinsurancecompany	Distribution Sales Intern – Summer 2027 @ Addison
 nationallifeinsurancecompany	Distribution Sales Intern – Summer 2027 @ Montpelier, VT	URL=https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4394376009
 nationallifeinsurancecompany	Financial Reporting Intern – Summer 2027 @ Addison, TX; Montpelier, VT	URL=https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4405054009
 nationallifeinsurancecompany	Graphic Design Intern – Summer 2027 @ Addison, TX; Montpelier, VT	URL=https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4404976009
+nationallifeinsurancecompany	Insurance Systems Intern - Summer 2027 @ Addison, TX; Montpelier, VT	URL=https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4556489009
 nationallifeinsurancecompany	Market Research Intern – Summer 2027 @ Addison, TX; Montpelier, VT	URL=https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4403863009
 nationallifeinsurancecompany	People Center Intern – Summer 2027 @ Addison, TX; Montpelier, VT	URL=https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4410926009
 nationallifeinsurancecompany	UExcel Training Program, Claims - Starting January 2027 @ Addison, TX	URL=https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4391000009
@@ -630,7 +629,6 @@ neuralink	Software Engineer Intern, Implant @ Austin, Texas, United States; Sout
 neuralink	Software Engineer Intern, Infrastructure @ South San Francisco, California, United States	Type=Internship_non-exempt; URL=https://boards.greenhouse.io/neuralink/jobs/5469298003?gh_jid=5469298003
 neuralink	Software Engineer Intern, Internal Apps @ Austin, Texas, United States; South San Francisco, California, United States	Type=Internship_non-exempt; URL=https://boards.greenhouse.io/neuralink/jobs/6083322003?gh_jid=6083322003
 neuralink	Software Engineer Intern, Robotics @ Austin, Texas, United States; South San Francisco, California, United States	Type=Internship_non-exempt; URL=https://boards.greenhouse.io/neuralink/jobs/5469305003?gh_jid=5469305003
-newsbreak	Data Infra Engineer, New Grad @ Mountain View, California, United States	URL=https://job-boards.greenhouse.io/newsbreak/jobs/4735078006
 newsbreak	Research Intern, Agent RL Training @ Mountain View, California, United States	URL=https://job-boards.greenhouse.io/newsbreak/jobs/4684555006
 newsbreak	Short Drama Creative Editor Intern @ Mountain View, California, United States	URL=https://job-boards.greenhouse.io/newsbreak/jobs/4722462006
 newsbreak	Software Engineer, ML Infra (Junior & New Grad) @ Mountain View, California, United States	URL=https://job-boards.greenhouse.io/newsbreak/jobs/4615879006
@@ -641,6 +639,7 @@ nisc	Intern - Technical (IT) Services @ Any NISC Location	Type=Intern; URL=https
 nisc	Intern - Test Automation @ Lake Saint Louis, MO	Type=Intern; URL=https://job-boards.greenhouse.io/nisc/jobs/8372340
 northmarq	2027 Early Career Professionals - Talent Pipeline @ Dallas, Texas, United States; Denver, Colorado, United States; Minneapolis, Minnesota, United States	Type=Full time - hourly; URL=https://job-boards.greenhouse.io/northmarq/jobs/5383498008
 northmarq	2027 Internship Pipeline @ Atlanta, Georgia, United States; Austin, Texas, United States; Baltimore, Maryland, United States; Boston, Massachusetts, United States; Charleston, SC; Charlotte, North Carolina, United States; Chicago, Illinois, United States; Cincinnati, Ohio, United States; Dallas, Texas, United States; Denver, Colorado, United States; Houston, Texas, United States; Los Angeles, California, United States; Miami, Florida, United States; Minneapolis, Minnesota, United States; New York, New York, United States; Newport Beach, California, United States; Phoenix, Arizona, United States; Salt Lake City, Utah, United States; San Diego, California, United States; San Francisco, California, United States; Seattle, Washington, United States; Tulsa, Oklahoma, United States; Washington, District of Columbia, United States	Type=Temporary - hourly; URL=https://job-boards.greenhouse.io/northmarq/jobs/5140954008
+nuro	2027 Summer Intern, MS/PhD, Scenario Reconstruction @ Mountain View, California (HQ)	URL=https://nuro.ai/careersitem?gh_jid=8470431
 olsson	Civil Engineering Internship - Data Centers Site Design @ Des Moines, IA	URL=https://job-boards.greenhouse.io/olsson/jobs/5408723008
 olsson	Civil Engineering Internship - Data Centers Site Design @ Fort Worth, TX	URL=https://job-boards.greenhouse.io/olsson/jobs/5408678008
 olsson	Civil Engineering Internship - Data Centers Site Design @ Omaha, NE	URL=https://job-boards.greenhouse.io/olsson/jobs/5408688008
@@ -667,7 +666,6 @@ pacificfusion	Summer 2027 Nuclear Diagnostics Mechanical Engineering Internship 
 pacificfusion	Summer 2027 Pulsed Power Engineering Internship @ Los Lunas, NM	Type=Intern; URL=https://job-boards.greenhouse.io/pacificfusion/jobs/4556920009
 pacificfusion	Summer 2027 Structures & Tooling Engineering Internship @ San Leandro, CA	Type=Intern; URL=https://job-boards.greenhouse.io/pacificfusion/jobs/4505980009
 pacificfusion	Summer 2027 Vacuum Systems Engineering Internship @ San Leandro, CA	Type=Intern; URL=https://job-boards.greenhouse.io/pacificfusion/jobs/4505556009
-pacificfusion	Winter/Spring 2027 Optical Engineering Fellow @ San Leandro, CA	Type=Intern; URL=https://job-boards.greenhouse.io/pacificfusion/jobs/4511251009
 perpay	Analytics Internship, Summer 2027 @ Philadelphia, Pennsylvania, United States	URL=https://job-boards.greenhouse.io/perpay/jobs/4076934007
 perpay	Finance Internship, Summer 2027 @ Philadelphia, Pennsylvania, United States	URL=https://job-boards.greenhouse.io/perpay/jobs/4536787007
 perpay	Software Engineer, New Grad @ Philadelphia, Pennsylvania, United States	URL=https://job-boards.greenhouse.io/perpay/jobs/4034578007
@@ -836,7 +834,6 @@ sharkninjaoperatingllc	Spring 2027: Control Systems & Algorithms Co-op (January 
 sharkninjaoperatingllc	Spring 2027: Design & Engineering Co-op (January through June) @ Needham, MA, United States	Type=Intern/Co-Op; URL=https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726759006
 sharkninjaoperatingllc	Spring 2027: Digital & Website Technology Intern @ Needham, MA, United States	Type=Intern/Co-Op; URL=https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4728326006
 sharkninjaoperatingllc	Spring 2027: Early Talent Access CO-OP (January to June) @ Needham, MA, United States	Type=Intern/Co-Op; URL=https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726471006
-sharkninjaoperatingllc	Spring 2027: Geo Expansion Co-op (January to June) @ Needham, MA, United States	Type=Intern/Co-Op; URL=https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4728258006
 sharkninjaoperatingllc	Spring 2027: HR Operations & AI Intern @ Needham, MA, United States	Type=Intern/Co-Op; URL=https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731594006
 sharkninjaoperatingllc	Spring 2027: HW UX/UI Design Co-op (January through June) @ Needham, MA, United States	Type=Intern/Co-Op; URL=https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721298006
 sharkninjaoperatingllc	Spring 2027: Industrial Design Co-op (January through June) @ Needham, MA, United States	Type=Intern/Co-Op; URL=https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720208006
@@ -850,7 +847,6 @@ sharkninjaoperatingllc	Spring 2027: Product Development Co-op, Shark (January th
 sharkninjaoperatingllc	Spring 2027: Product Development Co-op, Shark (January to June) @ Needham, MA, United States	Type=Intern/Co-Op; URL=https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731368006
 sharkninjaoperatingllc	Spring 2027: Product Integrity Co-op (January through June) @ Needham, MA, United States	Type=Intern/Co-Op; URL=https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726437006
 sharkninjaoperatingllc	Spring 2027: Product Test Engineering Co-op (January through June) @ Needham, MA, United States	Type=Intern/Co-Op; URL=https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726209006
-sharkninjaoperatingllc	Spring 2027: Service Desk Co-op (January to June) @ Needham, MA, United States	Type=Intern/Co-Op; URL=https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4727535006
 sharkninjaoperatingllc	Spring 2027: Social Content Studio Co-op (January to June) @ CA - Irvine	Type=Intern/Co-Op; URL=https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4733336006
 sharkninjaoperatingllc	Spring 2027: Social Sharks Community & Content Manager (January to June) @ Needham, MA, United States	Type=Intern/Co-Op; URL=https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4735131006
 sharkninjaoperatingllc	Spring 2027: Talent Acceleration Co-op (January to June) @ Needham, MA, United States	Type=Intern/Co-Op; URL=https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726515006
@@ -1050,6 +1046,7 @@ verkada	Embedded Software Engineer - University Graduate 2027 @ San Mateo, CA Un
 verkada	Embedded Software Engineering Intern 2027 @ San Mateo, CA United States	Type=Intern/Co-op; URL=https://job-boards.greenhouse.io/verkada/jobs/5211595007
 verkada	Enterprise Development Representative (December 2026 Grads) @ Austin, TX United States	Type=Full Time - Fixed Term Employment; URL=https://job-boards.greenhouse.io/verkada/jobs/5226332007
 verkada	Frontend Software Engineering Intern 2027 @ San Mateo, CA United States	Type=Intern/Co-op; URL=https://job-boards.greenhouse.io/verkada/jobs/5210942007
+verkada	Hardware Engineer (Summer Co-Op 2027) @ San Mateo, CA United States	Type=Intern/Co-op; URL=https://job-boards.greenhouse.io/verkada/jobs/5331186007
 verkada	Mobile Software Engineering Intern 2027 @ San Mateo, CA United States	Type=Intern/Co-op; URL=https://job-boards.greenhouse.io/verkada/jobs/5219131007
 verkada	Product Design Mechanical Engineer (Summer Co-op) @ San Mateo, CA United States	Type=Intern/Co-op; URL=https://job-boards.greenhouse.io/verkada/jobs/5326620007
 verkada	Security Software Engineering Intern 2027 @ San Mateo, CA United States	Type=Intern/Co-op; URL=https://job-boards.greenhouse.io/verkada/jobs/5213881007
@@ -1063,7 +1060,6 @@ voyagertechnologiesinc	2027 Growth & Business Development Intern @ Long Beach	UR
 voyagertechnologiesinc	2027 Mechanical Engineering Intern @ Long Beach	URL=https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4423308009
 voyagertechnologiesinc	2027 Software Engineering Intern @ Long Beach	URL=https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4423330009
 voyagertechnologiesinc	2027 Systems Engineering Intern @ Long Beach	URL=https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4423335009
-waymo	2027 Summer Intern, BS/MS, Machine Learning Engineer @ Mountain View, California	URL=https://careers.withwaymo.com/jobs?gh_jid=8464008
 waymo	2027 Summer Intern, BS/MS, Software Engineer, Multiverse @ San Francisco, California, USA	URL=https://careers.withwaymo.com/jobs?gh_jid=8350832
 waymo	2027 Summer Intern, BS/MS/PhD, Software Engineer, Eval Data Infra @ Mountain View, CA, USA	URL=https://careers.withwaymo.com/jobs?gh_jid=8257205
 waymo	2027 Summer Intern, MBA, Operations Planning @ San Francisco, California, United States	URL=https://careers.withwaymo.com/jobs?gh_jid=8165014
@@ -1071,14 +1067,15 @@ waymo	2027 Summer Intern, MBA, Salesforce Product Owner @ Los Angeles, Californi
 waymo	2027 Summer Intern, MBA, Strategic Finance @ San Francisco, California, United States	URL=https://careers.withwaymo.com/jobs?gh_jid=8197014
 waymo	2027 Summer Intern, MS/PhD,  Research, Perception Foundation Models @ Mountain View, CA, USA	URL=https://careers.withwaymo.com/jobs?gh_jid=8257801
 waymo	2027 Summer Intern, MS/PhD, Conflict Behavior @ Mountain View, California	URL=https://careers.withwaymo.com/jobs?gh_jid=8210138
+waymo	2027 Summer Intern, MS/PhD, Machine Learning Engineer @ Mountain View, California	URL=https://careers.withwaymo.com/jobs?gh_jid=8464008
 waymo	2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations @ Mountain View, CA, USA	URL=https://careers.withwaymo.com/jobs?gh_jid=8243556
 waymo	2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations @ San Francisco, CA, USA	URL=https://careers.withwaymo.com/jobs?gh_jid=8304574
 waymo	2027 Summer Intern, MS/PhD, Machine Learning, Planning/Prediction @ Mountain View, CA, USA	URL=https://careers.withwaymo.com/jobs?gh_jid=8279620
 waymo	2027 Summer Intern, MS/PhD, Machine Learning, Simulation Realism (World Model) @ Mountain View, California, United States	URL=https://careers.withwaymo.com/jobs?gh_jid=8358262
 waymo	2027 Summer Intern, MS/PhD, Semantics @ Mountain View, California, USA	URL=https://careers.withwaymo.com/jobs?gh_jid=8244128
 waymo	2027 Summer Intern, MS/PhD, Sensor Performance Engineer @ Mountain View, CA, USA	URL=https://careers.withwaymo.com/jobs?gh_jid=8319171
+waymo	2027 Summer Intern, MS/PhD, Software Engineer @ San Francisco, California	URL=https://careers.withwaymo.com/jobs?gh_jid=8193731
 waymo	2027 Summer Intern, MS/PhD, Software Engineer, ML Frameworks and Efficiency @ Mountain View, CA, USA	URL=https://careers.withwaymo.com/jobs?gh_jid=8287385
-waymo	2027 Summer Intern, MS/PhD, Software Engineer, Onboard Developer Platform @ Mountain View, CA, USA	URL=https://careers.withwaymo.com/jobs?gh_jid=8240198
 waymo	2027 Summer Intern, MS/PhD, Software Engineer, Sys Intel & Machine Learning @ Mountain View, CA, USA	URL=https://careers.withwaymo.com/jobs?gh_jid=8233746
 waymo	2027 Summer Intern, MS/PhD, Software Engineering, Onboard Software Integrity @ Mountain View, CA, USA	URL=https://careers.withwaymo.com/jobs?gh_jid=8234161
 waymo	2027 Summer Intern, MS/PhD, Software/ML Engineer, Simulation @ Mountain View, California, USA	URL=https://careers.withwaymo.com/jobs?gh_jid=8221851
@@ -1108,9 +1105,7 @@ workshop	Product Design Intern (Summer 2027) @ Omaha, Nebraska, United States	UR
 workshop	Software Engineer Intern (Summer 2027) @ Omaha, Nebraska, United States	URL=https://job-boards.greenhouse.io/workshop/jobs/5237900007
 wurljobs	Data Engineering Intern (Remote) @ Remote - United States	URL=https://job-boards.greenhouse.io/wurljobs/jobs/4731130006
 xpengmotors	Research Scientist Intern — Foundation Models, World Models, and Closed-Loop RL @ Santa Clara, CA	URL=https://job-boards.greenhouse.io/xpengmotors/jobs/8975276002
-xpengmotors	Software Engineer - Computing Platform (New Graduate) @ Santa Clara, CA	URL=https://job-boards.greenhouse.io/xpengmotors/jobs/8962912002
 xtillion	2027 College Program: Associate Software Engineer @ San Juan, Puerto Rico	URL=https://job-boards.greenhouse.io/xtillion/jobs/5383270008
 xtillion	2027 Internship Program: Associate Software Engineer @ San Juan, Puerto Rico	URL=https://job-boards.greenhouse.io/xtillion/jobs/5436823008
-ziprecruiter	Inside Sales - Account Executive, Acquisition [2026] @ Seattle, WA	URL=https://job-boards.greenhouse.io/ziprecruiter/jobs/8046755
 ziprecruiter	Software Engineer - Intern @ Santa Monica, CA	URL=https://job-boards.greenhouse.io/ziprecruiter/jobs/8180455
 ziprecruiter	Software Engineer - New Grad @ Santa Monica, CA	URL=https://job-boards.greenhouse.io/ziprecruiter/jobs/8127108

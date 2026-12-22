@@ -57,6 +57,11 @@ Cruzhacks
 JAN 15 - 17
 Santa Cruz, California, US
 In-Person Beginner AI
+Philadelphia , Pennsylvania
+DragonHacks
+JAN 16 - 17
+Philadelphia, Pennsylvania, US
+In-Person Hardware Beginner AI +2 : Healthcare, Cybersecurity
 La Jolla , California
 DataHacks
 JAN 16 - 17
@@ -122,11 +127,6 @@ HackHive
 JAN 29 - 31
 Oshawa, Ontario, CA
 In-Person
-Patiala , Punjab
-Makeathon 9.0
-JAN 30 - 31
-Patiala, Punjab, IN
-In-Person Hardware Beginner AI
 24 upcoming and 24 past events shown
 Location data © OpenStreetMap contributors
 Footer

@@ -36,6 +36,7 @@ Current Job Listings
 AI Platform Engineer
 Application Support Specialist
 Desktop Engineer Intern
+Principal Data Engineer
 Project Manager
 Quality Assurance Analyst
 Quantitative Researcher
