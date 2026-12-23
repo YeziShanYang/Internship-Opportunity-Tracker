@@ -22,14 +22,14 @@ United States
 10-100 employees, 1-10 employees
 Internships only
 Clear filters
-7 jobs
+5 jobs
 Growth 10–100 employees AI Medical Devices Palo Alto, California Menlo Park, California
 Subtle Medical is a medical imaging software company. Our goal is to improve the quality, value, and accessibility of medical imaging by significantly reducing cost, imaging time, and radiation dose. We use the state-of-art proprietary deep learning AI algorithms to renovate the radiology workflow to deliver faster, safer and smarter imaging for imaging providers and the patients they serve.
 more › #LI-DNI Research Intern, AI
 Always confirm salary details from the job posting.
 Salary range USD 40 - 60 / hour
-USA Posted less than 1 day ago Engineering
-Machine Learning Magnetic Resonance Imaging Computer Vision Imaging 3D Research Open Source Software PyTorch Artificial Intelligence Python
+USA Posted <age> Engineering
+Python Computer Vision Magnetic Resonance Imaging Artificial Intelligence Machine Learning Imaging PyTorch 3D Open Source Software Research
 Apply
 All jobs at Subtle Medical
 Series A 10–100 employees Energy Renewables &amp; Environment Livermore, California
@@ -38,33 +38,29 @@ more › #LI-DNI Summer 2027 Internship
 Always confirm salary details from the job posting.
 Salary range USD 40 - 45 / hour
 Livermore, California, United States Posted 30+ days ago Design and Engineering
-Data Acquisition Machining Automation CAD Analytics Tools C/C++ Classification Algorithms Access Control Optics Clearance
+Matlab Python Classification Algorithms Export Controls Optics Clearance Data Acquisition Machining CAD Automation
 Apply
 All jobs at Inertia
 Seed 10–100 employees AI Enterprise Software SaaS
 Unlock Wholesale Growth with AI
 #LI-DNI Strategy &amp; Operations Intern
 New York City, NY Posted 30+ days ago
-SMB Market Research Customer Satisfaction Strategic Partnerships Voter Targeting/Outreach Follow through Research Customer Research Sales Process Artificial Intelligence
+Artificial Intelligence Strategic Partnerships Voter Targeting/Outreach Follow through SMB Customer Research Market Research Customer Satisfaction Research Sales Process
 Apply
 All jobs at Overjoy
 Growth 10–100 employees Entertainment Events Services Music Austin, Texas
 GigFinesse is redefining live entertainment booking with our full-service talent booking platform and white-glove service. We make it easier than ever for hospitality venues, event planners, and live music venues to discover, book, and pay top-tier musicians, DJs, and comedians. We’ve expanded nationwide, streamlining event entertainment booking with our tech-driven, AI-powered platform that ensures seamless talent management. Backed by Bessemer Venture Partners, GigFinesse has been recognized in Forbes’ 30 Under 30 and Crain’s New York Business’ 20s in their 20s, solidifying our place as a leader in hospitality entertainment solutions and the live music industry.
-more › #LI-DNI A&amp;R + Admin Internship – Spring 2027 Private Events
-Austin, Texas Posted 30+ days ago Internships
-Attention to Detail Social Media Music Online Research Research Organization Skills Spring Hospitality
-Apply
-#LI-DNI Marketing Content Intern (Spring 2027)
-Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
-Similar jobs pay USD 20,000 - 60,000 / year
-Austin, Texas Posted 30+ days ago Internships
-Content Production Video Editing Adobe Premiere Pro Visual Arts Social Media Premiere Marketing DaVinci Spring Final Cut Pro
-Apply
-#LI-DNI Graphic Design Intern (Spring 2027)
+more › #LI-DNI Graphic Design Intern (Spring 2027)
 Remote Austin, Texas (Remote) Posted 30+ days ago Internships
-Visual Arts Music Graphic Design Spring Entertainment Industry
+Entertainment Industry Music Visual Arts Graphic Design Spring
 Apply
-4 matching jobs at GigFinesse All jobs at GigFinesse
+#LI-DNI Sales Market Research Intern (Spring 2027)
+Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
+Similar jobs pay USD 45,000 - 55,000 / year
+Remote Austin, Texas (Remote) Posted 30+ days ago Internships
+Market Research Marketing Communications Attention to Detail Spring
+Apply
+All jobs at GigFinesse
 Back to top
 Share these results
 Powered by Consider

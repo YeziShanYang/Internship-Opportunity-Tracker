@@ -31,6 +31,19 @@ Save Job Alert
 Save Alert
 Maximum of 25 job preferences reached.
 Top Internship Finance Jobs
+Velera
+Intern - Internal Audit
+<age> Saved
+Remote
+USA
+21-24 Hourly
+Internship
+21-24 Hourly
+Internship
+Fintech &#x2022; Payments &#x2022; Financial Services
+Participate in a 10-week internal audit internship program supporting financial services and credit union operations. Develop audit and business skills, use Excel, PowerPoint, Visio, and Optro/AuditBoard, and strengthen critical thinking, communication, organization, and cross-functional collaboration. Interns also receive training in credit unions, finance, Six Sigma, presentations, networking, and career development.
+Top Skills:
+Auditboard Excel Microsoft Office Suite Microsoft Powerpoint Microsoft Visio Optro Six Sigma
 JPMorganChase
 2027 Market Risk Management Internship - Emerging Talent Summer Experience Program
 <age> Saved
@@ -75,6 +88,10 @@ Big Data &#x2022; Fintech &#x2022; Information Technology &#x2022; Business Inte
 Supports Global Solutions Finance through contribution margin analysis, monthly close activities, budgeting and forecasting, financial reporting, product factsheets, and Power BI dashboard validation. The intern reviews expense data, investigates margin drivers, validates reports against source data, and handles ad hoc finance projects. This is a paid 12-week hybrid internship requiring at least two days per week in an assigned office.
 Top Skills:
 Excel Microsoft Powerpoint Onestream Peoplesoft Power BI
+New
+Track Smarter, Apply Better.
+Ditch the spreadsheets. Organize your job search with our free Application Tracker.
+Use For Free
 EchoStar
 Finance &amp; Accounting Intern
 <age> Saved
@@ -88,10 +105,6 @@ Aerospace &#x2022; Cloud &#x2022; Digital Media &#x2022; Information Technology 
 Finance and Accounting Intern supporting budgeting, forecasting, month-end close, reconciliations, financial modeling, variance analysis, dashboards, and investment analysis. The role partners with FP&A, accounting, and business teams while using AI and automation to improve reporting and data consolidation. Interns own a real-world project, present results to leadership, and gain hands-on experience through mentorship and live enterprise work.
 Top Skills:
 Excel NetSuite Oracle Power BI SAP SQL Tableau
-New
-Cut your apply time in half.
-Use our AI Assistant to automatically fill your job applications.
-Use For Free
 Globe Life
 Internal Audit Intern - 2027 Summer Internship
 <age> Saved
@@ -114,17 +127,6 @@ Internship
 Internship
 Fintech
 Summer 2028 Debt Advisory internship supporting acquisition financings, refinancings, dividend recaps, and restructurings. Responsibilities include credit analysis, financial modeling, marketing materials, research, due diligence, business development, and client pitch preparation. Interns gain exposure to transactions while collaborating with junior and senior investment bankers. The role requires strong academic performance, finance interest, analytical, mathematical, writing, verbal, teamwork, and independent-work skills.
-Wipfli
-Audit Internship - Spring 2028
-<age> Saved
-Hybrid
-Irvine, CA, USA
-34-34 Hourly
-Internship
-34-34 Hourly
-Internship
-Cloud &#x2022; Fintech &#x2022; Software &#x2022; Business Intelligence &#x2022; Consulting &#x2022; Financial Services
-Audit interns perform audit, review, and compliance testing; prepare financial statements, footnotes, and management reports; communicate with engagement leaders and clients; analyze data; identify process improvements; and develop accounting and GAAP expertise while supporting client engagements.
 ServiceNow
 Finance Intern - Undergrad Summer 2027
 <age> Saved
@@ -160,7 +162,7 @@ Excel Microsoft Powerpoint Microsoft Word Slack
 5
 ...
 ...
-158
+153
 Let Your Resume Do The Work
 Upload your resume to be matched with jobs you're a great fit for.
 All Filters

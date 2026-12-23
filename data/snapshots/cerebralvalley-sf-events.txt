@@ -14,31 +14,6 @@ Events
 Submit Event
 Sign In
 Discover
-Dec 22
-AI Workflow Lalbe: Practical Work Design
-Tue, Dec 22 · 1:30 PM PST
-Decentered Arts Studio
-Attendees will explore practical ways to use AI to design smarter, more efficient workflows.
-Dec 22
-ARENA (Technical AI Safety) Study Group
-Tue, Dec 22 · 5:30 PM PST
-Mox
-Participants will work through the ARENA curriculum at their own pace, using laptops and peer accountability to stay focused. The session will be informal and self-directed, with no instructor-led programming.
-Dec 22
-AI Software Projects
-Tue, Dec 22 · 6:30 PM PST
-Hacker Dojo
-The discussion will explore how AI tools and harnesses can support software projects, featuring practical examples with Claude Code, ChatGPT Codex, and more.
-Dec 22
-Short Timelines Impact Night: Reach-out-athon to Frontier Lab Friends
-Tue, Dec 22 · 6:30 PM PST
-Mox
-Participants will use friendbanking to reach at least five connections with a video or guide on AI risk, helping frontier lab employees act while their expertise and influence remain especially consequential. The session will draw on the organizer’s campaign outreach experience and feature music, a friendly competition, prizes, pizza, and drinks.
-Dec 22
-Meetup: Academics pivoting to AIS (PhD) - Gauging interest
-Tue, Dec 22 · 6:30 PM PST
-San Francisco, CA
-A casual, self-led meetup will bring PhD-level and traditional researchers interested in AI safety together for conversation over snacks and drinks. The event is being considered for 2027.
 Dec 23
 Milo’s AI Coffee Club
 Wed, Dec 23 · 8:30 AM PST
@@ -59,11 +34,6 @@ AI &amp; Tech Networking Event by Ascent Valley
 Wed, Dec 23 · 7:00 PM PST
 Toy Soldier
 AI builders, tech founders, and operators will compare product ideas, share practical ways to use AI, and explore potential collaborations.
-Dec 24
-Generative AI Social
-Thu, Dec 24 · 7:00 PM PST
-Mountain View, CA
-A relaxed conversation will explore generative AI applications, with attendees comparing tools and models and sharing what they’re building.
 Dec 26
 Christmas Rooftop party | AI&amp;Robotics Industry Mixer, BBQ,hotpot,board game
 Sat, Dec 26 · 7:00 PM PST
@@ -99,6 +69,16 @@ Breaking Models AI Security
 Sat, Jan 2 · 2:30 PM PST
 3200 Patrick Henry Dr suite 260
 Breaking Models will offer a free, beginner-friendly AI security session unpacking real attacks on models and agents, with live demos or hands-on exercises. The agenda will be announced the Monday before; the meetup welcomes attendees with all backgrounds and features no vendor pitches.
+Jan 3
+Above the Fog Salon No. 04 · AI Builders
+Sun, Jan 3 · 10:30 AM PST
+San Francisco, CA
+A curated 45–60-minute coffee salon will bring together five AI founders, engineers, researchers, go-to-market leaders, and investors for candid conversation. It will be hosted by James Huang, an AI engineer with Seed-to-Series A experience at two AI startups and a background at a FAANG company.
+Jan 4
+Imagine Space #1: Free Office Day at ImagineArt SF
+Mon, Jan 4 · 10:00 AM PST
+45 Belden Pl
+ImagineArt’s Day 1 Christmas giveaway will offer five approved guests a free workday with desk space, founder and team office hours, and demos of its latest generative AI models and API. It will cater to founders, startup teams, agency owners, marketers, creatives, and developers building with or evaluating generative AI.
 Jan 5
 Launch of the Efficient Intelligence Lab
 Tue, Jan 5 · 1:00 PM PST
@@ -114,3 +94,23 @@ The Ageless Brain: Livewired for Longevity Ft. Dr. David Eagleman
 Tue, Jan 5 · 5:00 PM PST
 W San Francisco
 Stanford neuroscientist, inventor, and bestselling author Dr. David Eagleman will explore how brain science, AI, and neuro-engineering are reshaping human perception, cognitive longevity, and our understanding of consciousness. The conversation will spotlight livewired brains, emerging technologies, and what distinguishes living minds from computational systems.
+Jan 5
+MIL Launch Mixer
+Tue, Jan 5 · 5:30 PM PST
+Financial District
+The launch will feature a live demo of MIL, a tool for making warm introductions actionable, followed by a mixer for active founders and builders. Attendees will also have a chance to showcase MVPs, new products, features, and early-stage startups.
+Jan 6
+Milo’s AI Coffee Club
+Wed, Jan 6 · 8:30 AM PST
+The Grove Restaurant &amp; Bar
+Milo’s weekly coffee meetup will explore AI questions, tools, and projects, with attendees sharing practical tips and ideas.
+Jan 6
+CNS repurposing in the age of AI
+Wed, Jan 6 · 4:00 PM PST
+Flagstar Private Bank
+This upcoming CNS-focused event will explore how AI and computational methods can improve repurposing success, from selecting assets and patients to strengthening biomarkers, trial design, and translation. A keynote and moderated panel will bring together professionals to examine opportunities across neurology and psychiatry, including what it takes to fund and advance repurposed therapies.
+Jan 6
+AI and Data for Science
+Wed, Jan 6 · 4:30 PM PST
+Computing &amp; Data Science (CoDa) Building
+A weekly seminar will explore AI and data-driven methods across the sciences, with a different speaker each Wednesday from January 6 through June 2, 2027. Sessions will run from 4:30 to 5:30 p.m.
