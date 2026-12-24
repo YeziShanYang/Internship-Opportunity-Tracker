@@ -3702,6 +3702,18 @@ class SpeedyapplyTests(_IsolatedState, unittest.TestCase):
         _, body = digest.render([j], [], {})
         self.assertIn("| Citadel |", body)
 
+    def test_workday_req_suffix_identifies_one_posting_per_tenant(self):
+        from core.text import posting_identities
+        base = "https://example.wd5.myworkdayjobs.com/Careers/job/"
+        link = base + "Charlotte/Product-Manager_Req-004119"
+        self.assertEqual(posting_identities(link), {"example.wd5.myworkdayjobs.com:REQ-004119"})
+        self.assertEqual(posting_identities(link),
+                         posting_identities(base + "US/Manager_REQ-004119?source=jobs"))
+        self.assertNotEqual(posting_identities(link), posting_identities(link[:-1] + "8"))
+        self.assertNotEqual(posting_identities(link),
+                            posting_identities(link.replace("example.", "other.")))
+        self.assertFalse(posting_identities("https://example.org/news/item_Req-004119"))
+
     def test_a_gh_jid_link_is_the_same_posting_as_the_greenhouse_board(self):
         """HRT links its own domain with ?gh_jid=; the board links greenhouse.io."""
         from core import text
