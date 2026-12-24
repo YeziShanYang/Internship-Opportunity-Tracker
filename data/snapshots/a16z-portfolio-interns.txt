@@ -6,7 +6,7 @@ a16z
 Software Is Eating the World
 X LinkedIn Substack
 © 2026 Andreessen Horowitz . All Portfolio Jobs Companies Disclosures
-719 companies. 18,200 jobs. It’s time to build.
+719 companies. 18,177 jobs. It’s time to build.
 All Portfolio Jobs Jobs by Company a16z Jobs
 Filter jobs by role and more
 Roles
@@ -21,14 +21,9 @@ Internships only Remote options All jobs
 Salary Any
 Posted <age>
 Country:us Seed Venture Clear filters
-39 jobs
+35 jobs
 Heron Power
-Intern, Electronics Design Engineer, Spring 2028
-Scotts Valley, California, United States · Posted <age>
-American Dynamism · Series B · 51–200 employees
-Apply Interested
-Heron Power
-Intern, Electronics Design Engineer, Fall 2027
+Intern, Electronics Design Engineer (Fall 2027, Spring/Summer 2028)
 Scotts Valley, California, United States · Posted <age>
 American Dynamism · Series B · 51–200 employees
 Apply Interested
@@ -48,7 +43,7 @@ USD 35–50 (Salary) · San Francisco, CA · Posted <age>
 Bio + Health · Series A · 5 employees
 Apply Interested
 Heron Power
-Intern, Power Electronics Engineer, Fall 2027
+Intern, Power Electronics Engineer (Fall 2027, Spring/Summer 2028)
 Scotts Valley, California, United States · Posted <age>
 American Dynamism · Series B · 51–200 employees
 Apply Interested
@@ -105,36 +100,31 @@ Apply Interested
 Astro Mechanica
 GNC Engineering Intern
 $40 – $55 per hour · San Francisco, California, United States · Posted <age>
-American Dynamism · Seed · 51–200 employees
+American Dynamism · Series B · 51–200 employees
 Apply Interested
 Astro Mechanica
 Software Engineering Intern
 $40 – $55 per hour · San Francisco, California, United States · Posted <age>
-American Dynamism · Seed · 51–200 employees
+American Dynamism · Series B · 51–200 employees
 Apply Interested
 Astro Mechanica
 Airframe/Structures Engineering Intern
 $40 – $55 per hour · San Francisco, California, United States · Posted <age>
-American Dynamism · Seed · 51–200 employees
+American Dynamism · Series B · 51–200 employees
 Apply Interested
 Astro Mechanica
 Propulsion Engineering Intern
 $40 – $55 per hour · San Francisco, California, United States · Posted <age>
-American Dynamism · Seed · 51–200 employees
+American Dynamism · Series B · 51–200 employees
 Apply Interested
 Astro Mechanica
 Electrical/Avionics Engineering Intern
 $40 – $55 per hour · San Francisco, California, United States · Posted <age>
-American Dynamism · Seed · 51–200 employees
+American Dynamism · Series B · 51–200 employees
 Apply Interested
 Astro Mechanica
 Test Engineering Intern
 $40 – $55 per hour · East Bay Area · Posted <age>
-American Dynamism · Seed · 51–200 employees
-Apply Interested
-Heron Power
-Intern, Firmware Engineering
-Scotts Valley, California, United States · Posted <age>
 American Dynamism · Series B · 51–200 employees
 Apply Interested
 Neighbor
@@ -142,9 +132,19 @@ FP&amp;A Intern (Summer 2027)
 Lehi, UT · Posted <age>
 Consumer · Series B · 51–200 employees
 Apply Interested
-Heron Power
-Intern, Power Electronics Controls Engineer (Spring /Summer 2027)
-Scotts Valley, California, United States · Posted <age>
-American Dynamism · Series B · 51–200 employees
+Pangram
+AI Research Intern
+$8K – $11K per month · Brooklyn, New York City, New York, United States · Posted <age>
+Consumer · Series A · 11–50 employees
+Apply Interested
+Pure
+Product Engineering Intern
+$6K - $10K / monthly · Los Angeles, CA, US, Remote (US) · Posted <age>
+Consumer · Series A · 2–10 employees
+Apply Interested
+Ventrilo
+Software Engineer Intern
+Salary range USD 30 - 40 / hour · Palo Alto, CA · Posted <age>
+Enterprise, Infra · Seed · 2–10 employees
 Apply Interested
 Show more jobs

@@ -57,6 +57,8 @@ IAS/Park City Mathematics Institute
 [ RP2027 ] Research Program 2027 &nbsp; Apply
 [ UFP2027 ] Undergraduate Faculty Program 2027 &nbsp; Apply
 [ USS2027 ] Undergraduate Summer School 2027 &nbsp; Apply
+Indiana University, Mathematics
+[ REU ] Research Experience for Undergraduates &nbsp; Apply
 Institute for Advanced Study, School of Mathematics
 [ SC27 ] 2027 Summer Collaborators &nbsp; (deadline 2026/12/01 11:59PM * )
 [ WAM27 ] WAM 2027: Symmetries and the Shape of Motion &nbsp; ez Apply
@@ -81,7 +83,5 @@ University of Chicago, Math/PSD
 [ REU ] University of Chicago Mathematics REU &nbsp; Apply
 University of Michigan, Mathematics
 [ UMREU ] 2027 Mathematics REU Program - University of Michigan &nbsp; ez Apply
-University of Southern California, Mathematics
-[ MSRP ] USC RTG Mathematics Summer Research Program &nbsp; Apply
 next... all...
 &copy; 2026 MathPrograms.Org, American Mathematical Society. All Rights Reserved.

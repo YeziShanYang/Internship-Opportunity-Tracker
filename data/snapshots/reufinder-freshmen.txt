@@ -20,13 +20,24 @@ Sign up to receive emails directly from REU Finder.
 FREE TO SIGN UP
 Opportunities are just a click away!!
 Many REU programs for summer have not yet posted for summer 2027 just yet we will be posting as these are announced.
-Barry Gold Water Summer Internship Program
-The Goldwater Summer Research Internship Program is designed to help college freshmen and sophomores build the skills, knowledge, and confidence needed to make informed decisions about their academic and career paths. Through hands-on research experiences, students will strengthen their preparation for future scholarships, research opportunities, and graduate school.
-The program is especially intended for undergraduates who have had limited access to research experiences , providing an opportunity to explore research, develop valuable skills, and gain greater confidence as they consider their next steps in STEM
-Each intern will receive $10,500 to cover the internship and internship-related expenses
-Levels: Freshmen &amp; Sophomores
-Citizenship Requirements: U.S. Citizens &amp; Permanent Residents
-Deadline to Apply: November 2, 2026
+US DEPARTMENT OF ENERGY SULI Program
+Summer internships at the DOE Labs including Ames Lab , Argonne National Lab , Brookhaven National Lab , Fermi National Lab , Lawrence Berkeley National Lab, Oak Ridge National Lab , Pacific Northwest National Lab , Princeton Plasma Physics Lab , Stanford Linear Accelerator Lab , Thomas Jefferson National Accelerator Facility
+Levels: Freshmen, Sophomores, Juniors, and Seniors and Recent graduates
+Minimum GPA: 3.0
+Citizenship Requirements: US Citizens &amp; Permanent Residents
+Deadline to Apply: January 7, 2026 5:00 PM ET
+Apply
+US DEPARTMENT OF ENERGY
+Community College Institute Program
+The Community College Internship (CCI) program seeks to encourage community college students to enter technical careers relevant to the DOE mission by providing technical training experiences at the DOE laboratories. Selected students participate as interns appointed at one of 16 participating DOE laboratories . They work on technologies or instrumentation projects or major research facilities supporting DOE’s mission, under the guidance of laboratory staff scientists or engineers.
+Deadline to Apply: : January 7, 2026 5 pm EST
+Apply
+Undergraduate Summer Research Grant (USRG) Program at the College of Engineering
+The USRG program at Texas A&amp;M University provides an exciting and unique opportunity for undergraduate students to immerse themselves in research under the guidance of College of Engineering faculty, postdoctoral fellows and advanced graduate students.
+Levels: Freshmen, Sophomores, Juniors &amp; Seniors
+Minimum GPA: 3.25
+Citizenship Requirements: US Citizens &amp; Permanent Residents
+Deadline to Apply: January 3, 2027
 Apply
 University of Alabama Birmingham
 The Regional Initiative to Promote Undergraduate Participation in Experimental and Computational Materials Research at U of A Birmingham will pay a $7,000 stipend for the ten-week period and reimbursement for roundtrip travel. Participants stay in one of the UAB dorms and UAB Campus Housing directly. Housing is provided for eligible participants (certain restrictions apply). Other covered expenses include an allowance for supplies relevant to the research, travel to conferences recommended by research mentors.
@@ -65,7 +76,7 @@ Apply
 Keck Graduate Institute
 Program for undergraduate research in biotechnology and bioengineering
 The Summer Undergraduate Research Experience (SURE) program for undergraduate research in biotechnology and bioengineering at Keck Graduate Institute (KGI) in Claremont, CA provides undergraduate students the opportunity for cutting-edge, interdisciplinary research in the areas of applied molecular and cellular biology, bioengineering, computational biology, drug discovery and development, as well as exposure to related ethics and business topics.
-Deadline to Apply: TBD for 2027
+Deadline to Apply: March 31, 2027
 Apply
 Montana State University Extreme Biofilms REU
 Research Experience for Undergraduates (REU) program focused on biofilms in extreme environments
@@ -97,7 +108,7 @@ Florida Atlantic University&#8217;s Institute for Sensing and Embedded Network S
 Closely related to the Internet of Things, smart systems represent an emerging class of distributed systems that provide real-time awareness of conditions, trends, and patterns to support improved decision-making, and often, automation. The on-campus research will focus on I-SENSE&#8217;s three main program areas: Infrastructure Systems, Marine and Environment and Health and Behavior.
 Levels: Sophomores, Juniors and non-graduating Seniors
 Citizenship Requirements: US Citizens &amp; Permanent Residents.
-Deadline: TBD for 2027
+Deadline: March 12, 2027
 Apply
 University of California at San Diego
 VERSA is a 9-week hybrid summer Research Experience for Undergraduates (REU) program in discipline-based education research (DBER) . This program is funded by the National Science Foundation . In VERSA, students will do STEM (science, technology, engineering, mathematics) education research with one of our faculty mentors. The goal of the program is to engage in the study and transformation of college STEM education through education research that is grounded in various STEM disciplines, including anthropology, biology, chemistry, computer science, physics, and psychology. Participants will not only gain research experience but also learn critical thinking and presentation skills and feel a part of the scientific community.
@@ -144,7 +155,7 @@ University of North Carolina at Chapel Hill
 This 9-week Summer Research Experiences for Undergraduates (REU) program at immerses students in cutting-edge research at the intersection of networks, distributed systems, machine learning, cybersecurity, and emerging cyberinfrastructure applications. Leveraging the NSF FABRIC research instrument—a nationwide testbed for advanced networking and systems research—students gain hands-on experience with technologies such as in-band telemetry, P4 and FPGA-based networking, ML-driven cybersecurity, TCP congestion control, AI-assisted medical imaging, and federated learning.
 Required Skills: Proficiency in Python, basic understanding of computer systems, fundamental networking concepts, and familiarity with distributed or cloud computing.
 Preferred Skills: Hands-on experience with cloud platforms (AWS, Azure, GCP), testbeds, experimental infrastructures, distributed computing, distributed applications, network emulation/virtualization platforms, or empirical systems research; familiarity with version control (Git), Linux/Unix, or debugging tools; prior research or open-source experience; and interest in multidisciplinary collaboration and new tools/infrastructure.
-Deadline to Apply: TBD for 2027
+Deadline to Apply: March 5, 2027
 Apply
 Purdue Summer Research Experience in Structural and Computational Biology and Biophysics
 This 10-week summer undergraduate research program will bridge this education gap by establishing a framework that integrates research projects aimed at studying the structure and function of macromolecules with in-depth workshops designed to provide theoretical and practical training in contemporary structural biology techniques and biophysical methods. The goal is that each trainee will leave the program with a solid foundation and understanding of the various structural biology methods regardless of the expertise within their host lab.
@@ -156,6 +167,7 @@ Bermuda Institute of Ocean Sciences &#8211; Arizona State University
 This is a semester long research experience. An REU internship at BIOS is a great way for U.S. undergraduate students to gain the experience necessary to embark on graduate studies or careers in science. BIOS has National Science Foundation Research Experiences for Undergraduates (REU) funding to support undergraduate student researchers at BIOS during the fall semester. Participants will conduct research projects under the expert mentorship of BIOS scientists.
 Throughout the semester, participants will give oral and virtual poster presentations that outline their research topic, experimental methods and results and attend a series of professional development workshops and seminars hosted by BIOS faculty. In addition, they will provide a project report at the end of the program. Schedule and weather permitting, all participants will be offered an exciting opportunity to join an oceanographic research cruise aboard R/V Atlantic Explorer . They will also have the option to enjoy field and boat excursions to learn about Bermuda&#8217;s history, flora and fauna.
 Deadline to Apply: TBD for 2027
+online applications open in late January / early February 2027 (subject to the renewal of National Science Foundation grant funding).
 Apply
 Discipline Based Educational Research at UC San Diego
 Curious about how college students learn STEM (science, technology, engineering, mathematics) and experience STEM classes? Do you want to know whether we can change STEM classes to be inclusive of students with diverse backgrounds and experiences? Do you desire research experience? If so, VERSA may be a good summer research program for you. Applications are welcome from students pursuing any STEM discipline OR in education OR social science
@@ -194,12 +206,6 @@ Minimum GPA: 3.0
 Citizenship Requirements: US Citizens
 Deadline to Apply: TBD for 2027
 Apply
-University of Denver
-The NSF REU Site offers a 9-week paid summer research experience for undergraduate students to explore innovative solutions for the energy systems that power tomorrow’s smart cities. Hosted at the University of Denver (DU), the program provides hands-on research opportunities in renewable energy, power systems, AI applications, electrified transportation, and sustainable urban infrastructure.
-Levels: Freshmen, Sophomore, Junior
-Citizenship Requirements: US Citizens, Permanent Residents
-Deadline to Apply: March 3rd, 2027
-Apply
 James Madison University Chemistry REU program
 The Department of Chemistry and Biochemistry at JMU hosts an REU site that integrates Deaf, hearing and sign language interpreting students in chemical research.
 Participants include Deaf and hard-of-hearing (D/HH) students, first-generation college students, primarily from institutions with limited research infrastructure. In addition, American Sign Language (ASL) interpreting students are immersed in the Science community, expanding the pool of interpreters who are comfortable in a STEM setting. Through the REU, both Deaf and hearing participants learn together, removing communication barriers in the scientific research environment, fostering cultural awareness, and growing a more inclusive scientific community.
@@ -213,13 +219,13 @@ Engineering majors of all disciplines are encouraged to apply
 Levels: Freshmen, Sophomores, Juniors and non-graduating Seniors
 Minimum GPA: 3.0
 Citizenship Requirements: US Citizens
-Deadline to Apply: TBD for 2027
+Deadline to Apply: January 3, 2027
 Apply
 University of Denver
 The NSF REU Site offers a 9-week paid summer research experience for undergraduate students to explore innovative solutions for the energy systems that power tomorrow’s smart cities. Hosted at the University of Denver (DU), the program provides hands-on research opportunities in renewable energy, power systems, AI applications, electrified transportation, and sustainable urban infrastructure.
 Levels: Freshmen, Sophomore, Junior
 Citizenship Requirements: US Citizens, Permanent Residents
-Deadline to Apply: March 3, 2027
+Deadline to Apply: March 1, 2027
 Apply
 James Madison University Chemistry REU program
 The Department of Chemistry and Biochemistry at JMU hosts an REU site that integrates Deaf, hearing and sign language interpreting students in chemical research.
@@ -854,33 +860,49 @@ Minimum GPA: 3.0
 Citizenship Requirements: US Citizens &amp; Permanent Residents
 Deadline to Apply: January 26, 2026 11:59 pm ET.
 Apply
+University of Nebraska-Lincoln REU: Beneficial Insects and Integrated Plant-Insect Research and Extension Experiences
+Description
+Students will engage in research and extension opportunities focused on interactions between insects in agroecosystems including pollinators (bees, butterflies), pest management (e.g., natural enemies, stored grain, and emerging pests), vectors transmitting disease to animals (mosquitoes, ticks) and plants (mites), and biological indicators (aquatic insects) of the quality of our environmental surroundings.
+The goal of this program is to: (1) nurture skills and interest in science by, (2) develop students&#8217; ability to effectively communicate science through expert mentorship and hands-on experiences, (3) foster skills in developing extension education materials including the innovative use of technology to reach broad audiences, and (4) significantly impact the career decisions of scholars by providing academic research experiences and field trips to businesses and organizations engaged in research and extension with a focus on insects that affect food production and plant health.
+Levels: Freshmen, Sophomore, Junior, Senior (not Graduating)
+Citizenship Requirements: US Citizens
+Deadline to Apply: March 1, 2027
+Apply
+University of Nebraska-Lincoln REU: Fostering the Next Generation of Inclusive Agricultural and Natural Resources Professionals through Experiential Learning
+Description
+The goal of this program is to prepare students with both knowledge and skills necessary to address the grand challenges of food production and the environment. Participating students will conduct a summer experiential internship related to their career interests and goals, choosing from a variety of programs in the applied plant, soil, and environmental sciences available through a network of collaborators. The students will also work with their program peers and a team of faculty mentors to engage in activities related to teamwork, decision making, systems thinking, and translating their summer work into learning objects for science literacy.
+The stipend is $6000 for the summer.
+Levels: Freshmen, Sophomore, Junior, Senior (not Graduating)
+Citizenship Requirements: US Citizens
+Deadline to Apply: March 1, 2027
+Apply
 REU Site: Research Experiences for Undergraduates in Chemical Assembly at the University of Nebraska
 Our program in chemical assembly covers a range of projects extending from the interaction of laser light with perovskites, the isolation of antimicrobial molecules from cell culture, to covalent inhibition of enzymes at allosteric sites. The REU students have the potential to be involved in innovations in the areas of RNA-protein interactions, quantum computing, materials, and many others.
 Chemical assembly is also strongly allied with environment-friendly technologies in which fewer atoms are wasted during the manufacturing process. The focus of this training program is that curiosity drives basic research. The participants will progress from undergraduate textbook learning to discovering and solving challenging research problems. Students will develop skills in communicating their research to scientists (ACS Meeting abstract, poster presentations) and will learn about careers in industry (through field trips) and academia (graduate admissions workshop) and will be trained on state-of-the-art instruments and scientific authorship ethics.
 Levels Freshmen, Sophomores, Juniors &amp; Seniors
 Citizen US Citizen &amp; Permanent Residents
-Deadline to Apply: March 1, 2026
+Deadline to Apply: March 1, 2027
 Apply
 University of Nebraska-Lincoln
 Harnessing beneficial bacteria to control plant diseases
 In this REU students will investigate beneficial bacteria that produce antimicrobials against bacterial and fungal pathogens.
 Levels: Freshmen, Sophomore, Junior, Senior (not Graduating)
 Citizenship Requirements: US Citizens
-Deadline to Apply: March 1, 2026
+Deadline to Apply: March 1, 2027
 Apply
 University of Nebraska-Lincoln
 Undergraduate Research Opportunities in Biomedical Engineering Devices
 The Biomedical Engineering REU is designed to provide independent research experience for undergraduate students, broaden participant knowledge of opportunities in academia, industry and national laboratories, and introduce participants to interdisciplinary research in biomedical devices.
 Levels: Juniors, Senior (not Graduating)
 Citizenship Requirements: US Citizens
-Deadline to Apply: March 1, 2026
+Deadline to Apply: March 1, 2027
 Apply
 University of Nebraska-Lincoln
 Leveraging Engineering Education Research for U.S. Workforce Development
 The Engineering Education REU program offers students a unique opportunity to explore the intersection of engineering, education, and workforce development. This immersive summer experience places students within active research teams to investigate how engineering education shapes the future U.S. workforce.
-Levels:Freshmen, Sophomore, Junior, Senior (not Graduating)
+Levels: Freshmen, Sophomore, Junior, Senior (not Graduating)
 Citizenship Requirements: US Citizens
-Deadline to Apply: March 1, 2026
+Deadline to Apply: March 1, 2027
 Apply
 University of Nebraska-Lincoln
 National Nanotechnology Coordinated Infrastructure
@@ -888,13 +910,13 @@ NNF offers a 10-week summer fellowship that provides undergraduate students with
 At the end of the Summer, students will also be expected to present their research at the UNL SRP, and the NNCI REU convocation, which will be held at the University of California San Diego. The trip to San Diego will be covered by the NCMN.
 Levels: Freshmen, Sophomore, Junior, Senior (not Graduating)
 Citizenship Requirements: US Citizens
-Deadline to Apply: March 1, 2026
+Deadline to Apply: March 1, 2027
 Apply
 University of Nebraska-Lincoln
 Immersive research experiences in Plant Pathology to inspire emerging scientists,
 Levels:Freshmen, Sophomore, Junior, Senior (not Graduating)
 Citizenship Requirements: US Citizens
-Deadline to Apply: March 1, 2026
+Deadline to Apply: March 1, 2027
 Apply
 University of Nebraska-Lincoln
 Sustainability and Resilience of Civil and Environmental Infrastructure in Rural Areas
@@ -908,14 +930,14 @@ USREV: Undergraduate Summer Research Experience in Virology,
 The Nebraska Center for Virology (NCV) faculty research challenging topics addressing problems of epidemic proportions facing mankind including AIDS and HIV replication and pathogenesis, herpesvirus latency and cancer, human papilloma virus and cancers, and chlorellavirus biology.
 Levels: Freshmen, Sophomore, Junior, Senior (not Graduating)
 Citizenship Requirements: US Citizens
-Deadline to Apply: March 1, 2026
+Deadline to Apply: March 1, 2027
 Apply
 Growing Up STEM: An REU program in discipline-based education research at North Dakota State University
 We are excited to announce a NINTH summer of undergraduate research in discipline-based education at North Dakota State University . Growing up STEM is for any undergraduate interested in exploring the learning and teaching of STEM at the undergraduate level. Join us for an immersive, 10-week summer research experience. Potential projects are diverse and interdisciplinary. Our program includes on-campus housing, a $5000 stipend, mentoring by some of the best researchers in DBER, and a cohort experience like no other.
 Levels: Freshmen, Sophomore, Junior, and Non-Graduating Seniors
 Citizenship Requirements: US Citizens &amp; Permanent Residents
 Minimum GPA: No Minimum GPA
-Deadline to Apply: February 2, 2026
+Deadline to Apply: February 19, 2027
 Apply
 University of North Dakota
 Spend your summer working alongside UND faculty and students on interdisciplinary summer research projects at the intersection of chemistry, chemical engineering, and atmospheric sciences. Participants will also receive training in science communication and community outreach
@@ -924,13 +946,7 @@ first generation college students; student from tribal colleges and other primar
 Levels: Freshmen, Sophomore, Junior, and Non-Graduating Seniors
 Citizenship Requirements: US Citizens &amp; Permanent Residents
 Minimum GPA: No Minimum GPA
-Deadline to Apply: March 31, 2026
-Apply
-The Center for Emergent Materials is looking for undergraduates majoring in physics, materials science, chemistry, or electrical/computer engineering to apply to their 10-week virtual program for summer 2026.
-Levels Freshmen, Sophomores, Juniors &amp; Seniors
-Citizen US Citizen &amp; Permanent Residents
-Minimum GPA not specified
-Deadline to Apply: February 15, 2026
+Deadline to Apply: March 31, 2027
 Apply
 National Weather Center REU, University of Oklahoma
 This exciting summer research program that pairs undergraduate students with research mentors to conduct a project in the wide-ranging meteorology, climate, radar engineering, geography, environmental sustainability, and interdisciplinary topics being researched here. Our mentors come from all of the University of Oklahoma&#8217;s Atmospheric and Geographic Sciences , as well as related organizations in and around the University Research Campus.
@@ -938,14 +954,14 @@ Students are paid a stipend, have free housing, a travel allowance to/from Norma
 Levels Freshmen, Sophomores, Juniors &amp; Seniors
 Citizen US Citizen &amp; Permanent Residents
 Minimum GPA not specified
-Deadline to Apply: Midnight Central Time on February 2, 2026
+Deadline to Apply: January 24, 2027
 Apply
 Ole Miss Physical Chemistry Summer Research Program
 This National Science Program Funded program offers directed research opportunities during the summer to high school, undergraduate, and graduate students. Participants will learn how design, synthesis, and characterization work together. Students will be a part of a student cohort through social activities to help promote chemistry as a viable career option for undergraduate students.
 Levels Freshmen, Sophomores, Juniors &amp; Seniors
 Citizen US Citizen &amp; Permanent Residents
 Minimum GPA not specified
-Deadline to Apply: February 23, 2026
+Deadline to Apply: February 22, 2027
 Apply
 Ole Miss Nanoengineering Summer REU Program, University of Mississippi
 The main purpose of the Ole Miss Nanoengineering Summer REU program is to provide cutting-edge research opportunities for undergraduate students interested in furthering a career in STEM. Each student participant will receive a $6,000 stipend, a 10-week housing and meal plan, and additional travel assistance in an effort to break down any financial barriers in participating in this research experience.
@@ -987,48 +1003,48 @@ Students will receive classroom training in topics pertinent to the emerging fie
 Levels: Freshman, Sophomores, Juniors, and non-graduating seniors
 Minimum GPA: not specified
 Citizenship Requirements: US Citizens &amp; Permanent Residents
-Deadline to Apply: February 13, 2026
+Deadline to Apply: February 15, 2027
 Apply
 UNIVERSITY OF PENNSYLVANIA
 Materials Research Science and Engineering Center (MRSEC) , This experience for up to twenty students throughout colleges and universities in the United States. Students will work with a faculty member on a materials research project in chemistry, chemistry, physics, biochemistry, biophysics, materials science or engineering.
 Levels: Freshmen, Sophomores, Juniors and Seniors
 Citizenship Requirements: US Citizens &amp; Permanent Residents
 Minimum GPA: Not Specified
-Deadline to Apply: February 1, 2026
+Deadline to Apply: February 1, 2027
 Apply
 The MindCORE Initiative at the University of Pennsylvania offers a paid ten-week summer research program for undergraduate students from Penn (the Lila R. Gleitman Summer Fellowships) as well as for select students from other institutions. They seek a cohort of students from diverse backgrounds who are interested in interdisciplinary approaches to the study of the mind and brain. The program includes one week of workshop-style sessions with faculty as well as a short course in programming, followed by nine weeks of research experience in a MindCORE-affiliated faculty member’s lab. Participating faculty include researchers from Biology, Computer and Information Science, Linguistics, Neurology, Neuroscience, Psychiatry, and Psychology.
 Levels: Freshmen, Sophomores, Juniors and non-graduating Seniors
 Citizenship Requirements: US Citizens &amp; Permanent Residents
 Minimum GPA: Not Specified
-Deadline to Apply: January 11, 2026.
+Deadline to Apply: January 10, 2027.
 Apply
 PEPPERDINE
 Pepperdine University will host the Summer Undergraduate Research Program in Biology (SURB) developed specifically for students who are interested in pursuing a career in biological research, science education, environmental science, or biotechnology. Pepperdine biology faculty will work closely with selected students in diverse areas of biological research. Successful applicants will be provided a generous stipend, on-campus housing, a unit of biology research credit, funding for travel to Malibu, and a budget for the purchase of research supplies. The program will begin with a 14-day research orientation workshop. During the workshop, students will be introduced to varied research tools and techniques and will partner with a faculty member to develop a project idea for their summer research.
 Levels: Freshman, Sophomores, Juniors &amp; Non-graduating Seniors
 Minimum GPA: Not Specified
 Citizenship Requirements: US Citizens &amp; Permanent Residents
-Deadline: before 12:00 AM Midnight (EST) on Wednesday, February 18, 2026.
+Deadline to Apply: February 10, 2027
 Apply
 Princeton Center for Complex Materials, Princeton University
 The REU program provides opportunities for undergraduates to carry out research at the forefront of materials science and engineering. For 9 weeks the REU students work on projects under the guidance of faculty from the departments of Physics, Chemistry, Molecular Biology, Chemical Engineering, Electrical Engineering, Mechanical and Aerospace Engineering, and Civil and Environmental Engineering. The REU research projects are not special projects created for the undergraduate level, but rather are an integral part of current research of faculty associated with the Princeton Center for Complex Materials
 Levels: Freshmen, Sophomores, Juniors &amp; non-graduating Seniors.
 Citizen US Citizen &amp; Permanent Residents
 Minimum GPA: not specified
-Deadline to Apply: January 16, 2026
+Deadline to Apply: January 15, 2027
 Apply
 SUMMER UNDERGRADUATE RESEARCH FELLOWSHIP (SURF)
 “Engage in research this summer on Purdue’s West Lafayette, Indiana campus! SURF matches undergraduates with a faculty member and graduate student mentor who introduce them to the research tools used on the cutting edges of science, engineering, and technology. (Open to Purdue students and undergraduate students enrolled at U.S. colleges and universities”
 Levels: Freshman, Sophomores, Juniors &amp; Seniors
 Minimum GPA: 2.8
 Citizenship Requirements: US Citizens, Permanent Residents, International Citizens attending US institutions
-Deadline: January 15, 2026 (priority deadline, rolling after)
+Deadline: January 15, 2027 (priority deadline, rolling after)
 Apply
 CISTAR (Center for Innovative and Strategic Transformation of Alkane Resources) Research Experience for Undergraduates (REU) held at Purdue University, is an 11-week summer research internship program for undergraduates majoring in chemical engineering, chemistry, materials engineering, ceramic engineering or science, environmental science, or economic analysis.
 Levels: Freshman, Sophomores, Juniors &amp; Seniors
 Minimum GPA: 3
 Citizenship Requirements: US Citizens &amp; Permanent Residents
 Deadline: Check website
-Apply
+Aphttps://cistar.us/ewd/undergrad_overview/copy_of_research-experience-for-undergraduates-reu-programply
 Cal State University San Bernardino REU In Mathematics
 This program is an immersive research experience for students to be recruited nationally, with emphasis on recruitment from those institutions that have limited research opportunities for their students, and from populations underrepresented in STEM disciplines. This program takes place on-campus at CSUSB. After an intensive week-long introduction to the subjects, the participants choose to pursue research in Geometry or Knot Theory. Participants will receive a stipend, room and board and produce a journal-style paper, poster, and give a presentation on their results.
 Students who are underrepresented in mathematics are encouraged to apply.
@@ -1043,19 +1059,21 @@ The goals of the UF Scripps SURF program are to expose the next generation of sc
 Levels: Freshmen, Sophomore, Junior, Senior (not Graduating)
 Minimum GPA: 3.0
 Citizenship Requirements: US Citizens, Permanent Residents
-Deadline to Apply: February 1, 2026
+Deadline to Apply: February 1, 2027
 Apply
 University of Texas at Austin
 The Center for Dynamics and Control of Materials is offering a Research Experience for Undergraduates (REU)
 Students will have the opportunity to work directly with faculty on interdisciplinary materials research projects involving chemistry, physics, materials science, and engineering disciplines. In addition to the research, students will participate in an organized program of lectures, lunches with CDCM faculty, laboratory visits and a variety of recreational activities. T
 Levels: Freshmen, Sophomores, Juniors &amp; Non-Graduating Seniors
 Citizenship Requirements: US Citizens &amp; Permanent Residents
-Deadline to Apply: February 9, 2025 at 11:59 pm
+Deadline to Apply: February 2, 2027
 Apply
-The University of California San Diego MRSEC Research Experiences for Undergraduates (REU) program provides full-time summer undergraduate research opportunities at the forefront of materials science and engineering. Participants in our highly collaborative and interdisciplinary program, which focuses on predictive assemblies and engineered living materials , will be fully immersed in the research laboratories of the MRSEC faculty from 5 departments across campus (Chemistry and Biochemistry, Chemical Engineering, Molecular Biology, Nano Engineering, Physics), as they engage in projects with a focus in either or both experiment and theory.
+The University of California San Diego MRSEC Research Experiences for Undergraduates (REU) program provides full-time summer undergraduate research opportunities at the forefront of materials science and engineering. Participants in our highly collaborative and interdisciplinary program, which focuses on Quantum Metamaterials and Chemical Superlattices , will be fully immersed in the research laboratories of the MRSEC faculty from 4 departments across campus (Chemistry and Biochemistry, Molecular Biology, Chemical &amp; Nano Engineering, Physics), as they engage in projects with a focus in either or both experiment and theory.
+NSF-REU MRSEC students can expect to be: 1) exposed to the grand challenges in the field of materials science; 2) trained in computational, nanotechnological, and biological methods aimed at making new materials; and 3) provided mentoring and academic/professional development opportunities, including the potential to produce publishable research and participate in professional conferences.
 Freshmen, Sophomore, Junior, and non-graduating Seniors.
-Minimum GPA: Not specified Citizenship Requirements: US Citizens &amp; Permanent Residents
-Deadline to Apply: January 22, 2026
+Minimum GPA: Not specified
+Citizenship Requirements: US Citizens &amp; Permanent Residents
+Deadline to Apply: TBD for 2027
 Apply
 UC SAN DIEGO DESIGNING FOR SAFETY &amp; SAFETY BY DESIGN
 UC SAN DIEGO SUMMER TRAINING ACADEMY FOR RESEARCH SUCCESS (STARS)
@@ -1222,38 +1240,20 @@ Minimum GPA: 2,75
 Citizenship Requirements: US Citizens &amp; Permanent Residents
 Deadline to Apply: February 15, 2026
 Apply
-Undergraduate Summer Research Grant (USRG) Program at the College of Engineering
-The USRG program at Texas A&amp;M University provides an exciting and unique opportunity for undergraduate students to immerse themselves in research under the guidance of College of Engineering faculty, postdoctoral fellows and advanced graduate students.
-Levels: Freshmen, Sophomores, Juniors &amp; Seniors
-Minimum GPA: 3.25
-Citizenship Requirements: US Citizens &amp; Permanent Residents
-Deadline to Apply: February 16, 2026
-Apply
 UNIVERSITY OF TEXAS AT AUSTIN
 The Cyberinfrastructure (CI) Research for Social Change Research Experience for Undergraduates (REU) at Texas Advanced Computing Center is actively engaging 10 undergraduate students each summer for nine-weeks in solving real-world problems of national relevance, teaching them to not only be critical thinkers, but to be creative and reflective as well.
 Students gain skills in advanced programming and problem solving and use the CI to conduct cutting-edge research in engineering, science, and computational medicine. Research projects emphasize advanced computing as a tool to power discoveries that will impact social change for future generations.
 Levels: Freshmen, Sophomores, Juniors &amp; Non-Graduating Seniors
 Minimum GPA: Not Specified
 Citizenship Requirements: US Citizens &amp; Permanent Residents
-Deadline to Apply: April 1, 2026
+Deadline to Apply: April 1, 2027
 Apply
-US DEPARTMENT OF ENERGY SULI Program
-Summer internships at the DOE Labs including Ames Lab , Argonne National Lab , Brookhaven National Lab , Fermi National Lab , Lawrence Berkeley National Lab, Oak Ridge National Lab , Pacific Northwest National Lab , Princeton Plasma Physics Lab , Stanford Linear Accelerator Lab , Thomas Jefferson National Accelerator Facility
-Levels: Freshmen, Sophomores, Juniors, and Seniors and Recent graduates
-Minimum GPA: 3.0
-Citizenship Requirements: US Citizens &amp; Permanent Residents
-Deadline to Apply: January 7, 2026 5:00 PM ET
-Apply
-US DEPARTMENT OF ENERGY
-Community College Institute Program
-The Community College Internship (CCI) program seeks to encourage community college students to enter technical careers relevant to the DOE mission by providing technical training experiences at the DOE laboratories. Selected students participate as interns appointed at one of 16 participating DOE laboratories . They work on technologies or instrumentation projects or major research facilities supporting DOE’s mission, under the guidance of laboratory staff scientists or engineers.
-Deadline to Apply: : January 7, 2026 5 pm EST
-Apply
+UNIVERSITY OF WISCONSIN – MADISON
 The Integrated Research Experience for Undergraduates programs in Chemistry and Chemical and Biological Engineering, Chemical and Materials Engineering for Future Manufacturing, and Materials, provide students interested in chemical related sciences and engineering the opportunity to pursue summer research in three, themed summer programs. Together, participants in all three programs form a larger community of researchers
 Levels: Freshmen, Sophomores, Juniors, and non-graduating Seniors
 Minimum GPA: 3.0
 Citizenship Requirements: US Citizens &amp; Permanent Residents
-Deadline to Apply: February 15, 2026
+Deadline to Apply: February 10, 2027
 Apply
 UNIVERSITY OF WISCONSIN – MADISON
 REU in Astrophysics at the University of Wisconsin-Madison
@@ -1261,24 +1261,24 @@ The Astronomy Department and the Astrophysics group of the Physics Department wi
 We highly value diversity among our participants; women, members of under-represented minorities, and students from small colleges are all encouraged to apply. No prior research experience required.
 Levels: Freshmen, Sophomores, Juniors, Non-Graduating Seniors
 Minimum GPA: Not Specified
-Citizenship Requirements: US Citizens, Permanent Residents, DACA Eligible or undocumented students
-Deadline to Apply: February 15, 2026
+Citizenship Requirements: US Citizens, Permanent Residents
+Deadline to Apply: February 10, 2027
 Apply
 UNIVERSITY OF WISCONSIN – MADISON
 The Cellular and Molecular Biology of Stress Summer Research Program at University of Wisconsin–Madison provides immersive, full-time bioscience research and professional development for undergraduate students as they prepare for graduate school and research careers in biology.
 Levels: Freshmen, Sophomores, Juniors, Non-Graduating Seniors
 Citizenship Requirements: US Citizens &amp; Permanent Residents
 Minimum GPA: 3.0
-Deadline to Apply: February 15, 2026
+Deadline to Apply: February 10, 2027
 Apply
 The West Virginia University Astrophysics REU is a 10-week summer program for undergraduate student research, funded by the National Science Foundation (NSF). West Virginia University is proud to host a REU site focused on astrophysical research.
-Each student will be associated with a specific research project, where they will work closely with their faculty research mentor and other researchers. Students receive a $5,000 stipend, $300 in travel expenses, meals, and lodging.
+Each student will be associated with a specific research project, where they will work closely with their faculty research mentor and other researchers.
 Green Bank Observatory (GBO) . The GBO is the world’s largest steerable radio single dish and many research projects involve Green Bank Telescope data
 Students must be majoring in physics or astronomy undergraduate degree programs (baccalaureate or associate and part-time or full-time
 Levels: Freshmen, Sophomores, Juniors, and Seniors
 Minimum GPA: 2.8
 Citizenship Requirements: US Citizens &amp; Permanent Residents
-Deadline to Apply: February 2, 2026
+Deadline to Apply: TBD for 2027
 Apply
 Research in Behavioral Science at West Virginia University
 REU participants receive high-quality research experience and mentorship to prepare them for pursuing careers in behavior science or related fields. Through this project, we aim to foster interest and participation in experimental psychology and expand the diversity of skilled researchers in behavior science.
@@ -1286,7 +1286,7 @@ Ideal candidates are majoring in psychology or a related field.
 Levels: Freshmen, Sophomores, Juniors, and Seniors
 Minimum GPA: 2.8
 Citizenship Requirements: US Citizens &amp; Permanent Residents
-Deadline to Apply: February 17,2026 11:59 PM ET
+Deadline to Apply: February 15, 2027
 Apply
 Wake Forest University School of Medicine
 The Biomedical Engineering Department and Center for Biomedical Informatics offer several summer research opportunities focusing on Imaging and Mechanics-based Projects on Accidental Cases of Trauma (IMPACT) and other biomedical engineering and informatics topics. This 10 week summer research opportunity offers experiential training in an outstanding research environment with a highly talented academic team. Students selected for our program experience hands-on research training, mentorship and teamwork, professional development activities and scientific dissemination.

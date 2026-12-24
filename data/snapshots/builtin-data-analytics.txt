@@ -89,8 +89,8 @@ Internship
 Aerospace &#x2022; Hardware &#x2022; Information Technology &#x2022; Security &#x2022; Software &#x2022; Cybersecurity &#x2022; Defense
 Supports customer-focused special projects at BAE Systems under direct supervision, applying basic field knowledge and collaborating with cross-functional teams. The intern participates in the LEAP program, gaining exposure to aerospace and defense operations, career development, networking, and professional projects. The role is intended for an undergraduate student who has completed sophomore year and may continue part-time during the 2027–2028 academic year.
 New
-Track Smarter, Apply Better.
-Ditch the spreadsheets. Organize your job search with our free Application Tracker.
+Cut your apply time in half.
+Use our AI Assistant to automatically fill your job applications.
 Use For Free
 Citadel
 Quantitative Research Engineer - PhD Intern (US)
@@ -164,7 +164,7 @@ Data Visualization Tools Excel MS Office PowerPoint Reporting Platforms
 5
 ...
 ...
-43
+44
 Let Your Resume Do The Work
 Upload your resume to be matched with jobs you're a great fit for.
 All Filters

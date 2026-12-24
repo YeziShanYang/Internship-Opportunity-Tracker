@@ -32,7 +32,7 @@ San Francisco, California, United States Posted <age>
 Careers Engineering
 HR and Recruiting, Workforce and Employment
 Growth, 1–10 employees
-Python Artificial Intelligence Full Stack Development Ruby on Rails TypeScript JavaScript React.js
+React.js Artificial Intelligence Ruby on Rails TypeScript Full Stack Development Python JavaScript
 Apply
 Back to top
 Share these results

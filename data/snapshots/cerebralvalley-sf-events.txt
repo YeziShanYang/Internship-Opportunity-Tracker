@@ -14,26 +14,6 @@ Events
 Submit Event
 Sign In
 Discover
-Dec 23
-Milo’s AI Coffee Club
-Wed, Dec 23 · 8:30 AM PST
-The Grove Restaurant &amp; Bar
-Milo’s weekly AI coffee will feature practical tips, questions, tool recommendations, and project demos in a casual peer-to-peer discussion.
-Dec 23
-Personal AI Agents Builders Meetup # 8
-Wed, Dec 23 · 4:00 PM PST
-San Francisco, CA
-A selective meetup for personal AI agent builders will bring together people pushing the field forward to share ideas and learn from one another. Attendees must be 21 or older and bring valid ID.
-Dec 23
-Connecting with ai founders, VCs and angels
-Wed, Dec 23 · 6:00 PM PST
-San Francisco, CA
-Friendbanq AI founder will share the vision for the emerging AI-native social network, personal assistant, and superapp during a brief, informal meet-and-greet.
-Dec 23
-AI &amp; Tech Networking Event by Ascent Valley
-Wed, Dec 23 · 7:00 PM PST
-Toy Soldier
-AI builders, tech founders, and operators will compare product ideas, share practical ways to use AI, and explore potential collaborations.
 Dec 26
 Christmas Rooftop party | AI&amp;Robotics Industry Mixer, BBQ,hotpot,board game
 Sat, Dec 26 · 7:00 PM PST
@@ -59,11 +39,6 @@ Bay Area Voice AI Happy Hour: Paper Reading and Tech Share
 Thu, Dec 31 · 6:30 PM PST
 3200 Patrick Henry Dr suite 250
 Speech and audio AI researchers, engineers, and entrepreneurs will explore advances in ASR, TTS, and full-duplex systems through author-led paper discussions and hands-on demos. Builders will also share practical engineering lessons in a hybrid gathering hosted by Wei Chu of Olewave with Hacker Dojo.
-Dec 31
-Generative AI Social
-Thu, Dec 31 · 7:00 PM PST
-Panera Bread
-A relaxed conversation will explore generative AI applications, with attendees sharing what they’re building and comparing tools and models.
 Jan 2
 Breaking Models AI Security
 Sat, Jan 2 · 2:30 PM PST
@@ -114,3 +89,28 @@ AI and Data for Science
 Wed, Jan 6 · 4:30 PM PST
 Computing &amp; Data Science (CoDa) Building
 A weekly seminar will explore AI and data-driven methods across the sciences, with a different speaker each Wednesday from January 6 through June 2, 2027. Sessions will run from 4:30 to 5:30 p.m.
+Jan 6
+Bay Area Frontier Research Club | Theme TBD (dinner + research discussion at SignalFire)
+Wed, Jan 6 · 5:30 PM PST
+San Francisco, CA
+Frontier Research Club and SignalFire will host a technical AI research session featuring two talks, with presenters and topics to be announced. Researchers from frontier labs and universities, technical builders, founders, and investors will examine papers, methods, evaluation, and failure modes through focused presentations and extended discussion.
+Jan 6
+Retro Gaming with Voice AI: Build your own interactive fiction game
+Wed, Jan 6 · 6:00 PM PST
+505 Howard St
+This hands-on workshop will turn classic text adventures into voice-powered games, using speech-to-text, an LLM game master, and text-to-speech. Attendees will design worlds, puzzles, and characters, then demo their creations. A laptop is required.
+Jan 6
+SF In-Person Meeting
+Wed, Jan 6 · 6:00 PM PST
+San Francisco, CA
+Stop The AI Race organizers and supporters will review current projects, discuss the Anthropic hunger strike, and work in small groups to plan next steps. The evening will also include introductions and time for informal conversation.
+Jan 7
+Founder/VC Breakfast
+Thu, Jan 7 · 10:00 AM PST
+San Francisco, CA
+Founders, investors, and AI ecosystem leaders will gather for candid breakfast conversations and a panel on proving real customer traction beyond pilot projects. The discussion will feature venture professionals from Owl Ventures, TechThrive Ventures, Flex Capital, and 16|18 VC.
+Jan 7
+AI Security Meetup: LLM Jacking + Happy Hour
+Thu, Jan 7 · 3:00 PM PST
+525 Market St
+TrackIt, an AWS Premier Tier Partner, will demonstrate a live LLM-jacking attack and show how CloudTrail, CloudWatch, and AWS identity features can help detect misuse and trace agent actions to people. The session will also cover pairing security assessments with AWS Continuum continuous pen testing, followed by happy hour and networking.

@@ -62,7 +62,6 @@ opusclip
 periodic-labs
 perplexity
 phoebe-work
-phonely
 physicalintelligence
 plot
 pluralis-research
@@ -167,7 +166,6 @@ barnes	1L Summer Associate @ Research Triangle Park	Type=Intern; URL=https://job
 barnes	1L Summer Associate @ South Bend	Type=Intern; URL=https://jobs.ashbyhq.com/barnes/8ed5d9bd-eb07-48d7-89b2-04717c13240e
 barnes	1L Summer Associate @ Washington, D.C.	Type=FullTime; URL=https://jobs.ashbyhq.com/barnes/ba68eb20-0a57-4a82-a969-ab56c49adda5
 barnes	2027 BT RISE Internship - Human Resources @ Indianapolis	Type=FullTime; URL=https://jobs.ashbyhq.com/barnes/fe259ef2-8e4b-4d43-9c2f-b2fc147fbf3e
-barnes	2027 BT RISE Internship - Information Security @ Indianapolis	Type=Intern; URL=https://jobs.ashbyhq.com/barnes/c77ef2c2-6aeb-4350-9fd4-842931c14177
 barnes	2027 BT RISE Internship - Information Technology Data Intern @ Indianapolis	Type=FullTime; URL=https://jobs.ashbyhq.com/barnes/1881dbc0-846e-4805-968f-4e27d663f7b0
 barnes	2L Summer Associate @ Atlanta	Type=Intern; URL=https://jobs.ashbyhq.com/barnes/8fc414e8-b22d-40e7-9b87-b0d745c2e23d
 barnes	2L Summer Associate @ Boston	Type=Intern; URL=https://jobs.ashbyhq.com/barnes/a79aa283-79bd-4f8f-a7b0-e548ac6ad989
@@ -296,7 +294,6 @@ hadrian-automation	Data Science/ Data Engineer Intern @ Los Angeles, CA	Type=Int
 hadrian-automation	Robotics Engineer Intern @ Los Angeles, CA	Type=Intern; URL=https://jobs.ashbyhq.com/hadrian-automation/02e33109-08c5-4db7-8881-67294c172584
 hadrian-automation	Software Engineer Intern @ Los Angeles, CA	Type=Intern; URL=https://jobs.ashbyhq.com/hadrian-automation/2b0423c6-947d-4226-8d23-90743bd5e63e
 hadrian-automation	Strategy & Operations Intern @ Los Angeles, CA	Type=Intern; URL=https://jobs.ashbyhq.com/hadrian-automation/5925a75f-1022-4ea0-8564-9a5ebbbe9210
-helion	Computational Plasma Research Summer 2027 Intern @ Everett, WA	Type=Intern; URL=https://jobs.ashbyhq.com/helion/d2a1f8af-a310-44af-a5bc-c68816ebb7f6
 helion	Plasma Diagnostics Summer 2027 Intern @ Everett, WA	Type=Intern; URL=https://jobs.ashbyhq.com/helion/fdf8229e-34e4-45f2-b97e-57d056f46a31
 heliux	Software Engineer (Internship, Spring 2027) @ San Francisco, CA (HQ)	Type=Intern; URL=https://jobs.ashbyhq.com/heliux/c71c0650-b6f7-491f-b291-6b280f58ee9c
 heliux	Software Engineer (Internship, Summer 2027) @ San Francisco, CA (HQ)	Type=Intern; URL=https://jobs.ashbyhq.com/heliux/ff2b6f4b-00d0-4afe-b4f5-2dbf443409ef
@@ -335,8 +332,6 @@ perplexity	Internship - Search Backend Infra Engineer @ Belgrade	Type=FullTime; 
 perplexity	Internship - Search Machine Learning Engineer @ Belgrade	Type=FullTime; URL=https://jobs.ashbyhq.com/Perplexity/9246cf02-26fd-4ae8-90c5-639c6e85e9e2
 perplexity	Member of Technical Staff (New Grad) @ San Francisco	Type=FullTime; URL=https://jobs.ashbyhq.com/Perplexity/5a4cec8b-5688-497c-a5ec-884f75d09511
 phoebe-work	Software Engineering Intern @ New York City	Type=Temporary; URL=https://jobs.ashbyhq.com/phoebe-work/1ffe3e63-2163-447e-a8b0-1fff8b87e0ca
-phonely	Content Marketing Intern @ San Francisco, California	Type=FullTime; URL=https://jobs.ashbyhq.com/phonely/060fbc8c-8392-41c2-8350-9b4e5b46ca61
-phonely	Software Engineer Intern @ San Francisco, California	Type=FullTime; URL=https://jobs.ashbyhq.com/phonely/c83696cb-ca3a-4a9d-9e87-bfcf4f79fef5
 physicalintelligence	Mechatronics Intern @ San Francisco	Type=FullTime; URL=https://jobs.ashbyhq.com/physicalintelligence/0bcf909e-b38b-4276-91a1-e55c4c56a33a
 physicalintelligence	Research Internships @ San Francisco	Type=Intern; URL=https://jobs.ashbyhq.com/physicalintelligence/f020ff1a-4b4c-4415-8434-2da5010a7076
 plot	Co-op -- Applied AI @ New York City	Type=FullTime; URL=https://jobs.ashbyhq.com/plot/5f8cfeaa-c368-480f-aaa5-de52452a63d0
@@ -437,6 +432,7 @@ the-exploration-company	Spring 2027 Internship (Engineering) @ Houston	Type=Inte
 the-exploration-company	Spring 2027 Internship (Software) @ Los Angeles	Type=Intern; URL=https://jobs.ashbyhq.com/the-exploration-company/e23f19f1-b5fa-408a-822c-c6c37631a2fe
 the-exploration-company	Summer 2027 Internship (Engineering) @ Houston	Type=Intern; URL=https://jobs.ashbyhq.com/the-exploration-company/2493c3ce-e861-4a66-97a1-df97ff016cd4
 the-exploration-company	Summer 2027 Internship (Software) @ Los Angeles	Type=Intern; URL=https://jobs.ashbyhq.com/the-exploration-company/86270058-8eec-4692-b49d-97ce59fd54ac
+the-exploration-company	TPS Intern @ Bordeaux	Type=Intern; URL=https://jobs.ashbyhq.com/the-exploration-company/6cd683c0-a3c6-45d6-becb-61d27512bde2
 uplane	AI Marketing Strategist Intern @ San Francisco	Type=FullTime; URL=https://jobs.ashbyhq.com/uplane/81f8563e-1159-4600-9167-99279b570e05
 vendelux	Data Intern @ New York, NY	Type=FullTime; URL=https://jobs.ashbyhq.com/Vendelux/ec44a794-9622-444e-a789-491fa12726dd
 vital-lyfe	Electrical Engineering Internship - Summer 2027 @ Los Angeles - Greater Area	Type=FullTime; URL=https://jobs.ashbyhq.com/vital-lyfe/e18ed2cd-2172-4971-8de0-c52a875b9fd0

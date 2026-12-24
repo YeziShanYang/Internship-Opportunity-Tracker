@@ -89,26 +89,26 @@ Who we&rsquo;re looking for : First-year students or sophomores pursuing a quant
 For more info:&nbsp; Analyst Early Experiences - AnalystEE@capitalone.com &nbsp;
 Check out the Students &amp; Grads event page to find info sessions on the programs and connect with the recruiting teams.
 ALL JOBS
-R243129
-Senior Software Engineer - Full Stack
-R1008094
-Staff Full-stack Engineer (Director IC) - Enterprise Data Platform
-R1007990
-Sr. Manager, Tech &amp; Cyber Risk | Retail Bank
-R1008056
-Security Engineer 4
-R1008092
-Sr. Manager, Sr. Counsel - Navigator Platform
-R1008069
-Manager, Full-stack Engineer
-R1007831
-Full-stack Engineer 4
-R1007828
-Full-stack Engineer 4
-R1007717
-Senior Manager, Full-stack Engineer
-R1007364
-Senior Manager, Business Development (In Store &amp; Card Linked Offers) - Capital One Ad Soluions (Remote)
+R247703
+Accounting, Audit and Tax Manager
+R1008085
+Senior Manager, Data Scientist
+R1007955
+AML Sr. Investigator I - Sanctions Escalations
+R1007707
+Cloud Engineer 4 (Managing Individual Contributor) - Core Technologies - AWS, Python, Gen AI Tooling
+R1008138
+Mobile Engineer 4 (iOS Engineer)
+R1007953
+AML Investigations Manager: List Screening Investigations (LSI)
+R1008080
+Compliance Advisor Sr. Manager, Auto Finance
+R1008146
+Manager, Project Manager- Brex Integration Management Office (IMO) - Strategic Engagement
+R1008144
+Underwriting Investment Research Analyst - FIG Investment Research Group
+R1007826
+Senior Manager, Full-stack Engineer - Card Tech
 View all of our available opportunities
 Related Content
 Find your match with our development programs
