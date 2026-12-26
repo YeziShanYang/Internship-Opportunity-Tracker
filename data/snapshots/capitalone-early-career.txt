@@ -89,6 +89,8 @@ Who we&rsquo;re looking for : First-year students or sophomores pursuing a quant
 For more info:&nbsp; Analyst Early Experiences - AnalystEE@capitalone.com &nbsp;
 Check out the Students &amp; Grads event page to find info sessions on the programs and connect with the recruiting teams.
 ALL JOBS
+R1002483
+Full-stack Engineer 5
 R1004243
 Full-stack Engineer 4 (Python, PySpark, AWS)
 R249605
@@ -107,8 +109,6 @@ R1008085
 Senior Manager, Data Scientist
 R1007955
 AML Sr. Investigator I - Sanctions Escalations
-R1007707
-Cloud Engineer 4 (Managing Individual Contributor) - Core Technologies - AWS, Python, Gen AI Tooling
 View all of our available opportunities
 Related Content
 Find your match with our development programs
