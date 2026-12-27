@@ -4,7 +4,7 @@ What is YHack?
 YHack is Yale's annual hackathon. Over one weekend, college students work in teams to build
 software and hardware projects, then present to judges for a chance to win fame and glory!
 1000 hackers
-$100K in prizes
+$150K in prizes
 See last year's projects
 Frequently asked questions
 Still have questions? Reach out to us at yhack@yhack.org
@@ -16,7 +16,8 @@ Still have questions? Reach out to us at yhack@yhack.org
 06 Where do I sleep during YHack? YHack is an overnight event, and we&#39;ll have a designated sleeping area available at the venue for participants who want to rest. We recommend bringing the essentials, such as a sleeping bag and pillow.
 07 What about hardware hacks? Yes, this hackathon will have a hardware track!
 08 Will travel be sponsored? Accepted participants will have the opportunity to apply for travel reimbursement. We expect to be able to support many participants traveling from the East Coast, with additional consideration given based on need or exceptional profiles.
-09 Interested in partnering with YHack? We would love to hear from you. Email yhack@yhack.org with a short note about your organization and we will follow up with sponsorship details.
+09 Interested in judging YHack? To register your interest, fill out our judging interest form .
+10 Interested in partnering with YHack? We would love to hear from you. Email yhack@yhack.org with a short note about your organization and we will follow up with sponsorship details.
 Partner, sponsor, or just say hi at
 yhack@yhack.org
 Instagram LinkedIn Code of Conduct

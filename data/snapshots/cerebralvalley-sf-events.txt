@@ -14,11 +14,6 @@ Events
 Submit Event
 Sign In
 Discover
-Dec 26
-Christmas Rooftop party | AI&amp;Robotics Industry Mixer, BBQ,hotpot,board game
-Sat, Dec 26 · 7:00 PM PST
-San Jose, CA
-An invite-only Christmas soirée will bring together AI researchers from Tesla, Meta, Google, and NVIDIA, alongside robotics founders, investors, and public-company executives for rooftop BBQ, hot pot, a gift exchange, and a spirited game of Mafia. The evening will pair lively conversation about AI and robotics with cocktails, games, and a late-night rooftop hangout.
 Dec 27
 Get paired with someone new
 Sun, Dec 27 · 2:00 PM PST
@@ -114,3 +109,8 @@ AI Security Meetup: LLM Jacking + Happy Hour
 Thu, Jan 7 · 3:00 PM PST
 525 Market St
 TrackIt, an AWS Premier Tier Partner, will demonstrate a live LLM-jacking attack and show how CloudTrail, CloudWatch, and AWS identity features can help detect misuse and trace agent actions to people. The session will also cover pairing security assessments with AWS Continuum continuous pen testing, followed by happy hour and networking.
+Jan 7
+DIY Bracelet &amp; Stress Ball Night for Women in AI
+Thu, Jan 7 · 6:00 PM PST
+San Francisco, CA
+Emergent, Women in AI, and VisibleBuilders will bring women across the AI ecosystem together for an evening of bracelet-making, squishy crunch-ball crafts, food, drinks, and friendly swaps. The hands-on event will welcome everyone from AI builders to the simply curious, with no crafting experience needed.
