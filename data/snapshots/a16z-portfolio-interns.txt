@@ -6,7 +6,7 @@ a16z
 Software Is Eating the World
 X LinkedIn Substack
 © 2026 Andreessen Horowitz . All Portfolio Jobs Companies Disclosures
-719 companies. 18,147 jobs. It’s time to build.
+719 companies. 18,135 jobs. It’s time to build.
 All Portfolio Jobs Jobs by Company a16z Jobs
 Filter jobs by role and more
 Roles
@@ -21,7 +21,7 @@ Internships only Remote options All jobs
 Salary Any
 Posted <age>
 Country:us Seed Venture Clear filters
-35 jobs
+33 jobs
 Heron Power
 Intern, Electronics Design Engineer (Fall 2027, Spring/Summer 2028)
 Scotts Valley, California, United States · Posted <age>
@@ -51,11 +51,6 @@ Exowatt
 Physical Systems &amp; AI Spring Intern (Austin)
 Austin, TX, Miami, FL · Posted <age>
 American Dynamism · Series A · 51–200 employees
-Apply Interested
-Amca
-Intern, Mechanical Engineering
-$28 – $30 per hour · El Segundo, California, United States · Posted <age>
-American Dynamism · Series B · 201–500 employees
 Apply Interested
 Cowboy Space Corporation
 Intern, Software Engineering, 2027
@@ -146,5 +141,10 @@ Ventrilo
 Software Engineer Intern
 Salary range USD 30 - 40 / hour · Palo Alto, CA · Posted <age>
 Enterprise, Infra · Seed · 2–10 employees
+Apply Interested
+Heron Power
+Intern, Automation Controls Engineer (Fall 2027)
+Scotts Valley, California, United States · Posted <age>
+American Dynamism · Series B · 51–200 employees
 Apply Interested
 Show more jobs

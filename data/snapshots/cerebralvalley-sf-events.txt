@@ -14,16 +14,6 @@ Events
 Submit Event
 Sign In
 Discover
-Dec 27
-Get paired with someone new
-Sun, Dec 27 · 2:00 PM PST
-Salesforce Park
-Attendees will be paired by shared platonic interests through an AI-powered matching service, then meet their match and choose an activity together. The event is powered by meets.chat, with support from Build Club, a collaborative AI community, and Bond AI, an in-person AI events community.
-Dec 27
-Breaking Models AI Security
-Sun, Dec 27 · 2:30 PM PST
-Hacker Dojo
-Breaking Models will unpack real attacks on AI models and agents, with practical defenses and possible live demos or hands-on exercises; the session topic will be announced closer to the date. This free, beginner-friendly meetup requires no ML background and features no vendor pitches.
 Dec 30
 Beyond Chatbots: Building AI Agents with Long-Term Memory
 Wed, Dec 30 · 3:30 PM PST
@@ -90,6 +80,11 @@ Wed, Jan 6 · 5:30 PM PST
 San Francisco, CA
 Frontier Research Club and SignalFire will host a technical AI research session featuring two talks, with presenters and topics to be announced. Researchers from frontier labs and universities, technical builders, founders, and investors will examine papers, methods, evaluation, and failure modes through focused presentations and extended discussion.
 Jan 6
+Bay Area Frontier Research Club #36 | The Intelligence Explosion: Autonomous AI Research &amp; RSI (dinner + research discussion @ SignalFire)
+Wed, Jan 6 · 5:30 PM PST
+San Francisco, CA
+This Frontier Research Club session will examine whether AI agents can automate AI research and what evidence supports recursive self-improvement, with two short talks on AI-assisted coding, experimentation, and model training. A curated research dinner series, it will center on critical discussion among attendees who have read the work.
+Jan 6
 Retro Gaming with Voice AI: Build your own interactive fiction game
 Wed, Jan 6 · 6:00 PM PST
 505 Howard St
@@ -114,3 +109,8 @@ DIY Bracelet &amp; Stress Ball Night for Women in AI
 Thu, Jan 7 · 6:00 PM PST
 San Francisco, CA
 Emergent, Women in AI, and VisibleBuilders will bring women across the AI ecosystem together for an evening of bracelet-making, squishy crunch-ball crafts, food, drinks, and friendly swaps. The hands-on event will welcome everyone from AI builders to the simply curious, with no crafting experience needed.
+Jan 7
+Bring Your Task: Free Hands-On AI Automation Workshop for Professionals, Founders and Business Owners
+Thu, Jan 7 · 6:00 PM PST
+AI Start Academy
+A free, hands-on 90-minute workshop will help professionals, founders, and business owners automate a real weekly task using tools like Claude, ChatGPT, and n8n, no coding experience required. Instructors Lex Mustafin, Sergei Zdorenko, and Kheir Lazaref will guide participants step by step, with an AI automation meetup and builder demos following the workshop.

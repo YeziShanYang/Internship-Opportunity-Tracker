@@ -62,12 +62,6 @@ https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl
 <timestamp>
 ID:2053
 Title:2027 Information Technology Summer Analyst (Equity Technology) - Hong Kong
-https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/2052-2027-Information-Technology-Summer-Analyst-Infrastructure-Hong-Kong/en-GB
-2027 Information Technology Summer Analyst (Infrastructure) - Hong Kong
-<timestamp>
-<timestamp>
-ID:2052
-Title:2027 Information Technology Summer Analyst (Infrastructure) - Hong Kong
 https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/2055-2027-Investment-Banking-Off-Cycle-Internship-Programme-London-Energy-March-start/en-GB
 2027 Investment Banking Off Cycle Internship Programme London - Energy (March start)
 <timestamp>
@@ -110,12 +104,6 @@ https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl
 <timestamp>
 ID:2013
 Title:2027 Investment Banking Off Cycle Internship Programme - Saudi Arabia, MENA (January - June)
-https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/2010-2027-Investment-Banking-Off-Cycle-Internship-Milan-Q1-February-Start/en-GB
-2027 Investment Banking Off-Cycle Internship – Milan (Q1) February Start
-<timestamp>
-<timestamp>
-ID:2010
-Title:2027 Investment Banking Off-Cycle Internship – Milan (Q1) February Start
 https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/1991-2027-Corporate-Technology-Summer-Internship-New-York-and-Jersey-City/en-GB
 2027 Corporate Technology Summer Internship – New York and Jersey City
 <timestamp>

@@ -1,8 +1,13 @@
-Careers — Solayer
+Senior Blockchain Engineer
+Skip to content Products Solayer Chain High-performance SVM L1 for real-time finance Solayer Cards Spend stablecoins anywhere Visa is accepted sSOL &amp; Native Staking Native SOL yield, powered by the Mega Validator sUSD U.S. Treasury-backed stablecoin
+Resources Build Build on Solayer Chain Documentation Learn more about Solayer Feature Logs Roadmap of new features Blog Updates and announcements Whitepaper Discover Solayer&#x27;s architecture
+Community Careers
 Products
+Solayer Chain Solayer Cards sSOL &amp; Native Staking sUSD
 Resources
-Community
-Careers
+Build Documentation Blog Feature Logs Whitepaper
+Community Careers
+Senior Blockchain Engineer
 CAREERS / SOLAYER LABS
 Senior Blockchain Engineer
 Senior Blockchain Engineer
@@ -28,48 +33,14 @@ APPLICATION CODE / SLBE
 Any applicant who is interested may submit resume w/code SLBE to: Jeff Liu, Solayer Labs Inc., 1825 S Grant St, San Mateo, CA 94402.
 Any applicant who is interested may submit resume w/code SLBE to: Jeff Liu, Solayer Labs Inc., 1825 S Grant St, San Mateo, CA 94402.
 Contact Name: Jeff Liu · Company: Solayer Labs Inc. · City: San Mateo · State: CA · Zip: 94402
-solayer
-Solayer is the hardware-accelerated blockchain, infinitely scaling the SVM to enable high-throughput, near-zero latency use cases.
+solayer Solayer is the hardware-accelerated blockchain, infinitely scaling the SVM to enable high-throughput, near-zero latency use cases.
 Products
-sSOL
-DeFi
-Card
-sUSD
-ECOSYSTEM
-Integrations
-Community
-Security
+sSOL DeFi Solayer Cards sUSD
+Ecosystem
+Integrations Community Security
 Resources
-Solayer 101
-Blog
-Docs
-OTHER
-Launch App
-Careers
-Developers
-©2025 Solayer · All Rights Reserved
-Privacy Policy
-Terms &amp; Condition
-solayer
-Solayer is the hardware-accelerated blockchain, infinitely scaling the SVM to enable high-throughput, near-zero latency use cases.
-Products
-sSOL
-DeFi
-Card
-sUSD
-ECOSYSTEM
-Integrations
-Community
-Security
-Resources
-Solayer 101
-Blog
-Docs
-OTHER
-Changelog
-Launch App
-Careers
-Developers
-©2025 Solayer · All Rights Reserved
-Privacy Policy
-Terms &amp; Condition
+Solayer 101 Blog Docs
+Other
+Launch App Careers Developers
+© 2025 Solayer · All Rights Reserved
+Privacy Policy Terms &amp; Condition
