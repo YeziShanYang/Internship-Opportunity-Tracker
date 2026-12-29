@@ -2,6 +2,12 @@ https://jefferies.tal.net/vx/mobile-0/appcentre-1/brand-4/candidate/jobboard/vac
 Campus Opportunities
 Jefferies
 <timestamp>
+https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/2072-2027-Investment-Banking-Graduate-Analyst-Hong-Kong/en-GB
+2027 Investment Banking Graduate Analyst - Hong Kong
+<timestamp>
+<timestamp>
+ID:2072
+Title:2027 Investment Banking Graduate Analyst - Hong Kong
 https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/2070-2027-Technology-Analyst-IB-Tech-Product-Manager/en-GB
 2027 Technology Analyst - IB Tech Product Manager
 <timestamp>
@@ -104,6 +110,12 @@ https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl
 <timestamp>
 ID:2013
 Title:2027 Investment Banking Off Cycle Internship Programme - Saudi Arabia, MENA (January - June)
+https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/2002-2027-Fixed-Income-Off-Cycle-Internship-Programme-Dubai-MENA-January-February-2027/en-GB
+2027 Fixed Income Off-Cycle Internship Programme - Dubai, MENA (January/February 2027)
+<timestamp>
+<timestamp>
+ID:2002
+Title:2027 Fixed Income Off-Cycle Internship Programme - Dubai, MENA (January/February 2027)
 https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/1991-2027-Corporate-Technology-Summer-Internship-New-York-and-Jersey-City/en-GB
 2027 Corporate Technology Summer Internship – New York and Jersey City
 <timestamp>
@@ -182,12 +194,6 @@ https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl
 <timestamp>
 ID:1769
 Title:2027 Investment Banking Off-Cycle Internship - Stockholm (Q1)
-https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/1838-2027-Investment-Banking-Off-Cycle-Internship-Programme-Dubai-MENA-January-June-2027/en-GB
-2027 Investment Banking Off Cycle Internship Programme - Dubai, MENA (January - June 2027)
-<timestamp>
-<timestamp>
-ID:1838
-Title:2027 Investment Banking Off Cycle Internship Programme - Dubai, MENA (January - June 2027)
 https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/1832-2027-Investment-Banking-Internship-Frankfurt-M-A-Q4/en-GB
 2027 Investment Banking Internship – Frankfurt, M&amp;A (Q4)
 <timestamp>
