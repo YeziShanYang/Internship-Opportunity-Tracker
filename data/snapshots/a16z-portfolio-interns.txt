@@ -6,7 +6,7 @@ a16z
 Software Is Eating the World
 X LinkedIn Substack
 © 2026 Andreessen Horowitz . All Portfolio Jobs Companies Disclosures
-719 companies. 18,041 jobs. It’s time to build.
+719 companies. 18,034 jobs. It’s time to build.
 All Portfolio Jobs Jobs by Company a16z Jobs
 Filter jobs by role and more
 Roles
@@ -21,7 +21,17 @@ Internships only Remote options All jobs
 Salary Any
 Posted <age>
 Country:us Seed Venture Clear filters
-35 jobs
+37 jobs
+Cowboy Space Corporation
+Legal Intern
+San Carlos, California, United States · Posted <age>
+American Dynamism · Series B · 51–200 employees
+Apply Interested
+Cowboy Space Corporation
+Supply Chain Intern
+Kent, Washington, United States · Posted <age>
+American Dynamism · Series B · 51–200 employees
+Apply Interested
 Heron Power
 Intern, Electronics Design Engineer (Fall 2027, Spring/Summer 2028)
 Scotts Valley, California, United States · Posted <age>
@@ -136,15 +146,5 @@ Pure
 Product Engineering Intern
 $6K - $10K / monthly · Los Angeles, CA, US, Remote (US) · Posted <age>
 Consumer · Series A · 2–10 employees
-Apply Interested
-Galadyne
-Fall Internship Application
-Austin, TX · Posted <age>
-American Dynamism · Pre-seed · 2–10 employees
-Apply Interested
-Ventrilo
-Software Engineer Intern
-Salary range USD 30 - 40 / hour · Palo Alto, CA · Posted <age>
-Enterprise, Infra · Seed · 2–10 employees
 Apply Interested
 Show more jobs
