@@ -35,6 +35,10 @@ matchgroup, woven-by-toyota, pivotal (lever).
   rule-out (two Brooks Running roles were printed as open and as "juniors and above").
 - Role titles no longer land in the Company column, and "more › #LI-DNI" is stripped.
 
+**Housekeeping.** #111 merged: Workday ids written `_Req-004119` now match across lists.
+Its optional sample script was dropped from the architecture notes; a paid job-data API
+is not something the tracker will use. Test count updated.
+
 **Open questions for later passes.** DC Water's "Water Infrastructure" interns and Imerys'
 "Engineering Intern" are labeled data/AI and kept at B; Rocket Lab's "Spacecraft
 Operations" is labeled software. All three look out of field. Castleton's "Operations &

@@ -194,7 +194,7 @@ Postings built for first- and second-years go in their own block above the table
 | Digests delivered | Every day from 2026-09-06 to 2026-11-18, 74 days |
 | Cost | Median $0.19 a day over 64 digests (2026-09-16 to 11-18), range $0.007 to $0.30, $11.18 in total |
 | Classifier labels | 23 of 27 held-out postings with all three labels right, 25 of 27 in the expected tier ([`tests/eval/`](tests/eval/), 109 hand-labeled postings in all) |
-| Tests | 479, of which 6 skip without an API key |
+| Tests | 480, of which 6 skip without an API key |
 | Code | About 13,000 lines across 56 modules, plus 7,500 lines of tests |
 | Runtime | Median 21 minutes on the Actions runner (13 to 31 over the last 30 runs), almost all of it `gather` |
 
