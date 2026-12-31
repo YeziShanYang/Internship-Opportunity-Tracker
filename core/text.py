@@ -55,6 +55,7 @@ _UUID = re.compile(
 # only part two sites agree on: the tenant path segment differs between the employer's
 # own board and an aggregator's copy of the link.
 _REQUISITION = re.compile(r"_(R-?\d{3,})\b", re.IGNORECASE)
+_WORKDAY_REQ = re.compile(r"_(REQ-\d{3,})\b", re.IGNORECASE)
 _NUMERIC_ID = re.compile(r"^\d{5,}$")
 # Greenhouse's embed puts the job id in a query parameter on the employer's own domain:
 # HRT links "hudsonrivertrading.com/careers/job/?gh_jid=8222414", which is job 8222414
@@ -104,6 +105,8 @@ def posting_identities(*texts: str) -> frozenset[str]:
                 found.add(f"{host}:{uuid.group(0).lower()}")
                 continue
             requisition = _REQUISITION.search(path)
+            if not requisition and host.endswith(".myworkdayjobs.com"):
+                requisition = _WORKDAY_REQ.search(path.split("?", 1)[0].split("#", 1)[0])
             if requisition:
                 found.add(f"{host}:{requisition.group(1).upper()}")
                 continue

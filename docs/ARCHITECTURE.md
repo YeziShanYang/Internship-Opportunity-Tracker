@@ -479,3 +479,19 @@ properties of the live repo, and the digest history and `git log` are the eviden
 Cross-source dedupe *was* on this list and is now built: `process.suppress` groups rows
 on `core.text.posting_identities` and keeps one. See the README for why the identity has
 to come from the link rather than the title.
+
+For an optional check on fresh links, run this from the project root. It looks
+for Workday requisitions in a free US sample from The [Jobs API](https://thejobsapi.com/).
+The sample rotates daily and may have no Workday links. Nothing enters the watchlist.
+
+```python
+import httpx
+from core.text import posting_identities
+
+page = httpx.get("https://api.thejobsapi.com/v1/demo/jobs",
+                 params={"title": "product manager", "limit": 100}, timeout=15)
+page.raise_for_status()
+for job in page.json()["jobs"]:
+    if job["source"] == "workday":
+        print(job["title"], posting_identities(job["url"]))
+```
