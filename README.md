@@ -86,19 +86,19 @@ Files worth reading, roughly in order:
 4. [`classify.py`](classify.py): the model call and the nine rules its prompt enforces.
 5. [`deliver/urgency.py`](deliver/urgency.py): ranking, and what goes at the top of the
    digest.
-6. [`data/`](data/): the database. 369 programs, 279 sources, the board lists behind the
+6. [`data/`](data/): the database. 369 programs, 278 sources, the board lists behind the
    three bulk sources, and a snapshot per source, committed every run.
 7. [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md): the long version, with every failure
    mode, its cost, and why the fix looks the way it does.
 
 ### Sources
 
-- Aggregators (12): someone else's curated list, like the SimplifyJobs internship repo.
+- Aggregators (11): someone else's curated list, like the SimplifyJobs internship repo.
   They list postings later than employers' own boards, but they cover firms the
   watchlist doesn't name. 16 VC portfolio boards do the same for startups, and a company
   is on Sequoia's or Khosla's board only because the firm invested in it.
 - A named employer's whole board, filtered here. 99 through an ATS API (Greenhouse,
-  Workday, Ashby, Lever, Phenom, Eightfold), 356 small employers' boards in bulk, and
+  Workday, Ashby, Lever, Phenom, Eightfold), 420 small employers' boards in bulk, and
   firms on no public ATS (Hudson River Trading, Headlands, Renaissance) as page text.
 - A specific program's own page: Jane Street FTTP, IMC Launchpad, MIT Pokerbots.
 
@@ -187,14 +187,14 @@ Postings built for first- and second-years go in their own block above the table
 
 | Measure | Value |
 |:---|:---|
-| Sources | 279: 267 fetched, plus 12 that block automation and are checked by hand |
-| Breakdown | 99 ATS boards, 152 watched pages (16 of them VC portfolio boards), 12 aggregator repos, 3 bulk sources covering 356 small employers' boards, the NSF REU feed, and the 12 manual ones |
+| Sources | 278: 265 fetched, plus 13 that block automation or have gone quiet and are checked by hand |
+| Breakdown | 99 ATS boards, 151 watched pages (16 of them VC portfolio boards), 11 aggregator repos, 3 bulk sources covering 420 small employers' boards, the NSF REU feed, and the 13 manual ones |
 | Read each morning | About 33,000 job-board postings, cut to student roles and diffed against 116 board snapshots and 153 page snapshots |
 | Programs in the database | 369 |
 | Digests delivered | Every day from 2026-09-06 to 2026-11-18, 74 days |
 | Cost | Median $0.19 a day over 64 digests (2026-09-16 to 11-18), range $0.007 to $0.30, $11.18 in total |
 | Classifier labels | 23 of 27 held-out postings with all three labels right, 25 of 27 in the expected tier ([`tests/eval/`](tests/eval/), 109 hand-labeled postings in all) |
-| Tests | 470, of which 6 skip without an API key |
+| Tests | 479, of which 6 skip without an API key |
 | Code | About 13,000 lines across 56 modules, plus 7,500 lines of tests |
 | Runtime | Median 21 minutes on the Actions runner (13 to 31 over the last 30 runs), almost all of it `gather` |
 
@@ -283,7 +283,9 @@ Other measurements:
   answering "is this firm quant?" instead of the question asked.
 - Requests always use the tracker's own User-Agent. Citadel refuses it and is checked
   by hand. Workday's Cloudflare check blocks `httpx` but lets `urllib` through under the
-  same User-Agent, and Workday requests now go through `urllib`.
+  same User-Agent, and Workday requests now go through `urllib`. Since mid-December it
+  refuses most `urllib` description requests too, so only postings not seen before are
+  asked for.
 - The job is scheduled at midnight Pacific because GitHub starts scheduled runs hours
   late (7 to 10 hours in November).
 
@@ -418,6 +420,7 @@ Source reliability by kind, from committed history (no network):
 
 ```bash
 .venv/bin/python run.py sources --days 30
+.venv/bin/python run.py mine owner/repo --follow   # unwatched employer boards behind a public list
 ```
 
 Classifier score against the labeled postings (about 110 model calls):

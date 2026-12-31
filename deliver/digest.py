@@ -218,6 +218,13 @@ def _split_company_and_position(judgment: models.Judgment) -> tuple[str, str]:
         return _unlink(linked.group(1)).strip(), _unlink(linked.group(2)).strip()
 
     position = _unlink(position)
+    title, at, _place = position.rpartition(" @ ")
+    if at and title.lower().startswith(company.lower()):
+        # The model handed the role back as the programme, which printed the role in the
+        # Company column and left "@ Stamford, CT" as the position.
+        employer = judgment.employer_name or change.program_name
+        if employer and not title.lower().startswith(employer.lower()):
+            return employer, position
     if company and position.lower().startswith(company.lower()):
         position = position[len(company):].lstrip(" -–—:·,").strip()
         # What is left of a page-text key is the bare change count, "(2 added, 0

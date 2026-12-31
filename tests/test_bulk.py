@@ -81,5 +81,28 @@ class BulkTests(unittest.TestCase):
         self.assertEqual([c.key.split(" @ ")[0] for c in ordinary], ["Quant Trading Intern"])
 
 
+class EmptyBoardTests(unittest.TestCase):
+    """One Greenhouse board that emptied: broken at first, believed once it holds."""
+
+    PREVIOUS = "# sections\nQuant\n# rows\nQuant\tQuant Intern @ NYC\tURL=https://x/1\n"
+
+    def _assess(self, payload, failures="2", kind="wrong-shape"):
+        source = {"source_id": "w", "method": "greenhouse", "url": "w",
+                  "consecutive_failures": failures, "last_error_kind": kind}
+        return parse_ats.assess(source, fetched(payload), self.PREVIOUS)
+
+    def test_a_stated_zero_is_accepted_on_the_third_morning_and_said_aloud(self):
+        empty = {"jobs": [], "meta": {"total": 0}}
+        self.assertFalse(self._assess(empty, "1").ok)
+        self.assertFalse(self._assess(empty, "5", "timeout").ok)
+        accepted = self._assess(empty)
+        self.assertTrue(accepted.ok, accepted.error)
+        self.assertEqual([c.kind for c in accepted.changes], ["removed"])
+        self.assertIn("now its baseline", accepted.extra["accepted_shrink"])
+
+    def test_an_empty_answer_that_states_no_total_stays_a_failure(self):
+        self.assertFalse(self._assess({"jobs": []}).ok)
+
+
 if __name__ == "__main__":
     unittest.main()

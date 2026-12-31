@@ -28,7 +28,7 @@ from typing import Callable
 
 from core import models, paths
 from gather import ats, breaker, clients, github_readme, page
-from persist import artifacts
+from persist import artifacts, store
 
 GITHUB_CLIENT = "github"
 WEB_CLIENT = "web"
@@ -90,7 +90,8 @@ def fetch_one(
     elif method in ats.BULK:
         fetched = ats.fetch_bulk(source, client)
     else:
-        fetched = ats.fetch(source, client, wants_detail=wants_detail)
+        fetched = ats.fetch(source, client, wants_detail=wants_detail,
+                            snapshot=store.read_snapshot(source_id, ext="tsv") or "")
 
     attempt = fetched.attempt
     if attempt.source_id != source_id:

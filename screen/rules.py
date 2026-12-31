@@ -192,6 +192,12 @@ _OPEN_ENDED = re.compile(
 _GUARD_BEFORE, _GUARD_AFTER = 50, 75
 
 
+# The rules that read who may apply off the posting's own text. `classify` extends these
+# to another list's copy of the same posting when that copy could not be read.
+CLASS_YEAR_RULES = frozenset({
+    "graduation-window", "already-graduated", "advanced-standing", "graduate-only"})
+
+
 @dataclass(frozen=True)
 class Verdict:
     """A deterministic rule-out. There is no such thing as a deterministic rule-in."""

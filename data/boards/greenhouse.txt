@@ -6,10 +6,11 @@
 # 2026-11-13: hubspotstudents (404) replaced by hubspotjobs, HubSpot's main board.
 # 2026-11-13: added aidashinc, c3ascend, figureai, iex-interns, profluent, quantiq, roboforce, solutions (Cadence Solutions), stepstone from the discovery proposals, each with a US in-field student role that day.
 # 2026-11-13: added lilasciences, skildai-careers: VC-backed startups found through the portfolio boards, each with a US in-field student role that day.
+# 2026-12-31: removed amca, headoutcareers (board deleted, 404; no renamed slug found). Added 22 quant and small tech/AI employers found with `run.py mine` in public lists; ftandinternships is Stevens Capital Management, confidentialsportstradingfirm is Dime Line Trading, emergingtalent is Maven Securities, mw-tech-grad is Marshall Wace, echo is Kaon. isam and capstoneinvestmentadvisors had no US student role that day and are kept as quant firms.
+acadianassetmanagementllc
 advancedspace
 aechelontechnology
 aidashinc
-amca
 amperesand
 andurilindustries
 appian
@@ -24,10 +25,12 @@ betsson
 billiontoone
 botauto
 brevium
+bridgewatercampusrecruiting
 bti36021
 businessolverinvitationonly
 c3ascend
 c3iot
+capstoneinvestmentadvisors
 cartesiansystems
 chicagotradingcampus
 clarityinnovates
@@ -35,6 +38,8 @@ clerkie
 clockworksystems
 cloudflare
 coinbase
+confidentialsportstradingfirm
+courierhealth
 covar
 cresta
 cssmerge
@@ -49,7 +54,10 @@ dominodatalab
 doordashusa
 dropbox
 drwuniversityjobs
+echo
 emergentlabsinc
+emergingtalent
+engelhart
 enova
 eqtcorporation
 equipmentsharecom
@@ -63,8 +71,10 @@ figureai
 financialtimes33
 flyzipline
 formlabs
+forwardnetworks
 freeformfuturecorp
 fspco-op012325
+ftandinternships
 gallup
 gardacp
 garnerhealth
@@ -76,11 +86,11 @@ genscript
 gensyn
 ginkgobioworks
 gitai
+glydways
 goalhonduras
 graphcore-early-careers
 haigroup
 haizelabs
-headoutcareers
 hevenaerotech
 hpiq
 hrttalentcommunity
@@ -92,6 +102,7 @@ instead
 integra
 integrainterns
 internrecruiting
+isam
 iterrasolutions
 ixllearning
 jomboymedia
@@ -103,11 +114,14 @@ kodiak
 lilasciences
 lyft
 machindustries
+merqube
 meshopticaltechnologies
 mill
+moloco
 momentenergy
 morsecorpcoop
 muonspace
+mw-tech-grad
 nanopathinc
 nationallifeinsurancecompany
 neuralink
@@ -117,11 +131,13 @@ northmarq
 nuro
 olsson
 pacificfusion
+parallel
 pathai
 perpay
 phoenixcontact
 prizepicks
 profluent
+protagonist
 psiquantum
 quantiq
 queracomputinginc
@@ -137,18 +153,21 @@ roblox
 roboforce
 rocketlab
 rubrik
+ruggedrobotics
 sage49
 samayaai
 samsara
 scaleai
 scmaea
 seatgeek
+sesco
 sezzle
 sharkninjaoperatingllc
 shifttechnology
 singlestore
 skhynixmemorysolutionsamericainc
 skildai-careers
+snorkelai
 solutions
 spacex
 springboard
@@ -166,11 +185,13 @@ thenuclearcompany
 thinkacademyus
 tifin
 togetherai
+trillium
 trueanomalyinc
 truveta
 vardaspace
 veeamsoftware
 vercel
+veritiongroupllcinternships
 verkada
 viamrobotics
 vikingglobalinvestors

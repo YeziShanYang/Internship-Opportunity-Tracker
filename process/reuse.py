@@ -140,9 +140,19 @@ def index(rows: list[dict[str, str]], today: str, cycle: int,
             and (row.get("prompt_version") or "") == prompt_version}
 
 
-def employer_verdicts(usable: dict[str, dict[str, str]]) -> dict[str, dict[str, str]]:
+def employer_verdicts(
+    usable: dict[str, dict[str, str]],
+    employers: dict[str, dict[str, str]] | None = None,
+) -> dict[str, dict[str, str]]:
     """Employer -> a rule-out to reuse, for employers ruled out as non-tech firms and
-    never kept a posting at."""
+    never kept a posting at. An employer whose field was since corrected by hand in
+    data/employers.csv is left out: the verdict rested on the label that was wrong."""
+
+    def corrected(row: dict[str, str]) -> bool:
+        name = normalise_employer(row.get("employer_name") or row.get("employer") or "")
+        override = (employers or {}).get(name, {}).get("override_firm_field") or ""
+        return override not in ("", tiers.FIRM_NON_TECH)
+
     kept: set[str] = set()
     ruled: dict[str, dict[str, str]] = {}
     for row in usable.values():
@@ -150,7 +160,8 @@ def employer_verdicts(usable: dict[str, dict[str, str]]) -> dict[str, dict[str, 
         if row.get("relevant") == "true":
             kept.add(employer)
         elif row.get("ruled_out_by") == "value" and row.get("why") == tiers.OUT_NON_TECH:
-            ruled.setdefault(employer, row)
+            if not corrected(row):
+                ruled.setdefault(employer, row)
     return {employer: row for employer, row in ruled.items() if employer not in kept}
 
 

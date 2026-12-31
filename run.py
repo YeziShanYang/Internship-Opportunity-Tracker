@@ -9,6 +9,7 @@
     run.py classify               the model calls, and only the model calls
     run.py deliver                post the rendered digest, subject to the daily cap
     run.py sources [--days N]     reliability of each kind of source, from git history
+    run.py mine owner/repo ...    employer boards a public list links that are not watched
 
 The point of the verbs is not that anyone runs them one at a time every morning --
 `run.py all` does the whole thing in one process, so the Actions workflow keeps its
@@ -35,7 +36,15 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
         description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
     )
-    parser.add_argument("verb", choices=(*STAGES, "all", "sources"))
+    parser.add_argument("verb", choices=(*STAGES, "all", "sources", "mine"))
+    parser.add_argument(
+        "lists", nargs="*",
+        help="with `mine`: GitHub lists to read, as owner/repo or owner/repo/path/to/file.md",
+    )
+    parser.add_argument(
+        "--follow", action="store_true",
+        help="with `mine`: also open each employer site a list links and look for its board",
+    )
     parser.add_argument(
         "--dry-run",
         action="store_true",
@@ -70,6 +79,11 @@ def main(argv: list[str] | None = None) -> int:
     if args.verb == "sources":
         from jobs import source_report
         return source_report.run(args.days)
+    if args.verb == "mine":
+        from jobs import mine_lists
+        return mine_lists.run(args.lists, args.follow)
+    if args.lists:
+        parser.error(f"{args.verb} takes no list names")
 
     # Imported here rather than at module scope so `run.py --help` does not pay for
     # httpx, openpyxl and the provider SDKs.

@@ -743,6 +743,12 @@ def settle(
         if not judgment.employer_size:
             judgment.employer_size = tiers.size_label(
                 judgment.size_band, judgment.well_known)
+        firm = reuse.normalise_employer(judgment.employer_name or row_employer)
+        corrected = (employers or {}).get(firm, {}).get("override_firm_field")
+        if corrected and not judgment.relevant and judgment.why in tiers.GRID_RULE_OUTS:
+            # A reused answer the grid, not the model, ruled out, at an employer whose
+            # label was corrected by hand. Placed again under the corrected label.
+            judgment.relevant, judgment.ruled_out_by, judgment.why = True, "", ""
         if not judgment.relevant:
             continue
         tier, reason = tiers.place(judgment)
@@ -854,6 +860,29 @@ def classify(
         judgments.append(Judgment.from_screen(
             change, why=verdict.why, rule=verdict.rule, version=verdict.version))
 
+    # Another list's copy of a posting ruled out just above, whose own text could not be
+    # read. On 2026-12-31 two Brooks Running roles were ruled out as "juniors and above"
+    # and printed as open from a second list, judged there on the title alone. A copy
+    # with text of its own is never settled this way, and neither is a posting any
+    # readable copy of which passed the screen: that may be a different opening.
+    def key_of(change: models.Change) -> str:
+        return reuse.posting_key(change, sources.get(change.source_id, {}))
+
+    passed = {key_of(change) for change in unsettled if posting_for(change)[0]}
+    gates = {key: j for j in judgments
+             if j.screen_rule in screen.CLASS_YEAR_RULES
+             and (key := key_of(j.change)) and key not in passed}
+    if gates:
+        unread, unsettled = unsettled, []
+        for change in unread:
+            gate = None if posting_for(change)[0] else gates.get(key_of(change))
+            if gate is None:
+                unsettled.append(change)
+            else:
+                judgments.append(Judgment.from_screen(
+                    change, why=gate.why, rule=gate.screen_rule,
+                    version=gate.screen_version))
+
     # The cap counts model calls, so it is applied after the screen and not before.
     # On 2026-10-03 it was applied to all 304 changes: 61 of the 250 slots went to rows
     # the screen then settled for free, and 54 rows reached the digest unverified while
@@ -866,7 +895,7 @@ def classify(
     to_model: list[models.Change] = unsettled
     if prior is not None:
         usable = reuse.index(prior, today, cycle, PROMPT_VERSION)
-        by_employer = reuse.employer_verdicts(usable)
+        by_employer = reuse.employer_verdicts(usable, employers)
         to_model = []
         for change in unsettled:
             source = sources.get(change.source_id, {})

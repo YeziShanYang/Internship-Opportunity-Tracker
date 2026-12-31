@@ -339,6 +339,11 @@ def posting_titles(lines: list[str]) -> list[str]:
 _CARD_ANCHOR = re.compile(r"^Location:|Posted <age>$|^<age> Saved$")
 
 
+# Text a VC portfolio board puts in front of a title: a "more" control, and LinkedIn's
+# do-not-index tag. Removed from the printed name only, so no snapshot line moves.
+_TITLE_PREFIX = re.compile(r"^(?:more\s*›\s*|#LI-\w+\s+)+", re.I)
+
+
 def new_postings(added: list[str], new: list[str]) -> list[str]:
     """What a job list gained, named the way the digest should print it.
 
@@ -355,6 +360,7 @@ def new_postings(added: list[str], new: list[str]) -> list[str]:
         above = new[max(0, index - 3):index]
         titled = posting_titles(above)
         names.append(titled[-1] if titled else " · ".join(above[-2:]))
+    names = [_TITLE_PREFIX.sub("", name) for name in names]
     return list(dict.fromkeys(name for name in names if name))
 
 

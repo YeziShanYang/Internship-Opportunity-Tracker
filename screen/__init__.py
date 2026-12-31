@@ -16,6 +16,7 @@ Measured against the 2026-09-12 run: 28 of the model's 40 rule-outs were reprodu
 with zero wrong rule-outs among the 37 it kept, so 36% of model calls disappear.
 """
 from screen.rules import (  # noqa: F401
+    CLASS_YEAR_RULES,
     EXCLUDING_YEARS,
     INCLUDING_YEARS,
     VERSION,

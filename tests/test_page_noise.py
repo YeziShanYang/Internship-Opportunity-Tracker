@@ -108,5 +108,11 @@ class SeasonRolloverTests(unittest.TestCase):
         self.assertEqual(parse_page.page_news(["2,027 jobs"], ["2,031 jobs"]), ([], []))
 
 
+    def test_a_portfolio_board_tag_is_not_part_of_the_posting_name(self):
+        added = ["more › #LI-DNI 2027 Summer Internship - NODA AI"]
+        self.assertEqual(parse_page.new_postings(added, added),
+                         ["2027 Summer Internship - NODA AI"])
+
+
 if __name__ == "__main__":
     unittest.main()

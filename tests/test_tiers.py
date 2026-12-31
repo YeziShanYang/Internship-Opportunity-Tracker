@@ -12,7 +12,8 @@ import unittest.mock
 import classify
 from core import clock, models
 from deliver import digest, urgency
-from process import tiers
+from enrich import bodies
+from process import reuse, tiers
 
 
 def judgment(firm="", role="", band="", well_known=False, key="ACME / Intern @ NYC",
@@ -238,6 +239,78 @@ class FirstRunCapTests(unittest.TestCase):
         self.assertEqual(self.calls, classify.MAX_CLASSIFICATIONS_PER_RUN)
         over = [j for j in judged.judgments if j.outcome == models.OVER_BUDGET]
         self.assertEqual(len(over), 300 - classify.MAX_CLASSIFICATIONS_PER_RUN)
+
+
+class CorrectedEmployerTests(unittest.TestCase):
+    """A firm label fixed by hand reaches the postings already ruled out under the old one."""
+
+    def setUp(self):
+        self.employers = {"wovenbytoyota": {
+            "employer": "wovenbytoyota", "name": "Woven by Toyota",
+            "firm_field": "other_industry", "size_band": "1000-10000", "well_known": "true",
+            "override_firm_field": "", "override_size": ""}}
+        self.stored = {"woven|software engineer": {
+            "key": "woven|software engineer", "relevant": "false", "ruled_out_by": "value",
+            "why": tiers.OUT_NON_TECH, "employer": "Woven", "employer_name": "Woven by Toyota",
+            "firm_field": "other_industry", "role_field": "swe"}}
+
+    def _settled(self):
+        row = models.Judgment(
+            change=models.Change(source_id="s", kind="added", key="Woven / Software Engineer Intern",
+                                 detail="d", change_id="1"),
+            outcome=models.REUSED, relevant=False, ruled_out_by="value", why=tiers.OUT_NON_TECH,
+            firm_field="other_industry", role_field="swe", employer_name="Woven by Toyota")
+        classify.settle([row], {}, self.employers, "2026-12-31")
+        return row
+
+    def test_a_reused_grid_rule_out_is_placed_again_with_the_corrected_label(self):
+        self.assertFalse(self._settled().relevant, "unchanged without a correction")
+        self.employers["wovenbytoyota"]["override_firm_field"] = "tech_or_finance"
+        row = self._settled()
+        self.assertTrue(row.relevant)
+        self.assertEqual((row.ruled_out_by, row.why), ("", ""))
+
+    def test_a_corrected_employer_no_longer_lends_its_rule_out(self):
+        self.assertIn("woven", reuse.employer_verdicts(self.stored, self.employers))
+        self.employers["wovenbytoyota"]["override_firm_field"] = "tech_or_finance"
+        self.assertEqual(reuse.employer_verdicts(self.stored, self.employers), {})
+
+
+class UnreadCopyTests(unittest.TestCase):
+    """The same posting on two lists, readable on one of them."""
+
+    KEY = "Brooks Running / AI & Data Innovation Intern @ Seattle, WA"
+    GATE = "Applicants must be a rising junior or senior."
+
+    def _judge(self, first_text, second_text):
+        changes = [models.Change(source_id=s, kind="added", key=self.KEY, detail="d", change_id=s)
+                   for s in ("list-a", "list-b")]
+        table = {c.change_id: bodies.PostingBody(change_id=c.change_id, text=t)
+                 for c, t in zip(changes, (first_text, second_text))}
+        with unittest.mock.patch.object(classify, "select_provider", lambda: None):
+            judged = classify.classify(changes, {}, table, None, prior=[])
+        return {j.change.change_id: j for j in judged.judgments}
+
+    def test_the_unread_copy_takes_the_class_year_rule_out(self):
+        got = self._judge(self.GATE, "")
+        self.assertFalse(got["list-a"].relevant)
+        self.assertFalse(got["list-b"].relevant)
+        self.assertEqual(got["list-b"].why, got["list-a"].why)
+
+    def test_a_copy_with_its_own_text_is_judged_on_it(self):
+        got = self._judge(self.GATE, "Open to any undergraduate student.")
+        self.assertFalse(got["list-a"].relevant)
+        self.assertTrue(got["list-b"].relevant)
+
+
+class RoleInTheCompanyColumnTests(unittest.TestCase):
+    def test_the_employer_is_printed_when_the_model_named_the_role(self):
+        row = judgment(key="Operations Leadership Program (Summer 2027 Start) @ Stamford, CT",
+                       source_id="castleton-workday", employer_name="Castleton Commodities",
+                       program_name="Operations Leadership Program (Summer 2027 Start)")
+        self.assertEqual(digest.company_and_position(row), (
+            "Castleton Commodities",
+            "Operations Leadership Program (Summer 2027 Start) @ Stamford, CT"))
 
 
 if __name__ == "__main__":

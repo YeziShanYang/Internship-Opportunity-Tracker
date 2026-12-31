@@ -3,12 +3,15 @@
 # listed at least one US undergraduate internship in the target fields that day.
 # Candidates came from employer boards linked by VC portfolio job boards and from a
 # Common Crawl-derived list of Greenhouse, Ashby and Lever boards. One slug per line.
+# 2026-12-31: added 7 quant and small tech/AI employers found with `run.py mine`. ansatzcapital had no internship open and is kept as a quant firm.
 CesiumAstro
+SimbeRobotics
 acceldata
 acronaviation
 advancedagrilytics
 ae-2
 anavationllc
+ansatzcapital
 azul
 bisnow
 certik
@@ -19,8 +22,11 @@ diversified-automation
 drivetrain
 dynamiccatholic
 ekimetrics
+field-ai
+futo-org
 hermeus
 hightechhigh
+humble-robotics
 ifm-us
 immuta
 kitware
@@ -33,12 +39,14 @@ palantir
 quantco-
 rigetti
 rivr
+rosaiclabs
 sep
 shieldai
 solopulseco
 standtogether
 tri
 tutorintelligence
+until
 veeva
 whiterabbit
 wintermute-trading

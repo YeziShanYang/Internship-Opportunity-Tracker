@@ -287,8 +287,10 @@ def _page_workday(client: httpx.Client, base: str) -> tuple[list[Any], list[dict
 
 
 def _fetch_workday(
-    client: httpx.Client, base: str, wants_detail: Callable[[dict], bool]
+    client: httpx.Client, base: str, wants_detail: Callable[[dict], bool],
+    snapshot: str = "",
 ) -> AtsFetch:
+    """`snapshot` is the board's committed snapshot, whose rows link each posting."""
     # A short pass is re-read once from the top, because the board moving under the
     # crawl is the ordinary cause. A board that is short twice running is refused.
     pages, listed, total, requests = _page_workday(client, base)
@@ -310,12 +312,20 @@ def _fetch_workday(
             "WORKDAY_MAX_DETAILS rather than letting this board go partial"
         )
 
+    # A description is read only for a row that changed, so a posting already in the
+    # snapshot does not need one. Asking for all of them every morning was about 200
+    # requests for the handful used, and since mid-December 2026 Cloudflare refuses most
+    # of them (HTTP 429, `cf-mitigated: challenge`, urllib included). A known posting
+    # whose title or place did change has its description fetched by `enrich`.
+    site = workday_site_url(base)
+    known = set(snapshot.split())
+    needed = [job for job in planned
+              if (path := job.get("externalPath")) and f"URL={site}{path}" not in known]
+
     details: dict[str, Any] = {}
     errors: list[str] = []
-    for job in planned:
-        path = job.get("externalPath") or ""
-        if not path:
-            continue
+    for job in needed:
+        path = job["externalPath"]
         # A missing description is not a failed board, but it is recorded: the row is
         # then judged on its title alone, which the digest has to be able to say.
         try:
@@ -333,7 +343,7 @@ def _fetch_workday(
             errors.append("not JSON")
     return AtsFetch(
         attempt=models.FetchAttempt(source_id="", ok=True, status=200, requests=requests),
-        pages=pages, details=details, listed=len(listed), planned=len(planned),
+        pages=pages, details=details, listed=len(listed), planned=len(needed),
         detail_errors=errors,
     )
 
@@ -545,10 +555,12 @@ def fetch(
     client: httpx.Client,
     *,
     wants_detail: Callable[[dict], bool] | None = None,
+    snapshot: str = "",
 ) -> AtsFetch:
     """Fetch one board. Never raises: a failure is a result, not an exception.
 
     `wants_detail` is Workday's plan predicate and is required for that method only.
+    `snapshot` is the board's committed snapshot, and only Workday reads it.
     """
     source_id = source["source_id"]
     method = (source.get("method") or "").strip()
@@ -570,7 +582,7 @@ def fetch(
 
     try:
         if method == WORKDAY:
-            result = _fetch_workday(client, slug.rstrip("/"), wants_detail)
+            result = _fetch_workday(client, slug.rstrip("/"), wants_detail, snapshot)
         elif method == PHENOM:
             result = _fetch_phenom(client, slug.rstrip("/"))
         elif method == EIGHTFOLD:

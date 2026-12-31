@@ -31,7 +31,7 @@ from dataclasses import replace
 from core import clock, models
 from gather import ats
 from core import text as coretext
-from process import snapshot
+from process import snapshot, source_types
 
 # Either signal is enough. See the module docstring for why neither alone suffices.
 #
@@ -516,6 +516,25 @@ def _report(filter_id: str, source_id: str, considered: int, removed: int,
         considered=considered, removed=removed, reason=reason, samples=samples)
 
 
+# How many mornings in a row a board has to state that it is empty before that is believed.
+EMPTY_ACCEPT_AFTER = 3
+
+
+def _emptied_for_real(source: dict[str, str], method: str, fetched: ats.AtsFetch) -> bool:
+    """True when Greenhouse has stated a total of zero EMPTY_ACCEPT_AFTER mornings running.
+
+    `meta.total` is the vendor saying the board exists and holds nothing, which a
+    malformed or refused response does not carry. Walleye's student board filled its last
+    role on 2026-12-03 and was reported blind for four weeks, because an empty board
+    could never become the baseline."""
+    if method != ats.GREENHOUSE or not fetched.pages:
+        return False
+    if (fetched.pages[0].get("meta") or {}).get("total") != 0:
+        return False
+    return (int(source.get("consecutive_failures") or 0) >= EMPTY_ACCEPT_AFTER - 1
+            and (source.get("last_error_kind") or "").strip() == source_types.WRONG_SHAPE)
+
+
 def assess(
     source: dict[str, str], fetched: ats.AtsFetch, previous: str | None
 ) -> models.SourceResult:
@@ -587,8 +606,9 @@ def assess(
     # a README restructure: HTTP 200, no exception, and "no open roles" indistinguishable
     # from "we have gone blind". Self-calibrating against yesterday rather than a
     # configured floor, so there is no constant to rot.
-    if (previous_snapshot is not None and previous_snapshot.rows
-            and not parsed and not pre_screened):
+    emptied = (previous_snapshot is not None and bool(previous_snapshot.rows)
+               and not parsed and not pre_screened)
+    if emptied and not _emptied_for_real(source, method, fetched):
         return models.SourceResult(
             source_id=source_id,
             ok=False,
@@ -604,6 +624,9 @@ def assess(
     extra = {
         "rows": len(current.rows),
         "postings": len(parsed) + pre_screened,
+        **({"accepted_shrink": f"the board has stated 0 open postings on "
+            f"{EMPTY_ACCEPT_AFTER} mornings or more in a row, so an empty board is now "
+            "its baseline"} if emptied else {}),
         "suppressed_not_student": len(not_student) + pre_screened,
         "suppressed_not_us": len(not_us),
     }

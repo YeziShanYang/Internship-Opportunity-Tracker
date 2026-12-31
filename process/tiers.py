@@ -83,6 +83,7 @@ REASON_ORDER = (FRESHMAN, DISCOVERY, TARGET_SMALL, TARGET_LARGE, TARGET_FIRM_SWE
 # RULED OUT reasons the grid prints, a few words each.
 OUT_NON_TECH = "non-tech employer"
 OUT_FIELD = "role outside target fields"
+GRID_RULE_OUTS = frozenset({OUT_NON_TECH, OUT_FIELD})
 
 
 def is_small(judgment: models.Judgment) -> bool:

@@ -125,7 +125,7 @@ class WorkdayDescriptionTests(unittest.TestCase):
     PATHS = ["/job/Chicago/Quant-Intern_R1", "/job/Chicago/Quant-Intern_R2",
              "/job/Chicago/Quant-Intern_R3", "/job/Chicago/Quant-Intern_R4"]
 
-    def _board(self, detail):
+    def _board(self, detail, snapshot=""):
         jobs = [{"externalPath": p, "title": f"Quant Trading Intern {i}",
                  "locationsText": "Chicago, IL"} for i, p in enumerate(self.PATHS)]
 
@@ -135,7 +135,7 @@ class WorkdayDescriptionTests(unittest.TestCase):
             return detail(request.url.path)
 
         client = httpx.Client(transport=httpx.MockTransport(handler))
-        return ats._fetch_workday(client, BASE, lambda job: True)
+        return ats._fetch_workday(client, BASE, lambda job: True, snapshot)
 
     def test_each_failed_description_records_its_cause(self):
         def detail(path):
@@ -203,6 +203,23 @@ class WorkdayDescriptionTests(unittest.TestCase):
             pages=[{"total": 0, "jobPostings": []}])
         self.assertEqual(json.loads(collect._encode_body("workday", fetched)),
                          {"pages": [{"total": 0, "jobPostings": []}], "details": {}})
+
+
+    def test_a_posting_already_in_the_snapshot_costs_no_request(self):
+        asked = []
+
+        def detail(path):
+            asked.append(path)
+            return httpx.Response(200, json={"jobPostingInfo": {"jobDescription": "x"}})
+
+        site = ats.workday_site_url(BASE)
+        # R1 is known. R2 is not, though a longer link that starts with it is.
+        snapshot = (f"(none)\tA\tURL={site}{self.PATHS[0]}\n"
+                    f"(none)\tB\tURL={site}{self.PATHS[1]}-1\n")
+        fetched = self._board(detail, snapshot)
+        self.assertEqual(len(asked), 3)
+        self.assertEqual(sorted(fetched.details), self.PATHS[1:])
+        self.assertEqual(fetched.planned, 3)
 
 
 if __name__ == "__main__":
