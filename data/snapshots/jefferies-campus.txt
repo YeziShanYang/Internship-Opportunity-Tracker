@@ -38,12 +38,6 @@ https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl
 <timestamp>
 ID:2066
 Title:2027 Tax Accounting Internship - New York
-https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/2060-2028-Equity-Sales-Trading-Quantitative-Summer-Analyst-New-York/en-GB
-2028 Equity Sales &amp; Trading Quantitative Summer Analyst - New York
-<timestamp>
-<timestamp>
-ID:2060
-Title:2028 Equity Sales &amp; Trading Quantitative Summer Analyst - New York
 https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/1858-2027-Investment-Banking-Analyst-Houston-Energy-Group-February-Start/en-GB
 2027 Investment Banking Analyst - Houston, Energy Group (February Start)
 <timestamp>

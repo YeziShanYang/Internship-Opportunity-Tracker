@@ -31,6 +31,19 @@ Save Job Alert
 Save Alert
 Maximum of 25 job preferences reached.
 Top Internship Software Engineer Jobs
+Optum
+Technology Development Program Internship
+<age> Saved
+In-Office
+Eden Prairie, MN, USA
+18-32 Hourly
+Internship
+18-32 Hourly
+Internship
+Artificial Intelligence &#x2022; Big Data &#x2022; Healthtech &#x2022; Information Technology &#x2022; Machine Learning &#x2022; Software &#x2022; Analytics
+Ten-week technology internship involving collaborative projects, mentoring, networking, presentations, and hands-on work with technology teams. Interns apply software, AI, machine learning, data analysis, automation, and cloud concepts to improve healthcare processes and user experiences. The program is designed to build technical skills and create a pipeline for future internships or full-time employment.
+Top Skills:
+.Net Agile Artificial Intelligence AWS C Continuous Delivery Git Git Google Cloud Platform Java Kanban Large Language Models Less Machine Learning Azure Python Safe Scrum SQL
 Ericsson
 AI and Automation Engineer Intern
 <age> Saved
@@ -79,6 +92,10 @@ Artificial Intelligence &#x2022; Big Data &#x2022; Cloud &#x2022; Information Te
 Software Engineering Interns will design and implement machine learning models, improve engineering workflow tools, develop security features, and research emerging technologies. Interns work full-time alongside experienced engineers on projects contributing to Rubrik’s data security and AI products. The role requires pursuing a computer science-related degree, proficiency in at least one programming language, and knowledge of algorithms, data structures, operating systems, concurrency, and distributed systems.
 Top Skills:
 C&#x2B;&#x2B; Distributed Systems Go Java JavaScript Machine Learning Objective-C Operating Systems Python
+New
+Track Smarter, Apply Better.
+Ditch the spreadsheets. Organize your job search with our free Application Tracker.
+Use For Free
 Realtor.com
 Summer 2027 Internship - Software Engineering Tracks
 <age> Saved
@@ -90,10 +107,6 @@ Big Data &#x2022; Real Estate &#x2022; Software
 Summer 2027 software engineering internship involving real-world technical projects, scalable systems, full-stack applications, and collaboration with engineering, data science, product, and UX teams. Interns participate in technical workshops, mentorship, networking, and community activities. Candidates should be pursuing a relevant bachelor's degree, graduating between December 2027 and June 2028, and available for 11 consecutive weeks. Strong foundations in AI, programming, algorithms, and system design are required.
 Top Skills:
 AI Machine Learning
-New
-Cut your apply time in half.
-Use our AI Assistant to automatically fill your job applications.
-Use For Free
 Air Space Intelligence
 Software Engineer Intern (Summer &#x27;27)
 <age> Saved
@@ -144,19 +157,6 @@ Artificial Intelligence &#x2022; Blockchain &#x2022; Fintech &#x2022; Financial 
 Build and ship internal HR applications, integrations, and AI-powered workflows during a 12-week internship. Own a scoped project end to end, from stakeholder discovery and technical design through testing and production delivery. Automate manual HR processes, make decisions across data modeling, APIs, application logic, and user interfaces, and measure impact through user feedback, time savings, error reduction, and adoption. Apply responsible AI practices, including output validation, sensitive-data protection, and human oversight.
 Top Skills:
 Api Integrations Generative Ai Large Language Models (Llms)
-Shield
-2027 Summer Intern - Hardware Test, Software Engineering #6342
-<age> Saved
-In-Office
-Seattle, WA, USA
-35-75 Hourly
-Internship
-35-75 Hourly
-Internship
-Aerospace &#x2022; Artificial Intelligence &#x2022; Machine Learning &#x2022; Robotics &#x2022; Software &#x2022; Defense Technology
-Develop perception software, data-processing tools, tests, and simulation features for autonomous systems. Analyze sensor data, evaluate computer vision and AI/ML models, build testing and visualization tools, investigate quality issues, document results, and collaborate with perception, autonomy, simulation, and test engineers.
-Top Skills:
-Ai/Ml Ardusim Bullet C&#x2B;&#x2B; Computer Vision Gazebo Isaac Sim Jsbsim Physx Python Sensor Fusion Simulation Software Vision-Language Models Vision-Language-Action Systems
 1
 2
 3
@@ -164,7 +164,7 @@ Ai/Ml Ardusim Bullet C&#x2B;&#x2B; Computer Vision Gazebo Isaac Sim Jsbsim Physx
 5
 ...
 ...
-74
+73
 Let Your Resume Do The Work
 Upload your resume to be matched with jobs you're a great fit for.
 All Filters

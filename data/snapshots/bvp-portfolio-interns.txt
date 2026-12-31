@@ -22,14 +22,24 @@ United States
 10-100 employees, 1-10 employees
 Internships only
 Clear filters
-5 jobs
+6 jobs
+Series A 10–100 employees AI Austin, Texas
+NODA AI is a venture-backed defense company focused on building algorithm superiority. We deeply understand that the introduction of novel autonomy brings a new generation of algorithmic warfare.
+While national security is our north star, we embrace diverse skillsets and are looking for exceptional teammates from all backgrounds. If you share our passion for solving seemingly impossible problems against all odds, check out our careers page at https://www.NodaIntelligence.ai/careers or email us at ContactUs@NodaIntelligence.ai
+more › #LI-DNI 2027 Summer Internship - NODA AI
+Always confirm salary details from the job posting.
+Salary range USD 28 - 34 / hour
+Remote Austin, Texas, United States Posted less than 1 day ago Early Career Opportunities!
+Department of State Research Export Controls Agent Systems Export Control Compliance Artificial Intelligence Department of Commerce National Security
+Apply
+All jobs at NODA AI
 Growth 10–100 employees AI Medical Devices Menlo Park, California Palo Alto, California
 Subtle Medical is a medical imaging software company. Our goal is to improve the quality, value, and accessibility of medical imaging by significantly reducing cost, imaging time, and radiation dose. We use the state-of-art proprietary deep learning AI algorithms to renovate the radiology workflow to deliver faster, safer and smarter imaging for imaging providers and the patients they serve.
 more › #LI-DNI Research Intern, AI
 Always confirm salary details from the job posting.
 Salary range USD 40 - 60 / hour
 USA Posted <age> Engineering
-PyTorch Artificial Intelligence Computer Vision Open Source Software Python Magnetic Resonance Imaging Research Imaging 3D Machine Learning
+PyTorch Research Python Open Source Software Machine Learning Imaging Computer Vision 3D Artificial Intelligence Magnetic Resonance Imaging
 Apply
 All jobs at Subtle Medical
 Series A 10–100 employees Energy Renewables &amp; Environment Livermore, California
@@ -38,27 +48,27 @@ more › #LI-DNI Summer 2027 Internship
 Always confirm salary details from the job posting.
 Salary range USD 40 - 45 / hour
 Livermore, California, United States Posted 30+ days ago Design and Engineering
-Access Control Automation Analytics Tools Diagnostics Matlab Python Classification Algorithms Optics Clearance Export Controls
+Optics Plasma Physics Diagnostics Classification Algorithms C/C++ Python Clearance Export Controls Analytics Tools Matlab
 Apply
 All jobs at Inertia
 Seed 10–100 employees AI Enterprise Software SaaS
 Unlock Wholesale Growth with AI
 #LI-DNI Strategy &amp; Operations Intern
 New York City, NY Posted 30+ days ago
-Voter Targeting/Outreach Artificial Intelligence Customer Satisfaction Strategic Partnerships Research Follow through SMB Market Research Customer Research Sales Process
+Research Customer Research Follow through Sales Process Customer Satisfaction SMB Market Research Artificial Intelligence Strategic Partnerships Voter Targeting/Outreach
 Apply
 All jobs at Overjoy
 Growth 10–100 employees Entertainment Events Services Music Austin, Texas
 GigFinesse is redefining live entertainment booking with our full-service talent booking platform and white-glove service. We make it easier than ever for hospitality venues, event planners, and live music venues to discover, book, and pay top-tier musicians, DJs, and comedians. We’ve expanded nationwide, streamlining event entertainment booking with our tech-driven, AI-powered platform that ensures seamless talent management. Backed by Bessemer Venture Partners, GigFinesse has been recognized in Forbes’ 30 Under 30 and Crain’s New York Business’ 20s in their 20s, solidifying our place as a leader in hospitality entertainment solutions and the live music industry.
 more › #LI-DNI Graphic Design Intern (Spring 2027)
 Remote Austin, Texas (Remote) Posted 30+ days ago Internships
-Graphic Design Visual Arts Entertainment Industry Music Spring
+Music Graphic Design Spring Visual Arts Entertainment Industry
 Apply
 #LI-DNI Sales Market Research Intern (Spring 2027)
 Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
 Similar jobs pay USD 45,000 - 55,000 / year
 Remote Austin, Texas (Remote) Posted 30+ days ago Internships
-Spring Market Research Marketing Communications Attention to Detail
+Marketing Communications Market Research Attention to Detail Spring
 Apply
 All jobs at GigFinesse
 Back to top

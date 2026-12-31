@@ -14,11 +14,6 @@ Events
 Submit Event
 Sign In
 Discover
-Dec 30
-Beyond Chatbots: Building AI Agents with Long-Term Memory
-Wed, Dec 30 · 3:30 PM PST
-1590 Bryant St
-The event will explore practical approaches to building AI agents with long-term memory, offering a focused look at a key challenge in agent design.
 Dec 31
 Bay Area Voice AI Happy Hour: Paper Reading and Tech Share
 Thu, Dec 31 · 6:30 PM PST
@@ -75,15 +70,15 @@ Wed, Jan 6 · 4:30 PM PST
 Computing &amp; Data Science (CoDa) Building
 A weekly seminar will explore AI and data-driven methods across the sciences, with a different speaker each Wednesday from January 6 through June 2, 2027. Sessions will run from 4:30 to 5:30 p.m.
 Jan 6
-Bay Area Frontier Research Club #36 | The Intelligence Explosion: Autonomous AI Research &amp; RSI (dinner + research discussion @ SignalFire)
-Wed, Jan 6 · 5:30 PM PST
-San Francisco, CA
-This Frontier Research Club session will examine whether AI agents can automate AI research and what evidence supports recursive self-improvement, with two short talks on AI-assisted coding, experimentation, and model training. A curated research dinner series, it will center on critical discussion among attendees who have read the work.
-Jan 6
 Bay Area Frontier Research Club | Theme TBD (dinner + research discussion at SignalFire)
 Wed, Jan 6 · 5:30 PM PST
 San Francisco, CA
 Frontier Research Club and SignalFire will host a technical AI research session featuring two talks, with presenters and topics to be announced. Researchers from frontier labs and universities, technical builders, founders, and investors will examine papers, methods, evaluation, and failure modes through focused presentations and extended discussion.
+Jan 6
+Bay Area Frontier Research Club #36 | The Intelligence Explosion: Autonomous AI Research &amp; RSI (dinner + research discussion @ SignalFire)
+Wed, Jan 6 · 5:30 PM PST
+San Francisco, CA
+This Frontier Research Club session will examine whether AI agents can automate AI research and what evidence supports recursive self-improvement, with two short talks on AI-assisted coding, experimentation, and model training. A curated research dinner series, it will center on critical discussion among attendees who have read the work.
 Jan 6
 Retro Gaming with Voice AI: Build your own interactive fiction game
 Wed, Jan 6 · 6:00 PM PST
@@ -105,12 +100,17 @@ Thu, Jan 7 · 3:00 PM PST
 525 Market St
 TrackIt, an AWS Premier Tier Partner, will demonstrate a live LLM-jacking attack and show how CloudTrail, CloudWatch, and AWS identity features can help detect misuse and trace agent actions to people. The session will also cover pairing security assessments with AWS Continuum continuous pen testing, followed by happy hour and networking.
 Jan 7
+Bring Your Task: Free Hands-On AI Automation Workshop for Professionals, Founders and Business Owners
+Thu, Jan 7 · 6:00 PM PST
+AI Start Academy
+A free, hands-on 90-minute workshop will help professionals, founders, and business owners automate a real weekly task using tools like Claude, ChatGPT, and n8n, no coding experience required. Instructors Lex Mustafin, Sergei Zdorenko, and Kheir Lazaref will guide participants step by step, with an AI automation meetup and builder demos following the workshop.
+Jan 7
 DIY Bracelet &amp; Stress Ball Night for Women in AI
 Thu, Jan 7 · 6:00 PM PST
 San Francisco, CA
 Emergent, Women in AI, and VisibleBuilders will bring women across the AI ecosystem together for an evening of bracelet-making, squishy crunch-ball crafts, food, drinks, and friendly swaps. The hands-on event will welcome everyone from AI builders to the simply curious, with no crafting experience needed.
 Jan 7
-Bring Your Task: Free Hands-On AI Automation Workshop for Professionals, Founders and Business Owners
+Agent-Led Growth Dinner No. 02: Getting Picked in 2027
 Thu, Jan 7 · 6:00 PM PST
-AI Start Academy
-A free, hands-on 90-minute workshop will help professionals, founders, and business owners automate a real weekly task using tools like Claude, ChatGPT, and n8n, no coding experience required. Instructors Lex Mustafin, Sergei Zdorenko, and Kheir Lazaref will guide participants step by step, with an AI automation meetup and builder demos following the workshop.
+San Francisco, CA
+The Agent-Led Growth Dinner will bring together Series A+ founders and growth leaders in devtools and B2B software to compare strategies for getting recommended and chosen by AI agents. Hosted by The Prompting Company with Rho, the off-the-record discussion will draw on research involving more than 11,000 AI shopping tests.
