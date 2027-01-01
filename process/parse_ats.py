@@ -800,7 +800,10 @@ def assess_bulk(
 
     # Re-parse what was rendered, so the diff sees exactly what is committed.
     current = snapshot.parse_snapshot(text)
-    changes = snapshot.diff_snapshots(source_id, previous_snapshot, current)
+    # A board's first rows arrive as postings naming their employer, so the "new section"
+    # line beside them only repeats the slug (23 of them on 2027-01-01).
+    changes = [c for c in snapshot.diff_snapshots(source_id, previous_snapshot, current)
+               if not (c.structural and c.key.startswith("new section: "))]
     board_of = {
         clock.change_id(source_id, row.identity): row.section
         for row in previous_snapshot.rows + current.rows

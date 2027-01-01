@@ -8,9 +8,9 @@ import unittest
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
 
 from core import models  # noqa: E402
-from deliver import health  # noqa: E402
+from deliver import digest, health  # noqa: E402
 from gather import ats  # noqa: E402
-from process import parse_ats  # noqa: E402
+from process import parse_ats, reuse  # noqa: E402
 
 SOURCE = {"source_id": "smallco-greenhouse", "method": "greenhouse_bulk", "url": "greenhouse.txt",
           "program_names": "Small-company boards (Greenhouse)"}
@@ -79,6 +79,33 @@ class BulkTests(unittest.TestCase):
         self.assertEqual(len(structural), 1)
         self.assertIn("rows changed at once", structural[0].key)
         self.assertEqual([c.key.split(" @ ")[0] for c in ordinary], ["Quant Trading Intern"])
+
+    def test_a_new_board_reports_its_postings_and_not_its_heading(self):
+        result = run(self.base.snapshot_text, board("acme", "Software Engineer Intern"),
+                     board("zeta", "Quant Research Intern"),
+                     board("trlm", "Trading Internship"))
+        self.assertEqual([c.key for c in result.changes], ["Trading Internship @ New York, NY"])
+
+    def test_two_firms_linking_their_own_domains_never_share_a_verdict(self):
+        keys = {reuse.posting_key(models.Change(
+            source_id="smallco-greenhouse", kind="added", program_name=firm, detail="",
+            key="Software Engineer Intern @ NYC", url=f"https://www.{firm}.com/apply/1"), SOURCE)
+            for firm in ("stripe", "ixl")}
+        self.assertEqual(keys, {"stripe|software engineer", "ixl|software engineer"})
+
+    def test_the_company_column_names_the_employer_whatever_the_model_calls_it(self):
+        def split(programme: str, employer: str, key: str) -> tuple[str, str]:
+            change = models.Change(source_id="smallco-lever", kind="added", key=key,
+                                   detail="", program_name="until")
+            return digest.company_and_position(models.Judgment.from_model(
+                change, program_name=programme, employer_name=employer))
+
+        key = "Robotics & Software Intern @ Bay Area"
+        self.assertEqual(split(key, "Until", key), ("Until", key))
+        self.assertEqual(split("Open Roles", "", key), ("until", key))
+        explorers = "Until Visionary Explorers @ San Francisco"
+        self.assertEqual(split("Until Visionary Explorers", "", explorers)[1],
+                         "Visionary Explorers @ San Francisco")
 
 
 class EmptyBoardTests(unittest.TestCase):

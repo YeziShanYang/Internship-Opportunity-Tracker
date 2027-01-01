@@ -6,6 +6,7 @@
 # 2026-11-13: removed arch.co, beaconsoftware, maximor, tilderesearch, twin-so (board deleted, 404; no renamed slug found).
 # 2026-11-13: added MaticRobots, axiommath, bridgeneurotech, dryft, formulary, genesis-molecular-ai, mistral.ai: VC-backed startups found through the portfolio boards, each with a US in-field student role that day.
 # 2026-12-31: removed brightstar-ai (board deleted, 404). Added 38 small AI and tech employers found with `run.py mine`, each with a US in-field student role that day; twin-so is back after its 2026-11-13 removal.
+# 2027-01-01: added 15 found with `run.py mine`. deeter-analytics is a small trading firm with no student role open; shield is Shield AI.
 Abridge
 AfterQuery
 Applied
@@ -17,6 +18,7 @@ Greenboard
 MaticRobots
 NorthwoodSpace
 Perchwell
+Relling
 Serval
 Sierra
 StandInsurance
@@ -33,6 +35,7 @@ apex-technology-inc
 applied
 architect
 astera
+astro-mechanica
 atalanta
 auctor
 axiommath
@@ -61,6 +64,7 @@ ctgt
 cylake-inc
 cyvl
 dandy
+deeter-analytics
 droyd
 dryft
 dyna-robotics
@@ -73,6 +77,7 @@ exa
 exegy
 fab2
 fable
+first-resonance
 formulary
 fundwell
 g2
@@ -83,13 +88,16 @@ graymatter-robotics
 gritt
 grow-therapy
 hadrian-automation
+handshake
 helion
 heliux
 hex
 horizon3ai
+hud
 human-computer-lab
 hypercubic
 ibotta
+illumio
 integrate
 interplay
 juicebox
@@ -142,10 +150,14 @@ quadrillion-labs
 qualified-health-pbc
 qumulo
 radiant-industries
+range
 realmalliance
 redwoodresearch
 reflect-orbital
+regent
+reliable-robotics
 replit
+rescale
 revel
 rhoda-ai
 rilla
@@ -156,12 +168,14 @@ scout-ai
 semgrep
 seqholdings
 serval
+shield
 sierra
 simular
 skydio
 sleeper
 solace
 spacial
+starfish-space-inc
 subtotal
 swarmaero
 sygaldry-technologies
@@ -176,6 +190,8 @@ valon
 valstad
 vendelux
 vital-lyfe
+wayve
+weave
 wincent
 winklevosscapital
 yotta

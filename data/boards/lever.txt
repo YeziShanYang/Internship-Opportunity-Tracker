@@ -4,6 +4,7 @@
 # Candidates came from employer boards linked by VC portfolio job boards and from a
 # Common Crawl-derived list of Greenhouse, Ashby and Lever boards. One slug per line.
 # 2026-12-31: added 7 quant and small tech/AI employers found with `run.py mine`. ansatzcapital had no internship open and is kept as a quant firm.
+# 2027-01-01: added 4 found with `run.py mine`, each with a US in-field internship that day.
 CesiumAstro
 SimbeRobotics
 acceldata
@@ -31,11 +32,14 @@ ifm-us
 immuta
 kitware
 layup
+loftorbital
 masterborn-2
+matchgroup
 musixmatch
 neighbor
 oneimpression
 palantir
+pivotal
 quantco-
 rigetti
 rivr
@@ -51,3 +55,4 @@ veeva
 whiterabbit
 wintermute-trading
 xcimer
+zoox

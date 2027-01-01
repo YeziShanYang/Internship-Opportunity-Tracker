@@ -86,8 +86,12 @@ def employer_and_title(change: models.Change, source: dict[str, str]) -> tuple[s
         employer, role = (part.strip() for part in key.split(" / ", 1))
     else:
         boards = coretext.ats_boards(change.posting_url, change.url)
+        # A bulk source's own label covers hundreds of employers. Keying on it gave every
+        # "Software Engineer Intern" linked from a firm's own domain one shared verdict.
+        own = ((change.program_name or "") if (source.get("method") or "").strip()
+               .endswith("_bulk") else "")
         employer = boards[0][1] if boards else (
-            source.get("program_names") or change.program_name or change.source_id)
+            own or source.get("program_names") or change.program_name or change.source_id)
         role = key
     head, sep, _place = role.rpartition(" @ ")
     return employer, (head if sep else role).strip()

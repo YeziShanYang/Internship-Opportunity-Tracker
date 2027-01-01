@@ -7,7 +7,9 @@
 # 2026-11-13: added aidashinc, c3ascend, figureai, iex-interns, profluent, quantiq, roboforce, solutions (Cadence Solutions), stepstone from the discovery proposals, each with a US in-field student role that day.
 # 2026-11-13: added lilasciences, skildai-careers: VC-backed startups found through the portfolio boards, each with a US in-field student role that day.
 # 2026-12-31: removed amca, headoutcareers (board deleted, 404; no renamed slug found). Added 22 quant and small tech/AI employers found with `run.py mine` in public lists; ftandinternships is Stevens Capital Management, confidentialsportstradingfirm is Dime Line Trading, emergingtalent is Maven Securities, mw-tech-grad is Marshall Wace, echo is Kaon. isam and capstoneinvestmentadvisors had no US student role that day and are kept as quant firms.
+# 2027-01-01: added 12. bridgewater89 (Bridgewater's main board), davinciderivatives (Da Vinci, Miami), gravitonresearchcapital and metabittechnologyllc (New York roles) are quant firms, kept whether or not a student role is open; the rest had a US in-field internship that day.
 acadianassetmanagementllc
+addepar1
 advancedspace
 aechelontechnology
 aidashinc
@@ -25,6 +27,7 @@ betsson
 billiontoone
 botauto
 brevium
+bridgewater89
 bridgewatercampusrecruiting
 bti36021
 businessolverinvitationonly
@@ -32,6 +35,7 @@ c3ascend
 c3iot
 capstoneinvestmentadvisors
 cartesiansystems
+castelioncorporation
 chicagotradingcampus
 clarityinnovates
 clerkie
@@ -47,6 +51,7 @@ ctccampusboard
 d2l
 databricks
 datadog
+davinciderivatives
 devtechnology
 divcowest
 docugami
@@ -75,6 +80,7 @@ forwardnetworks
 freeformfuturecorp
 fspco-op012325
 ftandinternships
+galaxydigitalservices
 gallup
 gardacp
 garnerhealth
@@ -88,7 +94,9 @@ ginkgobioworks
 gitai
 glydways
 goalhonduras
+gofundme
 graphcore-early-careers
+gravitonresearchcapital
 haigroup
 haizelabs
 hevenaerotech
@@ -102,6 +110,7 @@ instead
 integra
 integrainterns
 internrecruiting
+inversionspace
 isam
 iterrasolutions
 ixllearning
@@ -116,6 +125,7 @@ lyft
 machindustries
 merqube
 meshopticaltechnologies
+metabittechnologyllc
 mill
 moloco
 momentenergy
@@ -135,6 +145,7 @@ parallel
 pathai
 perpay
 phoenixcontact
+planetlabs
 prizepicks
 profluent
 protagonist
@@ -169,6 +180,7 @@ skhynixmemorysolutionsamericainc
 skildai-careers
 snorkelai
 solutions
+spacekinetic
 spacex
 springboard
 stepstone
@@ -179,6 +191,7 @@ tanium
 teads1
 tenstorrentuniversity
 testnisc
+thealleninstitute
 thebrattlegroup
 themjcos
 thenuclearcompany

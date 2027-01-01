@@ -219,12 +219,14 @@ def _split_company_and_position(judgment: models.Judgment) -> tuple[str, str]:
 
     position = _unlink(position)
     title, at, _place = position.rpartition(" @ ")
-    if at and title.lower().startswith(company.lower()):
-        # The model handed the role back as the programme, which printed the role in the
-        # Company column and left "@ Stamford, CT" as the position.
-        employer = judgment.employer_name or change.program_name
-        if employer and not title.lower().startswith(employer.lower()):
-            return employer, position
+    tracked = {n.strip().lower() for n in (change.program_name or "").split("|")}
+    if at and not change.structural and company.lower() not in tracked:
+        # A board row, and the model's programme is not one we track: it is the role, a
+        # page heading ("Open Roles") or a variant of the firm's name. The employer is a
+        # field of its own, and the board knows whose it is when the model does not say.
+        company = judgment.employer_name or change.program_name or company
+    if at and title.lower() == company.lower():
+        return company, position
     if company and position.lower().startswith(company.lower()):
         position = position[len(company):].lstrip(" -–—:·,").strip()
         # What is left of a page-text key is the bare change count, "(2 added, 0

@@ -98,7 +98,7 @@ Files worth reading, roughly in order:
   watchlist doesn't name. 16 VC portfolio boards do the same for startups, and a company
   is on Sequoia's or Khosla's board only because the firm invested in it.
 - A named employer's whole board, filtered here. 99 through an ATS API (Greenhouse,
-  Workday, Ashby, Lever, Phenom, Eightfold), 420 small employers' boards in bulk, and
+  Workday, Ashby, Lever, Phenom, Eightfold), 451 small employers' boards in bulk, and
   firms on no public ATS (Hudson River Trading, Headlands, Renaissance) as page text.
 - A specific program's own page: Jane Street FTTP, IMC Launchpad, MIT Pokerbots.
 
@@ -188,13 +188,13 @@ Postings built for first- and second-years go in their own block above the table
 | Measure | Value |
 |:---|:---|
 | Sources | 278: 265 fetched, plus 13 that block automation or have gone quiet and are checked by hand |
-| Breakdown | 99 ATS boards, 151 watched pages (16 of them VC portfolio boards), 11 aggregator repos, 3 bulk sources covering 420 small employers' boards, the NSF REU feed, and the 13 manual ones |
+| Breakdown | 99 ATS boards, 151 watched pages (16 of them VC portfolio boards), 11 aggregator repos, 3 bulk sources covering 451 small employers' boards, the NSF REU feed, and the 13 manual ones |
 | Read each morning | About 33,000 job-board postings, cut to student roles and diffed against 116 board snapshots and 153 page snapshots |
 | Programs in the database | 369 |
 | Digests delivered | Every day from 2026-09-06 to 2026-11-18, 74 days |
 | Cost | Median $0.19 a day over 64 digests (2026-09-16 to 11-18), range $0.007 to $0.30, $11.18 in total |
 | Classifier labels | 23 of 27 held-out postings with all three labels right, 25 of 27 in the expected tier ([`tests/eval/`](tests/eval/), 109 hand-labeled postings in all) |
-| Tests | 480, of which 6 skip without an API key |
+| Tests | 483, of which 6 skip without an API key |
 | Code | About 13,000 lines across 56 modules, plus 7,500 lines of tests |
 | Runtime | Median 21 minutes on the Actions runner (13 to 31 over the last 30 runs), almost all of it `gather` |
 
