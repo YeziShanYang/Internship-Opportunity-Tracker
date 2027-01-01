@@ -1104,7 +1104,7 @@ Website
 This site uses Akismet to reduce spam. Learn how your comment data is processed.
 Search for:
 Post Types
-Post&nbsp;(97)
+Post&nbsp;(98)
 Page&nbsp;(16)
 Categories
 Uncategorized&nbsp;(62)
@@ -1119,11 +1119,11 @@ Machine Learning&nbsp;(1)
 Professional Development&nbsp;(1)
 Programs outside the US&nbsp;(1)
 Year
+2027&nbsp;(1)
 2026&nbsp;(2)
 2025&nbsp;(3)
 2024&nbsp;(3)
 2023&nbsp;(11)
-2022&nbsp;(13)
 GDPR Cookie Banner
 We are using cookies to give you the best experience on our website.
 You can find out more about which cookies we are using or switch them off in settings .

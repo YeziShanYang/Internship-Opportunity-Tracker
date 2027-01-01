@@ -2,6 +2,18 @@ https://jefferies.tal.net/vx/mobile-0/appcentre-1/brand-4/candidate/jobboard/vac
 Campus Opportunities
 Jefferies
 <timestamp>
+https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/2076-2027-Business-Financial-Analyst-Richmond-Virginia/en-GB
+2027 Business Financial Analyst - Richmond, Virginia
+<timestamp>
+<timestamp>
+ID:2076
+Title:2027 Business Financial Analyst - Richmond, Virginia
+https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/2076-2027-Business-Financial-Analyst-Richmond-Virginia/en-GB
+2027 Business Financial Analyst - Richmond, Virginia
+<timestamp>
+<timestamp>
+ID:2076
+Title:2027 Business Financial Analyst - Richmond, Virginia
 https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/2072-2027-Investment-Banking-Graduate-Analyst-Hong-Kong/en-GB
 2027 Investment Banking Graduate Analyst - Hong Kong
 <timestamp>
@@ -38,12 +50,6 @@ https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl
 <timestamp>
 ID:2066
 Title:2027 Tax Accounting Internship - New York
-https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/1858-2027-Investment-Banking-Analyst-Houston-Energy-Group-February-Start/en-GB
-2027 Investment Banking Analyst - Houston, Energy Group (February Start)
-<timestamp>
-<timestamp>
-ID:1858
-Title:2027 Investment Banking Analyst - Houston, Energy Group (February Start)
 https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/2042-2028-Investment-Banking-Summer-Analyst-Program-Toronto/en-GB
 2028 Investment Banking Summer Analyst Program – Toronto
 <timestamp>
@@ -74,12 +80,6 @@ https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl
 <timestamp>
 ID:2023
 Title:2027 Investment Banking Off Cycle Internship Programme - London - Greek Country Coverage Team
-https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/1781-2026-Equity-Sales-Trading-Intern-Brazil/en-GB
-2026 Equity Sales Trading Intern - Brazil
-<timestamp>
-<timestamp>
-ID:1781
-Title:2026 Equity Sales Trading Intern - Brazil
 https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/2018-2027-Equities-Sales-Trading-Summer-Analyst-High-Touch-Trading-Hong-Kong/en-GB
 2027 Equities Sales &amp; Trading Summer Analyst – High Touch Trading – Hong Kong
 <timestamp>
@@ -200,18 +200,6 @@ https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl
 <timestamp>
 ID:1833
 Title:2027 Investment Banking Internship – Frankfurt, Equity Capital Markets (July / October Start Dates)
-https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/1821-2027-Investment-Banking-Off-Cycle-Internship-Programme-Paris-Generalist-Team-January-start/en-GB
-2027 Investment Banking Off-Cycle Internship Programme Paris - Generalist Team (January start)
-<timestamp>
-<timestamp>
-ID:1821
-Title:2027 Investment Banking Off-Cycle Internship Programme Paris - Generalist Team (January start)
-https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/1822-2027-Investment-Banking-Off-Cycle-Internship-Programme-Paris-Consumer-Team-January-start/en-GB
-2027 Investment Banking Off Cycle Internship Programme Paris – Consumer Team (January start)
-<timestamp>
-<timestamp>
-ID:1822
-Title:2027 Investment Banking Off Cycle Internship Programme Paris – Consumer Team (January start)
 https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/1816-2027-Summer-Analyst-Program-Investment-Banking-Japan/en-GB
 2027 Summer Analyst Program - Investment Banking - Japan
 <timestamp>

@@ -2,7 +2,7 @@ Jobs at Lightspeed Venture Partners Companies | Lightspeed Venture Partners
 Menu 01 About 02 Team 03 Companies 04 Founder Experience 05 Stories 06 Launch 07 Research Hub
 Faction Gaming LP Login Events Lighthouse Contact Portfolio Jobs
 Careers
-527 companies. 16,694 jobs.
+527 companies. 16,618 jobs.
 Jobs Companies
 Filter jobs by skills and more
 Roles
@@ -24,13 +24,11 @@ Powered by Consider
 Internships only
 Clear filters
 27 jobs
-#LI-DNI Normalyze Field Marketing Programs Intern
-Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
-Similar jobs pay USD 35,000 - 60,000 / year
-Sunnyvale, CA, United States of America, Toronto, Canada Posted <age>
+#LI-DNI Normalyze Talent Planning &amp; Intelligence Intern
+Sunnyvale, CA, United States of America Posted <age>
 Security
 10–100 employees
-Global Marketing B2B Direct Mail Attention to Detail Field Marketing Computer Security Lead Management Global Teams Project Management Artificial Intelligence
+Psychology Human Resources Decision-Making Data Visualization Research Computer Security Business Strategy Global Teams Artificial Intelligence Analytics
 Apply
 #LI-DNI JOOPITER Graphic Design Intern
 Always confirm salary details from the job posting.
@@ -39,7 +37,7 @@ New York City Posted <age>
 Marketing
 Luxury Goods &amp; Jewelry, Retail
 Growth, 10–100 employees
-Music Graphic Design Adobe Creative Cloud Attention to Detail Adobe InDesign Photoshop Digital Media Organization Skills Constructive Feedback Typography
+Adobe Creative Cloud Photoshop Adobe InDesign Attention to Detail Organization Skills Constructive Feedback Digital Media Graphic Design Illustrator Music
 Apply
 #LI-DNI Normalyze Corporate Communications Intern
 Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
@@ -47,13 +45,15 @@ Similar jobs pay USD 35,000 - 60,000 / year
 Sunnyvale, CA, United States of America Posted <age>
 Security
 10–100 employees
-B2B Research Databases Attention to Detail Public Relations English Corporate Communications Computer Security Portuguese Executive Communications
+Communications Planning Executive Communications Marketing Portuguese B2B Public Relations Journalism Research Computer Security Global Teams
 Apply
-#LI-DNI Normalyze Talent Planning &amp; Intelligence Intern
-Sunnyvale, CA, United States of America Posted <age>
+#LI-DNI Normalyze Field Marketing Programs Intern
+Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
+Similar jobs pay USD 35,000 - 60,000 / year
+Sunnyvale, CA, United States of America, Toronto, Canada Posted <age>
 Security
 10–100 employees
-Human Resources Business Strategy Research Decision-Making Computer Security Psychology Global Teams Analytics Data Visualization Artificial Intelligence
+Field Marketing Marketing Direct Mail B2B Lead Management Computer Security Global Teams Project Management Attention to Detail Artificial Intelligence
 Apply
 #LI-DNI Handshake Software Engineer Intern
 Always confirm salary details from the job posting.
@@ -62,7 +62,7 @@ San Francisco, California, United States Posted <age>
 Careers Engineering
 HR and Recruiting, Workforce and Employment
 Growth, 1–10 employees
-Ruby on Rails Python JavaScript TypeScript React.js Artificial Intelligence Full Stack Development
+Ruby on Rails JavaScript TypeScript Python React.js Artificial Intelligence Full Stack Development
 Apply
 #LI-DNI Normalyze Software Engineer Intern
 Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
@@ -70,7 +70,7 @@ Similar jobs pay USD 45,000 - 115,000 / year
 Sunnyvale, CA, United States of America Posted <age>
 Security
 10–100 employees
-Node.js Postgres NoSQL Databases Microsoft Azure Python Decision Trees Cloud Computing Machine Learning Computer Security
+Decision Trees Machine Learning Amazon Web Services Node.js Computer Security Global Teams Microsoft Azure Cloud Computing Python Java
 Apply
 #LI-DNI Normalyze Support Enablement Intern
 Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
@@ -78,33 +78,25 @@ Similar jobs pay USD 40,000 - 65,000 / year
 Pittsburgh, PA, United States of America, Draper, UT Posted <age>
 Security
 10–100 employees
-Webinars Cross-functional Team Leadership Written Communication Skills Attention to Detail Computer Security Content Development Troubleshooting Global Teams Enablement Program Management
+Written Communication Skills Content Development Knowledge Management Computer Security Global Teams Enablement Attention to Detail Instructional Design Webinars Artificial Intelligence
 Apply
 #LI-DNI Normalyze AI Intern — Education
 Draper, UT, United States of America, Sunnyvale, CA, Pittsburgh, PA Posted <age>
 Security
 10–100 employees
-YAML Technical Writing Attention to Detail Confluence JSON Ontologies Computer Security Global Teams Team Leadership Data Transformation
+Confluence YAML Knowledge Management Computer Security JSON Learning Management Systems Global Teams SharePoint Attention to Detail Instructional Design
 Apply
 #LI-DNI Normalyze Technical Program Manager Intern
 Sunnyvale, CA, United States of America Posted <age>
 Security
 10–100 employees
-Attention to Detail Confluence Computer Security Global Teams Analytics Jira Build Automation Software Program Management Artificial Intelligence
+Confluence Jira Computer Security Global Teams Attention to Detail Build Automation Software Artificial Intelligence Analytics Program Management
 Apply
 #LI-DNI Normalyze AI Integration Intern
 Toronto, Canada, Canada Posted <age>
 Security
 10–100 employees
-Process Flow Documentation Computer Security Global Teams Conversational AI Customer Satisfaction Artificial Intelligence Mentorship
-Apply
-#LI-DNI Normalyze Services Sales Operations Intern
-Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
-Similar jobs pay USD 40,000 - 55,000 / year
-Sunnyvale, CA, United States of America Posted <age>
-Security
-10–100 employees
-CRM Salesforce Business Strategy Research Attention to Detail Marketing Communications Computer Security Global Teams Analytics Organization Skills
+Conversational AI Computer Security Global Teams Mentorship Artificial Intelligence Process Flow Documentation Customer Satisfaction
 Apply
 #LI-DNI Normalyze AI Platform Engineer Intern - Enterprise AI Enablement
 Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
@@ -112,7 +104,15 @@ Similar jobs pay USD 45,000 - 85,000 / year
 Sunnyvale, CA, United States of America Posted <age>
 Security
 10–100 employees
-Bash Active Directory Confluence Python Computer Security Identity &amp; Access Management (IAM) Data Governance Global Teams API Integrations Jira
+Confluence API Integrations Jira Automation Automation Systems Computer Security Data Governance Identity &amp; Access Management (IAM) Bash Python
+Apply
+#LI-DNI Normalyze Services Sales Operations Intern
+Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
+Similar jobs pay USD 40,000 - 55,000 / year
+Sunnyvale, CA, United States of America Posted <age>
+Security
+10–100 employees
+Sales Operations Salesforce CRM Research Computer Security Business Strategy Global Teams Attention to Detail Organization Skills Artificial Intelligence
 Apply
 #LI-DNI Normalyze Software Engineer Intern
 Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
@@ -120,7 +120,7 @@ Similar jobs pay USD 30,000 - 115,000 / year
 Draper, UT, United States of America, Toronto, Canada, Pittsburgh, PA Posted <age>
 Security
 10–100 employees
-CSS Version Control Systems Application Development Open Source Software Language Models Test Automation Distributed Systems Continuous Integration Emerging Technologies OOP
+Service Language Models Open Source Software Computer Security Global Teams Continuous Integration Artificial Intelligence Application Development Continuous Delivery Emerging Technologies
 Apply
 #LI-DNI Normalyze Customer Success Manager Intern
 Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
@@ -128,7 +128,7 @@ Similar jobs pay USD 40,000 - 65,000 / year
 Draper, UT, United States of America Posted <age>
 Security
 10–100 employees
-Attention to Detail Emerging Technologies Organization Skills Artificial Intelligence Salesforce Business Strategy Decision-Making Marketing Communications Global Teams Analytics
+Computer Security Productivity Software Business Strategy Global Teams Organization Skills Artificial Intelligence Customer Retention Programs Emerging Technologies Process Improvement Organizing
 Apply
 #LI-DNI Normalyze Professional Services Operations Business Analyst Intern
 Based on jobs posted for similar roles and locations by various companies. The actual compensation will be determined by the employer.
@@ -136,12 +136,12 @@ Similar jobs pay USD 40,000 - 90,000 / year
 Sunnyvale, CA, United States of America, Draper, UT, Pittsburgh, PA Posted <age>
 Security
 10–100 employees
-Attention to Detail Automation Workato Business Intelligence Artificial Intelligence Workflow Scheduling Salesforce Pandas Global Teams Analytics
+Jira Amazon Web Services Workato Computer Security Productivity Software Global Teams Professional Services Artificial Intelligence Process Improvement Automation
 Apply
 Show more jobs Back to top
 Share these results
 Powered by Consider
 Privacy Terms
 Faction Gaming LP Login Events Lighthouse Contact Portfolio Jobs
-© 2026 LIGHTSPEED MANAGEMENT COMPANY, L.L.C. ALL RIGHTS RESERVED. | LEGAL
+© 2027 LIGHTSPEED MANAGEMENT COMPANY, L.L.C. ALL RIGHTS RESERVED. | LEGAL
 This website uses cookies to enhance your experience. Learn more. OK
